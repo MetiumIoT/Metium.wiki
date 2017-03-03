@@ -1,4 +1,3 @@
-# Server
 
 Zakładka Serwer pochodząca z programu IRS Madar.  W oknie znajduje się lista urządzeń, które są połączone z serwerem. Dane przechowywane w tabeli dotyczą parametrów związanych ze stanem połączenia. W tabeli znajdują się kolumny:
 
