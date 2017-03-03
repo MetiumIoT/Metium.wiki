@@ -1,0 +1,1 @@
+Moduł Spot zawiera listę urządzeń 
