@@ -1,1 +1,1 @@
-Moduł Spot zawiera listę urządzeń 
+Moduł Spot zawiera listę urządzeń, w której występuje możliwość zarządzania. W tym miejscu można dodawać nowe urządzenia, edytować i usuwać wcześniej dodane urządzenia. 
