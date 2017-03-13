@@ -11,11 +11,11 @@ Płyta czołowa jest modułem, gdzie wyświetlana jest lista czujników. Zawiera
 
 W prawym górnym rogu znajduje się przycisk, którego naciśniecie powoduje pojawienie się Menu głównego. W Menu tym znajduje się możliwość przejscia do poszczególnych modułów tj.:
 
-1. Spot - lista urządzeń - w tym miejscu można prowadzić edycję urządzeń (zmiana nazwy, określenie położenia, zakresu pomiarów itp.),
-2. Dashboard - interfejs użytkownika - użytkownik ma możliwość podglądu bierzącego odczytu przedstawione w formie liczbowej lub graficznej,
-3. Database - baza danych - podgląd danych, generowanie wykresy,
+1. [Spot](https://github.com/MetiumIoT/Metium/wiki/Spot) - lista urządzeń - w tym miejscu można prowadzić edycję urządzeń (zmiana nazwy, określenie położenia, zakresu pomiarów itp.),
+2. [Dashboard](https://github.com/MetiumIoT/Metium/wiki/Dashboard) - interfejs użytkownika - użytkownik ma możliwość podglądu bierzącego odczytu przedstawione w formie liczbowej lub graficznej,
+3. [Database](https://github.com/MetiumIoT/Metium/wiki/Database) - baza danych - podgląd danych, generowanie wykresy,
 4. Chart - możliwa jest tu wygenerowanie wykresu
-5. Server - informacje techniczne związane z połączeniem urządzeń z serwerem,
+5. [Server](https://github.com/MetiumIoT/Metium/wiki/Server) - informacje techniczne związane z połączeniem urządzeń z serwerem,
 6. Administration - administracja programem,
 7. Logout - wylogowanie się z programu.
 
