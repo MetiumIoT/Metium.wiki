@@ -1,0 +1,1 @@
+Moduł pozwala na zarządzanie programem oraz umożliwia konfigurację związaną z uprawnieniami użytkowników, połączeniem z programem Mfisk, podgląd danych systemu, bazy oraz pozwala na zapisanie zarchiwizowanych danych na dysk urządzenia.
