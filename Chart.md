@@ -1,0 +1,1 @@
+W tym module istnieje możliwość wygenerowania wykresów wartości mierzonych lub zasilania wybranego wcześniej urządzenia.
