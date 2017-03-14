@@ -18,20 +18,3 @@ W prawym górnym rogu znajduje się przycisk, którego naciśniecie powoduje poj
 5. [Server](https://github.com/MetiumIoT/Metium/wiki/Server) - informacje techniczne związane z połączeniem urządzeń z serwerem,
 6. Administration - administracja programem,
 7. Logout - wylogowanie się z programu.
-
-# Tworzenie wykresów:
-
-database -> wykres -> dane
-
-Należy wybrać:
-1. zakres czasu from (od) till (do),
-2. odstępy czasu (raster),
-3. czujnik/czujniki,
-4. wartości, na podstawie których ma zostać wygenerowany wykres ( V3 )
-
-Określanie zakresów wykresów/diagramów (dotyczy płyty czołowej i dashboardu)
-
-Spot -> ( należy wybrać czujnik ) -> edycja -> value3 -> min max
-
-Po ustaleniu zakresu wykresy/diagramy będą wyświetlały dane w ustawionych przedziałach.
-
