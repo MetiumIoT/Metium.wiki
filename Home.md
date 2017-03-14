@@ -16,5 +16,5 @@ W prawym górnym rogu znajduje się przycisk, którego naciśniecie powoduje poj
 3. [Database](https://github.com/MetiumIoT/Metium/wiki/Database) - baza danych - podgląd danych, generowanie wykresy,
 4. [Chart](https://github.com/MetiumIoT/Metium/wiki/Chart) - możliwa jest tu wygenerowanie wykresu
 5. [Server](https://github.com/MetiumIoT/Metium/wiki/Server) - informacje techniczne związane z połączeniem urządzeń z serwerem,
-6. Administration - administracja programem,
+6. [Administration](https://github.com/MetiumIoT/Metium/wiki/Administration) - administracja programem,
 7. Logout - wylogowanie się z programu.
