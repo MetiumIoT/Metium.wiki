@@ -6,8 +6,9 @@ W tabeli znajdują się kolumny:
 
 * Spot - nazwa nadana urządzeniu - w opcji **spot**, pole _nazwa_.
 * Connection - informuje o statusie podłączenia urządzenia.
-1. server [1]
-1. slave [nr]
+
+server [1]  slave [nr]
+
 W nawiasie kwadratowym podawany jest numer urządzenia podłączanego w sieci.
 
 * RSSI - zawiera informacje na temat zasięgu odbieranego przez serwer - siła sygnału, podawana w dBm.
