@@ -4,17 +4,17 @@ Zakładka Serwer pochodząca z programu IRS Madar.  W oknie znajduje się lista 
 ## Tabela
 W tabeli znajdują się kolumny:
 
-* Spot - nazwa nadana urządzeniu - w opcji **spot**, pole _nazwa_.
-* Connection - informuje o statusie podłączenia urządzenia: server [1] / slave [nr]. 
+* **Spot** - nazwa nadana urządzeniu - w opcji **spot**, pole _nazwa_.
+* **Connection** - informuje o statusie podłączenia urządzenia: server [1] / slave [nr]. 
 W nawiasie kwadratowym podawany jest numer urządzenia podłączanego w sieci.
 
-* RSSI - zawiera informacje na temat zasięgu odbieranego przez serwer - siła sygnału, podawana w dBm.
-* Last time - godzina ostatniego pomiaru.
-* Call - ilość wysłanych wiadomości (ramek) od ostatniego uruchomienia czujnika.
-* MAC - zawiera adres MAC urządzenia,
-* VCC - dane na temat napięcia baterii w urządzeniu.
-* Frame - zawiera adres bramki, przez którą łączy się urządzenie.
-* Device - zawiera nazwę modelu urządzenia pomiarowego - ustawiane w opcji **spot** w polu _gatunek_.
+* **RSSI** - zawiera informacje na temat zasięgu odbieranego przez serwer - siła sygnału, podawana w dBm.
+* **Last time** - godzina ostatniego pomiaru.
+* **Call** - ilość wysłanych wiadomości (ramek) od ostatniego uruchomienia czujnika.
+* **MAC** - zawiera adres MAC urządzenia,
+* **VCC** - dane na temat napięcia baterii w urządzeniu.
+* **Frame** - zawiera adres bramki, przez którą łączy się urządzenie.
+* **Device** - zawiera nazwę modelu urządzenia pomiarowego - ustawiane w opcji **spot** w polu _gatunek_.
 
 ## Okno opisu 
 Wybierając urządzenie z listy, wyświetlane są informacje w małym okienku. Znajdują się tu szczegółowe informacje o czujniku: 
