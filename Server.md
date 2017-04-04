@@ -21,7 +21,7 @@ Wybierając urządzenie z listy, wyświetlane są informacje w małym okienku. Z
 
 * **Logon** - godzina ostatniego logowania, 
 * **Reset** - godzina ostatniego przerwanego połączenia, 
-* **Send RSSI** - siła sygnału wysyłania, **rec** - siła sygnału odbioru dBm
+* **Send RSSI** - siła sygnału wysyłania, **rec** - siła sygnału odbioru dBm,
 * **Messages** - ilość otrzymanych wiadomości z urządzenia (ramek) od ostatniego logowania; w nawiasie kwadratowym - ilość zgubionych ramek, 
 * **VCC** - napięcie baterii w urządzeniu,
 * **Mode** - interwał przesyłania danych, ustawiany w opcji **spot** w polu _interwał_,
