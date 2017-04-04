@@ -5,10 +5,7 @@ Zakładka Serwer pochodząca z programu IRS Madar.  W oknie znajduje się lista 
 W tabeli znajdują się kolumny:
 
 * Spot - nazwa nadana urządzeniu - w opcji **spot**, pole _nazwa_.
-* Connection - informuje o statusie podłączenia urządzenia.
-
-server [1]  slave [nr]
-
+* Connection - informuje o statusie podłączenia urządzenia: server [1] / slave [nr]
 W nawiasie kwadratowym podawany jest numer urządzenia podłączanego w sieci.
 
 * RSSI - zawiera informacje na temat zasięgu odbieranego przez serwer - siła sygnału, podawana w dBm.
