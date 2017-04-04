@@ -30,6 +30,7 @@ Zawiera adres bramki, przez którą łączy się urządzenie.
 ### Device 
 Zawiera nazwę modelu urządzenia pomiarowego - ustawiane w opcji **spot** w polu _gatunek_.
 
+## Okno opisu
 Wybierając urządzenie z listy, wyświetlane są informacje w małym okienku. Znajdują się tu szczegółowe informacje o czujniku: 
 
 * **Logon** - godzina ostatniego logowania, 
