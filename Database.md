@@ -1,12 +1,24 @@
 Database jest modułem, który zawiera wszystkie zapisy danych przesyłanych przez urządzenia. 
 
-### Pola w bazie
+### Pola z danymi zapisywane w bazie
+Odczyty sensorów:
+* _v1_ - Vcc
+* _v2_ - 
+* _v3 .. v6_ - dane pomiarowe 
 
-Numery urządzeń nadających / odbierających
-* sourceID - źródłowy (z urządzenia)
-* DestinationID - docelowy (do jakiego urządzenia)
-* senderID - wysyłający (urządzenie które wysłało; ważne przy używaniu transmiterów)
-* ReceiverID - odbierający (urządzenie które odebrało; ważne przy używaniu transmiterów)
+
+Dane o urządzeniu
+* SEQ - numer ramki (numerowane od 1 ... 256)
+* MAC - numer Macaddress
+
+Dane o transmisji
+* ACTION - wartość: 9 - przesył bezpośredni 
+
+Numery urządzeń nadających / odbierających - numery są zapisane w **spot** w polu _address_
+* _sourceID_ - źródłowy (z urządzenia)
+* _DestinationID_ - docelowy (do jakiego urządzenia)
+* _senderID_ - wysyłający (urządzenie które wysłało; ważne przy używaniu transmiterów)
+* _ReceiverID_ - odbierający (urządzenie które odebrało; ważne przy używaniu transmiterów)
 
 ### Wydruki i zestawienia
 Module tym jest możliwość wygenerowania wydruku zestawienia okresowego, błędów i serwisowego. Aby przejść do podglądu wybranego zestawienia należy wybrać opcję zestawienia i wybrać okresowy, błędów lub serwisowy. 
