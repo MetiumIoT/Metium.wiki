@@ -2,6 +2,11 @@ Database jest modułem, który zawiera wszystkie zapisy danych przesyłanych prz
 
 ### Pola w bazie
 
+Numery urządzeń nadających / odbierających
+* sourceID - źródłowy (z urządzenia)
+* DestinationID - docelowy (do jakiego urządzenia)
+* senderID - wysyłający (urządzenie które wysłało; ważne przy używaniu transmiterów)
+* ReceiverID - odbierający (urządzenie które odebrało; ważne przy używaniu transmiterów)
 
 ### Wydruki i zestawienia
 Module tym jest możliwość wygenerowania wydruku zestawienia okresowego, błędów i serwisowego. Aby przejść do podglądu wybranego zestawienia należy wybrać opcję zestawienia i wybrać okresowy, błędów lub serwisowy. 
