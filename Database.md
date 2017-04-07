@@ -3,13 +3,13 @@ Database jest modułem, który zawiera wszystkie zapisy danych przesyłanych prz
 ### Pola z danymi zapisywane w bazie
 Odczyty sensorów:
 * _v1_ - Vcc
-* _v2_ - 
-* _v3 .. v6_ - dane pomiarowe 
+* _v2_ - RSSI
+* _v3 .. v5_ - dane pomiarowe 
 
 
 Dane o urządzeniu
 * SEQ - numer ramki (numerowane od 1 ... 256)
-* MAC - numer Macaddress
+* MAC - numer Mac address
 
 Dane o transmisji
 * ACTION - wartość: 9 - przesył bezpośredni 
