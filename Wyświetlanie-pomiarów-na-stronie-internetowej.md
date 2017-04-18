@@ -9,4 +9,4 @@ gdzie:
 
 `operator` to login użytkownika (obserwatora), 
 
-`haslo` to hasło (autopassword) dla wymienionego operatora - **UWAGA!** nie należy podawać hasła, które wpisuje się przy logowaniu do programu a jedynie tzw. autopassword, który można sprawdzić dla danego użytkownika klikając w programie klikając w **Administration** następnie zaznaczając użytkownika i klikając w **uprawnienia**
+`haslo` to hasło (autopassword) dla wymienionego operatora - **UWAGA!** nie należy podawać hasła, które wpisuje się przy logowaniu do programu a jedynie tzw. autopassword, który można sprawdzić dla danego użytkownika klikając w programie klikając w **Administration** następnie zaznaczając użytkownika i klikając w **uprawnienia**. Przykładowy autopassword wygląda następująco: _BFfZfnqkVeKJsSo4XYwLMw==_ 
