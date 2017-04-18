@@ -1,4 +1,12 @@
 Aktualne pomiary mogą być wyświetlane na dowolnej stronie internetowej poprzez tag <iframe src="">.
-Link ma następującą składnię
+Link ma następującą składnię:
 
-`http://127.0.0.1:8001/meter.htm?name=web;pass=6eaiLmzne6LMWNPY7YL66Q==;procedura=Q; `
+`http://127.0.0.1:8001/meter.htm?name=operator;pass=haslo;procedura=Q; `
+
+gdzie:
+
+`http://127.0.0.1:8001` to adres internetowy, pod którym pracuje program (IP bądź domena),
+
+`operator` to login użytkownika (obserwatora), 
+
+`haslo` to hasło (autopassword) dla wymienionego operatora - **UWAGA!** nie należy podawać hasła, które wpisuje się przy logowaniu do programu a jedynie tzw. autopassword, który można sprawdzić dla danego użytkownika klikając w programie klikając w **Administration** następnie zaznaczając użytkownika i klikając w **uprawnienia**
