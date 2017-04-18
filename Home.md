@@ -18,3 +18,5 @@ W prawym górnym rogu znajduje się przycisk, którego naciśniecie powoduje poj
 5. [Server](https://github.com/MetiumIoT/Metium/wiki/Server) - informacje techniczne związane z połączeniem urządzeń z serwerem,
 6. [Administration](https://github.com/MetiumIoT/Metium/wiki/Administration) - administracja programem,
 7. Logout - wylogowanie się z programu.
+
+[Chart](Wyświetlanie-pomiarów-na-stronie-internetowej)
