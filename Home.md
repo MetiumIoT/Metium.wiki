@@ -19,4 +19,5 @@ W prawym górnym rogu znajduje się przycisk, którego naciśniecie powoduje poj
 6. [Administration](https://github.com/MetiumIoT/Metium/wiki/Administration) - administracja programem,
 7. Logout - wylogowanie się z programu.
 
-[Jak wyświetlić pomiary na swojej stronie internetowej?](Wyświetlanie-pomiarów-na-stronie-internetowej)
+### Instrukcje konfiguracyjne
+* [Jak wyświetlić pomiary na swojej stronie internetowej?](Wyświetlanie-pomiarów-na-stronie-internetowej)
