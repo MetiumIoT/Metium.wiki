@@ -1,7 +1,13 @@
 Aktualne pomiary mogą być wyświetlane na dowolnej stronie internetowej poprzez tag <iframe src="">.
-Link ma następującą składnię:
+Link ma następującą składnię dla:
+
+* dashboardu,
 
 `http://127.0.0.1:8001/meter.htm?name=operator;pass=haslo;procedura=Q; `
+
+* pulpitu głównego z wykresami,
+
+`http://127.0.0.1:8001/connection.htm?name=operator;pass=haslo;procedura=Q `
 
 gdzie:
 
