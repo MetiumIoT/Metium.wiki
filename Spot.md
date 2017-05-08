@@ -16,11 +16,11 @@ Aby dodać nowe urządzenia należy poprzez wybranie opcji **dopisz** w dolnej c
 
 ### Zakładka value3
 Ustawienia w tej zakładce pozwalają skonfigurować rodzaj oraz wartości z zakresu wykresu 
-* Chart - rodzaj wykresu dla dodawanego urządzenia,
-* minimum - wartość minimalna zakresu pomiarowego,
-* optimum low - optymalnie minimalna wartość zakresu pomiarowego
-* optimum high - optymalnie maksymalna wartość zakresu pomiarowego
-* maximum - wartość maksymalna zakresu pomiarowego.
+* **Chart** - rodzaj wykresu dla dodawanego urządzenia,
+* **Minimum** - wartość minimalna zakresu pomiarowego,
+* **Optimum low** - optymalnie minimalna wartość zakresu pomiarowego
+* **Optimum high** - optymalnie maksymalna wartość zakresu pomiarowego
+* **Maximum** - wartość maksymalna zakresu pomiarowego.
 
 Po uzupełnieniu pól należy zapisać wprowadzone dane przy użyciu przycisku zatwierdź. Nowe urządzenie pojawi się w programie w ciągu 15 minut.
 
