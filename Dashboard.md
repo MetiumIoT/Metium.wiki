@@ -3,7 +3,7 @@ Moduł Dashboard pozwala na monitorowanie bieżących odczytów urządzeń pomia
 
 Dashboard pozwala na szybkie podjęcie działań, aby zapobiec na przykład uszkodzenia sprzętu na linii produkcyjnej, gdy temperatura urządzenia, powietrza lub cieczy znajduje się poza zakresami diagramów czyli jest zbyt wysoka lub zbyt niska.
 
-Dashboard składa się z "kafelek", która każda z nich odpowiada każdemu urządzeniu dodanemu do programu. Kafelka składa się z dwóch części:
+Dashboard składa się z **"kafelek"** , która każda z nich odpowiada każdemu urządzeniu dodanemu do programu. Kafelka składa się z dwóch części:
 * **Nagłówek** - zawiera informacje tj. nazwa urządzenia, stanowisko, adres MAC oraz ikonę,
 * **Sekcja wartości** - składająca się z dwóch zakładek:
 1. **Value** - wyświetlane są ostania wartość pomiarów urządzenia oraz rodzaj jej jednostka, napięcie źródła zasilania, dokładną godzinę ostatniego pomiaru.
