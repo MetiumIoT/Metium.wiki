@@ -1,1 +1,30 @@
-Moduł Spot zawiera listę urządzeń, w której występuje możliwość zarządzania. W tym miejscu można dodawać nowe urządzenia, edytować i usuwać wcześniej dodane urządzenia. 
+Moduł **Spot** zawiera listę urządzeń, w której występuje możliwość zarządzania. W tym miejscu można dodawać nowe urządzenia, edytować i usuwać wcześniej dodane urządzenia. 
+Aby dodać nowe urządzenia należy poprzez wybranie opcji **dopisz** w dolnej części okna, co spowoduje wyświetlenie okna punkt. Kolejnym etapem dodawania urządzenia jest wypełnienie pól:
+### Zakładka dane
+* **Nazwa** - nazwa nadana urządzeniu,
+* **Stanowisko** - (opcjonalnie) nazwa stanowiska, na którym będą prowadzone pomiary przez urządzenie,
+* **Miejsce** - (opcjonalnie) nazwa miejsca, która pozwoli na zlokalizowanie urządzenia,
+* **MAC** - (alfanumeryczny) adres urządzenia, który można odnaleźć w module Server ( nowo podłączone urządzenie w module Server posiada puste pole w kolumnie nazwa), jest niezbędny w dodawaniu nowego urządzenia w programie,
+* **Gatunek** - model dodawanego urządzenia, dokonanie wyboru jest niezbędne do prawidłowego działania urządzenia z programem,
+* **Interwał** - pozwala na określenie częstotliwości zapisów pomiarowych w bazie danych (domyślnie ustawiona wartość 3s),
+* **Transmiter** - możliwość wykorzystania czujnika dodatkowo jako urządzenie transmitujące sygnał innego urządzenia,
+* **Steering** - możliwość wykorzystania czujnika dodatkowo jako urządzenie sterujące sygnałem,
+* **Rodzaj** - należy dokonać selekcji typu dodawanego urządzenia,
+* **Icon** - (opcjonalnie) istnieje możliwość wybrania ikony dla danego urządzenia, która jest widoczna w module Dashboard,
+* **Group** - (opcjonalnie) pozwala na przypisanie urządzenia do określonej grupy urządzeń pomiarowych,
+* **Address** - adres nadawany przez program na daną sesję połączeniową, pozwala programowi zidentyfikować urządzenie oraz należące do niego dane.
+
+### Zakładka value3
+Ustawienia w tej zakładce pozwalają skonfigurować rodzaj oraz wartości z zakresu wykresu 
+* Chart - rodzaj wykresu dla dodawanego urządzenia,
+* minimum - wartość minimalna zakresu pomiarowego,
+* optimum low - optymalnie minimalna wartość zakresu pomiarowego
+* optimum high - optymalnie maksymalna wartość zakresu pomiarowego
+* maximum - wartość maksymalna zakresu pomiarowego.
+
+Po uzupełnieniu pól należy zapisać wprowadzone dane przy użyciu przycisku zatwierdź. Nowe urządzenie pojawi się w programie w ciągu 15 minut.
+
+
+
+
+
