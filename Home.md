@@ -9,6 +9,13 @@ Płyta czołowa jest modułem, gdzie wyświetlana jest lista czujników. Zawiera
 4. Napięcie (VCC) - pojawia się po kliknięciu w nagłówek Value - wartości napięcia źródeł zasilania
 5. Wykresy - wyświetlane są na podstawie danych pochodzących z ostatniej doby.
 
+Po kliknięciu w wybraną pozycję na liście czujników wyświetlona zostaje tabelka z podstawowymi informacjami tj.:
+* **MAC** - adres MAC urządzenia,
+* **ADDR** - adres nadany urządzeniu przez program,
+* **VCC** - napięcie źródła zasilania,
+* **RSSI** - siła sygnału.
+Kliknięcie małej ikony w wyświetlonej tabelce powoduje wygenerowanie wykresu dla wybranego czujnika.
+
 W prawym górnym rogu znajduje się przycisk, którego naciśniecie powoduje pojawienie się Menu głównego. W Menu tym znajduje się możliwość przejscia do poszczególnych modułów tj.:
 
 1. [Spot](https://github.com/MetiumIoT/Metium/wiki/Spot) - lista urządzeń - w tym miejscu można prowadzić edycję urządzeń (zmiana nazwy, określenie położenia, zakresu pomiarów itp.),
