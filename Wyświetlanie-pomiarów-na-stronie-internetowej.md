@@ -1,3 +1,5 @@
+[Home](https://github.com/MetiumIoT/Metium/wiki) ‹‹
+
 Aktualne pomiary mogą być wyświetlane na dowolnej stronie internetowej poprzez tag <iframe src="">.
 Link ma następującą składnię dla:
 
