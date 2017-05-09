@@ -1,3 +1,5 @@
+[Home](https://github.com/MetiumIoT/Metium/wiki) ‹‹
+
 Database jest modułem, który zawiera wszystkie zapisy danych przesyłanych przez urządzenia. 
 
 ### Pola z danymi zapisywane w bazie
