@@ -1,3 +1,4 @@
+[Home](https://github.com/MetiumIoT/Metium/wiki)
 Płyta czołowa jest modułem, gdzie wyświetlana jest lista czujników. Zawiera informacje tj.:
 1. **Status w postaci symbolu** - zielony - aktywny / czerwony - nieaktywny 
 2. **Nazwa urządzenia** 
