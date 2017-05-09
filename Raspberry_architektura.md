@@ -1,0 +1,3 @@
+* Polecenie wywołania 
+* Katalogi 
+* Skrypty
