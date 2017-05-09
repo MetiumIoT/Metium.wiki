@@ -1,3 +1,5 @@
+[Home](https://github.com/MetiumIoT/Metium/wiki) ‹‹
+
 Moduł pozwala na zarządzanie programem oraz umożliwia konfigurację związaną z użytkownikami i bazą danych.
 
 Opcje dostępne w module:
