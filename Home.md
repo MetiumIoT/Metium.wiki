@@ -18,4 +18,5 @@ W prawym górnym rogu znajduje się przycisk Menu głównego. W Menu tym znajduj
 
 ## Raspberry Pi
 
+* Opis i [architektura rozwiązania][https://github.com/MetiumIoT/Metium/wiki/Raspberry_architektura] na serwerze.
 
