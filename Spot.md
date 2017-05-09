@@ -1,6 +1,6 @@
 [Home](https://github.com/MetiumIoT/Metium/wiki) ‹‹
 
-Moduł **Spot** zawiera listę urządzeń, w której występuje możliwość zarządzania. W tym miejscu można dodawać nowe urządzenia, edytować i usuwać wcześniej dodane urządzenia. 
+Moduł **Spot** to lista urządzeń, którymi można zarządzać. W tym miejscu można dodawać nowe urządzenia, edytować i usuwać wcześniej dodane. 
 
 Aby dodać nowe urządzenia należy poprzez wybranie opcji **dopisz** w dolnej części okna, co spowoduje wyświetlenie okna punkt. Kolejnym etapem dodawania urządzenia jest wypełnienie pól:
 ### Zakładka dane
