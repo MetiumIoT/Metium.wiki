@@ -2,8 +2,8 @@
 # Metium
 
 ## Program IRS 
-Pojawia się [Płyta czołowa](https://github.com/MetiumIoT/Metium/wiki/Plyta_czolowa)
-W prawym górnym rogu znajduje się przycisk Menu głównego. W Menu tym znajduje się możliwość przejścia do poszczególnych modułów tj.:
+[Płyta czołowa](https://github.com/MetiumIoT/Metium/wiki/Plyta_czolowa) programu wyświetla listę czujników. 
+W prawym górnym rogu znajduje się menu główne z następującymi modułami:
 
 1. [Spot](https://github.com/MetiumIoT/Metium/wiki/Spot) - lista urządzeń - w tym miejscu można prowadzić edycję urządzeń (zmiana nazwy, określenie położenia, zakresu pomiarów itp.),
 2. [Dashboard](https://github.com/MetiumIoT/Metium/wiki/Dashboard) - interfejs użytkownika - użytkownik ma możliwość podglądu bierzącego odczytu przedstawione w formie liczbowej lub graficznej,
