@@ -23,7 +23,7 @@ Numery urządzeń nadających / odbierających - numery są zapisane w **spot** 
 * _ReceiverID_ - odbierający (urządzenie które odebrało; ważne przy używaniu transmiterów)
 
 ### Wydruki i zestawienia
-Module tym jest możliwość wygenerowania wydruku zestawienia okresowego, błędów i serwisowego. Aby przejść do podglądu wybranego zestawienia należy wybrać opcję zestawienia i wybrać okresowy, błędów lub serwisowy. 
+Moduł daje możliwość wygenerowania wydruku zestawienia okresowego, błędów i serwisowego. Aby przejść do podglądu wybranego zestawienia należy wybrać opcję zestawienia i wybrać okresowy, błędów lub serwisowy. 
 
 Generowanie wykresu z tej części programu należy wybrać wykres -> dane. 
 
