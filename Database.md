@@ -4,28 +4,28 @@ Database jest modułem, który zawiera wszystkie zapisy danych przesyłanych prz
 
 ### Pola z danymi zapisywane w bazie
 Odczyty sensorów:
-* _v1_ - Vcc
-* _v2_ - RSSI
-* _v3 .. v5_ - dane pomiarowe 
+* _**v1**_ - Vcc
+* _**v2**_ - RSSI
+* _**v3 .. v5**_ - dane pomiarowe 
 
 
 Dane o urządzeniu
-* SEQ - numer ramki (numerowane od 1 ... 256)
-* MAC - numer Mac address
+* **SEQ** - numer ramki (numerowane od 1 ... 256)
+* **MAC** - numer Mac address
 
 Dane o transmisji
-* ACTION - wartość: 9 - przesył bezpośredni 
+* **ACTION** - wartość: 9 - przesył bezpośredni 
 
 Numery urządzeń nadających / odbierających - numery są zapisane w **spot** w polu _address_
-* _sourceID_ - źródłowy (z urządzenia)
-* _DestinationID_ - docelowy (do jakiego urządzenia)
-* _senderID_ - wysyłający (urządzenie które wysłało; ważne przy używaniu transmiterów)
-* _ReceiverID_ - odbierający (urządzenie które odebrało; ważne przy używaniu transmiterów)
+* _**sourceID**_ - źródłowy (z urządzenia)
+* _**DestinationID**_ - docelowy (do jakiego urządzenia)
+* _**senderID**_ - wysyłający (urządzenie które wysłało; ważne przy używaniu transmiterów)
+* _**ReceiverID**_ - odbierający (urządzenie które odebrało; ważne przy używaniu transmiterów)
 
 ### Wydruki i zestawienia
 Moduł daje możliwość wygenerowania wydruku zestawienia okresowego, błędów i serwisowego. Aby przejść do podglądu wybranego zestawienia należy wybrać opcję zestawienia i wybrać okresowy, błędów lub serwisowy. 
 
-Generowanie wykresu z tej części programu należy wybrać wykres -> dane. 
+Generowanie wykresu z tej części programu należy wybrać **wykres -> dane**. 
 
 W opcji setup możliwe jest skonfigurowanie urządzenia.
 
