@@ -4,7 +4,7 @@ W tym module istnieje możliwość wygenerowania wykresów wartości mierzonych 
 Wykres generowany jest domyślnie na podstawie ostatnio pozyskanych danych.
 # Inne sposoby uzyskania wykresów:
 
-* Aby wygenerować wykres o określonych parametrach należy posłużyć się opcją database -> wykres -> dane
+* Aby wygenerować wykres o określonych parametrach należy posłużyć się opcją **database -> wykres -> dane**
 
 Należy wybrać:
 1. zakres czasu from (od) till (do),
@@ -21,7 +21,7 @@ Należy wybrać:
 
 * Określanie zakresów wykresów/diagramów (dotyczy płyty czołowej i dashboardu)
 
-Spot -> ( należy wybrać czujnik ) -> edycja -> value3 -> min max
+**Spot -> ( należy wybrać czujnik ) -> edycja -> value3 -> min max**
 
 Po ustaleniu zakresu wykresy/diagramy będą wyświetlały dane w ustawionych przedziałach.
 
