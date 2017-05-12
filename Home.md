@@ -23,4 +23,5 @@ W prawym górnym rogu znajduje się menu główne z następującymi modułami:
 ## Raspberry Pi
 
 * Opis i [architektura rozwiązania](https://github.com/MetiumIoT/Metium/wiki/Raspberry_architektura) na serwerze.
+* Zestaw [instalacyjno - serwisowy](https://github.com/MetiumIoT/Metium/wiki/Lista_do_instalacji)
 
