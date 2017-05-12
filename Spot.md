@@ -19,7 +19,7 @@ Aby dodać nowe urządzenia należy poprzez wybranie opcji **dopisz** w dolnej c
 
 ### Zakładka value3
 Ustawienia w tej zakładce pozwalają skonfigurować rodzaj oraz wartości z zakresu wykresu 
-* **Chart** - rodzaj wykresu dla dodawanego urządzenia,
+* **Chart** - rodzaj wykresu w dashboard dla dodawanego urządzenia (**gauge,meter**),
 * **Minimum** - wartość minimalna zakresu pomiarowego,
 * **Optimum low** - optymalnie minimalna wartość zakresu pomiarowego
 * **Optimum high** - optymalnie maksymalna wartość zakresu pomiarowego
