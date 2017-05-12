@@ -21,8 +21,8 @@ W prawym górnym rogu znajduje się menu główne z następującymi modułami:
 * [Nawigacja po programie IRS](http://metium.blogspot.com/2017/04/nawigacja-po-programie-irs.html)
 * [Doświadczenia prowadzone z pomocą IRS](http://metium.blogspot.com/2017/04/doswiadczenia-prowadzone-z-pomoca-irs.html)
 ## Raspberry Pi
+* Opis i [architektura rozwiązania](https://github.com/MetiumIoT/Metium/wiki/Raspberry_architektura) na serwerze.
 
 ## Inne
-* Opis i [architektura rozwiązania](https://github.com/MetiumIoT/Metium/wiki/Raspberry_architektura) na serwerze.
 * Zestaw [instalacyjno - serwisowy](https://github.com/MetiumIoT/Metium/wiki/Lista_do_instalacji)
 
