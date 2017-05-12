@@ -7,8 +7,9 @@
 1. Kabel Ethernet (jeśli łączenie Eth)
 
 ## Zestaw instalacyjny
-1. Laptop
 1. Klawiatura USB
 1. Monitor HDMI
 1. Kabel HDMI
-1. Kbel Ethernet
+--
+1. Laptop
+1. Kabel Ethernet
