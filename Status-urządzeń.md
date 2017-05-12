@@ -9,4 +9,4 @@ Urządzenia wykonujące pomiary, które są połączone z serwerem posiadają ok
 * **czerwony** symbol informuje o utracie połączenia.
 
 
-Ponadto stan połączenia można odczytać w sekcji **Server**, gdzie informacja na temat braku połączenia wyrażana jest w postaci opisowej **deconnect** lub w przypadku połączenia określony jest typ połączenia np. **slave**  (urządzenie podporządkowane serwerowi).
+Ponadto stan połączenia można odczytać w sekcji **Server**, gdzie informacja na temat braku połączenia wyrażana jest w postaci opisowej **deconnect** , w przypadku połączenia określony jest typ połączenia np. **slave**  (urządzenie podporządkowane serwerowi) lub **simul** co oznacza wirtualne urządzenie podłączone do serwera (symulacja).
