@@ -10,6 +10,6 @@
 1. Klawiatura USB
 1. Monitor HDMI
 1. Kabel HDMI
------
+------
 1. Laptop
 1. Kabel Ethernet
