@@ -27,3 +27,6 @@ W prawym górnym rogu znajduje się menu główne z następującymi modułami:
 * [Strona główna metium.blogspot.com](http://metium.blogspot.com/)
 * [Nawigacja po programie IRS](http://metium.blogspot.com/2017/04/nawigacja-po-programie-irs.html)
 * [Doświadczenia prowadzone z pomocą IRS](http://metium.blogspot.com/2017/04/doswiadczenia-prowadzone-z-pomoca-irs.html)
+
+### Git
+* [Git - parametry techniczne urządzeń pomiarowych](https://github.com/MetiumIoT/Pomiary-czujnik-w/wiki)
