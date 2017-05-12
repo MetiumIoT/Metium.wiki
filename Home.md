@@ -30,3 +30,6 @@ W prawym górnym rogu znajduje się menu główne z następującymi modułami:
 
 ### Git
 * [Git - parametry techniczne urządzeń pomiarowych](https://github.com/MetiumIoT/Pomiary-czujnik-w/wiki)
+
+### WWW
+* [[http://metium.com/]]
