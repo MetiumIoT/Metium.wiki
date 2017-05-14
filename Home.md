@@ -15,6 +15,7 @@ W prawym górnym rogu znajduje się menu główne z następującymi modułami:
 
 ### Instrukcje konfiguracyjne
 * [Jak wyświetlić pomiary na swojej stronie internetowej?](Wyświetlanie-pomiarów-na-stronie-internetowej)
+* [[WebApi]]
 
 
 ## Raspberry Pi
