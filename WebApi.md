@@ -19,4 +19,10 @@ parameters:
 * tilltime - unix time msec
 * raster  - step between value (1 - month, 2 - days, 3 - hour, 4 - min, 5 - sec)
 
+## oscilloscope
+  for fast changed signals (eq.heart preasure)
+parameters:
+* mac - MAC address
+* fromtime - unix time msec
+* tilltime - unix time msec
 
