@@ -1,5 +1,7 @@
-* Polecenie wywołania 
-* Katalogi 
+## Katalogi 
+* /bat - skrypty
+* /opt - dane + program irsmadar
+
 ## Autostart
 /etc/rc.local  
 ```
