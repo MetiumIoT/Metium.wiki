@@ -10,12 +10,24 @@ irsstart
 * ./irsmadar -d  PORT 80  >> irsmob.log
 ```      
 
+irsupdate
+```
+./irsstop
+rm ./irsmobile.1
+mv ./irsmobile ./rcpmobile.1
+wget http://emadar.eu/demo/irsmobile
+chmod a+x ./irsmobile
+./irsstart
+echo done
+#./irsmobile  
+./mwatchdog  80  
+```
+
 irswatchdog
 ```                                            
 #!/bin/bash
 cd /bat
 echo "start irswatchdog $(date)" >> mwatchdog.log
-./mwatchdog  80  
 ```
 
 mwarchdog
