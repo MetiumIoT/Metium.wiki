@@ -1,3 +1,5 @@
+[Home](https://github.com/MetiumIoT/Metium/wiki) ‹‹
+
 ## Katalogi 
 * /bat - skrypty
 * /opt - dane + program irsmadar
