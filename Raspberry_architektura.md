@@ -20,7 +20,6 @@ chmod a+x ./irsmobile
 ./irsstart
 echo done
 #./irsmobile  
-./mwatchdog  80  
 ```
 
 irswatchdog
@@ -28,6 +27,7 @@ irswatchdog
 #!/bin/bash
 cd /bat
 echo "start irswatchdog $(date)" >> mwatchdog.log
+./mwatchdog  80   
 ```
 
 mwarchdog
