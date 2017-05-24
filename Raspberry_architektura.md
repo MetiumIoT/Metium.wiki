@@ -1,7 +1,7 @@
 * Polecenie wywołania 
 * Katalogi 
 ## Autostart
-/etc/rc.local - _dodany wpis: _
+/etc/rc.local  
 ```
 /DietPi/dietpi/dietpi-services start
 /bat/irsrestart
