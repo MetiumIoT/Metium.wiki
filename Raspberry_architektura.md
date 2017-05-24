@@ -1,14 +1,35 @@
 * Polecenie wywołania 
 * Katalogi 
+## Autostart
+/etc/rc.local
+
+dodany wpis: 
+```
+/DietPi/dietpi/dietpi-services start
+/bat/irsrestart
+exit 0
+```
+
 ## Skrypty /bat
 
 irsstart
 ```
-* #!/bin/bash
-* cd /opt/madar/
-* echo "start irsmadar $(date)" >> /bat/mob.log
-* ./irsmadar -d  PORT 80  >> irsmob.log
+#!/bin/bash
+cd /opt/madar/
+echo "start irsmadar $(date)" >> /bat/mob.log
+./irsmadar -d  PORT 80  >> irsmob.log
 ```      
+
+irsrestart
+```
+#!/bin/bash
+/bat/mwatchdog kill
+/bat/irsstop
+cd /opt/madar/
+echo "restart irsmadar $(date)" >> /bat/mob.log
+./irsmadar -d  PORT 80  >> irsmob.log
+/bat/irswatchdog    
+```
 
 irsupdate
 ```
