@@ -10,6 +10,9 @@
 1. Klawiatura USB
 1. Monitor HDMI
 1. Kabel HDMI
+
+UWAGA - podpięcie możliwe tylko przy restarcie
+
 ----
 1. Laptop
 1. Kabel Ethernet
