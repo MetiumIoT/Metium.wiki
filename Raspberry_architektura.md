@@ -5,12 +5,11 @@
 * /opt - dane + program irsmadar
 
 ## Autostart
-### Dodać w pliku:
+Dodać w pliku:
 
 /etc/rc.local  
 ```
 /bat/irsrestart
-exit 0
 ```
 
 ## Skrypty /bat
