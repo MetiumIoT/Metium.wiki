@@ -91,7 +91,8 @@ while [ $AAA -eq 1 ];
 done  
 ```
 
-===Serwer - usługi===
+## Serwer - usługi
+
 |v|zip   |  |
 |v|ssh   |  |
 |v|mc   |  |
