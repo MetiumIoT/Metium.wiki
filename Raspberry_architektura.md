@@ -14,9 +14,7 @@ Dodany zapis pozwala na to, by program uruchamiał się po restarcie raspberry:
 ```
 
 ## Skrypty /bat
-Do katalogu /bat wgrać skrypty:
-
-[Skrypty do pobrania](https://github.com/MetiumIoT/Metium/tree/master/install)
+Do katalogu /bat wgrać skrypty ([Do pobrania skrypty /bat](https://github.com/MetiumIoT/Metium/tree/master/install)):
 
 irsstart
 ```
