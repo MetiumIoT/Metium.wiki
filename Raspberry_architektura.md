@@ -7,7 +7,7 @@
 ## Autostart
 Dodać w pliku:
 
-/etc/rc.local  
+`/etc/rc.local  `
 ```
 /bat/irsrestart
 ```
