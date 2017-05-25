@@ -5,9 +5,10 @@
 * /opt - dane + program irsmadar
 
 ## Autostart
+* Dodać w pliku:
+
 /etc/rc.local  
 ```
-/DietPi/dietpi/dietpi-services start
 /bat/irsrestart
 exit 0
 ```
