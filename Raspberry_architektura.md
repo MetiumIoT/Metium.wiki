@@ -1,18 +1,20 @@
 [Home](https://github.com/MetiumIoT/Metium/wiki) ‹‹
 
 ## Katalogi 
+Należy założyć katalogi:
 * /bat - skrypty
-* /opt - dane + program irsmadar
+* /opt/madar - dane + program irsmadar
 
 ## Autostart
-Dodać w pliku:
+Dodany zapis pozwala na to, by program uruchamiał się po restarcie raspberry:
 
-`/etc/rc.local  `
+/etc/rc.local  
 ```
 /bat/irsrestart
 ```
 
 ## Skrypty /bat
+Do katalogu /bat wgrać skrypty:
 
 irsstart
 ```
