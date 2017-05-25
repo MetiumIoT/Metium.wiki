@@ -36,13 +36,13 @@ echo "restart irsmadar $(date)" >> /bat/mob.log
 irsupdate
 ```
 ./irsstop
-rm ./irsmobile.1
-mv ./irsmobile ./rcpmobile.1
-wget http://emadar.eu/demo/irsmobile
-chmod a+x ./irsmobile
+rm ./irsmadar.1
+mv ./irsmadar ./rcpmadar.1
+wget http://emadar.eu/demo/irsmadar
+chmod a+x ./irsmadar
 ./irsstart
 echo done
-#./irsmobile  
+#./irsmadar  
 ```
 
 irswatchdog
