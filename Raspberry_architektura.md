@@ -90,3 +90,11 @@ while [ $AAA -eq 1 ];
 
 done  
 ```
+
+===Serwer - usługi===
+|v|zip   |  |
+|v|ssh   |  |
+|v|mc   |  |
+|v|ps   |  |
+| |curl (wget)  |  spr wachdog|
+| |firewall   |  ??|
