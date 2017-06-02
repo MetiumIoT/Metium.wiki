@@ -8,6 +8,6 @@ Dashboard składa się z **"kafelek"** , która każda z nich odpowiada każdemu
 * **Nagłówek** - zawiera informacje tj. nazwa urządzenia, stanowisko, adres MAC oraz ikonę,
 * **Sekcja wartości** - składająca się z dwóch zakładek:
 1. **Value** - wyświetlane są ostania wartość pomiarów urządzenia oraz rodzaj jej jednostka, napięcie źródła zasilania, dokładną godzinę ostatniego pomiaru.
-2. **Graph** - wyświetlany jest graficzny wskaźnik wartości z określonym zakresem wartości minimalnej i maksymalnej. Możliwy jest wybór typu wskaźnika poprzez wybranie opcji **spot -> edycja -> value3 -> chart**. Dostępne wskaźniki:
+2. **Graph** - wyświetlany jest graficzny wskaźnik wartości z określonym zakresem wartości minimalnej i maksymalnej. Możliwy jest wybór typu wskaźnika poprzez wybranie opcji **sensor -> edycja -> value3 -> chart**. Dostępne wskaźniki:
 * **gauge** - wskaźnik półokrągły,
 * **meter** - wskaźnik paskowy.
