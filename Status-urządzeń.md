@@ -11,4 +11,4 @@ Urządzenia wykonujące pomiary, które są połączone z serwerem posiadają ok
 
 
 
-Ponadto stan połączenia można odczytać w sekcji **Server**, gdzie informacja na temat braku połączenia wyrażana jest w postaci opisowej **deconnect** , w przypadku połączenia określony jest typ połączenia np. **slave**  (urządzenie podporządkowane serwerowi) lub **simul** co oznacza wirtualne urządzenie podłączone do serwera (symulacja).
+Ponadto stan połączenia można odczytać w sekcji **Server**, gdzie informacja na temat braku połączenia wyrażana jest w postaci opisowej **deconnect** , w przypadku połączenia określony jest typ połączenia np. **work**  (urządzenie wykonujące pracę) lub **simul** co oznacza wirtualne urządzenie podłączone do serwera (symulacja).
