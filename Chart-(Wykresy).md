@@ -21,7 +21,7 @@ Należy wybrać:
 
 * Określanie zakresów wykresów/diagramów (dotyczy płyty czołowej i dashboardu)
 
-**Spot -> ( należy wybrać czujnik ) -> edycja -> value3 -> min max**
+**Sensor -> ( należy wybrać czujnik ) -> edycja -> value3 -> min max**
 
 Po ustaleniu zakresu wykresy/diagramy będą wyświetlały dane w ustawionych przedziałach.
 
