@@ -12,14 +12,14 @@ Należy wybrać:
 3. czujnik/czujniki,
 4. wartości, na podstawie których ma zostać wygenerowany wykres ( V3 )* 
 
-* Generowanie wykresu wybranego czujnika w module Spot
+* Generowanie wykresu wybranego czujnika w module Sensor
 Należy wybrać:
 
 1. czujnik z listy,
 2. opcję **chart** znajdującą się nad listą czujników
 3. w zależności od rodzaju informacji jakie interesują użytkownika należy wybrać opcję **data**, aby wyświetlić wykres z danymi rejestrowanymi przez czujnik lub **VCC** aby wyświetlić wykres obrazujący wartości napięcia zasilającego urządzenie
 
-* Określanie zakresów wykresów/diagramów (dotyczy płyty czołowej i dashboardu)
+* Określanie zakresów wykresów/diagramów (dotyczy connection i chart)
 
 **Sensor -> ( należy wybrać czujnik ) -> edycja -> value3 -> min max**
 
