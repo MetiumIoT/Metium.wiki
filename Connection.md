@@ -1,6 +1,6 @@
 [Home](https://github.com/MetiumIoT/Metium/wiki) ‹‹
 
-Płyta czołowa jest modułem, gdzie wyświetlana jest lista czujników. Zawiera informacje tj.:
+Connection jest modułem, gdzie wyświetlana jest lista czujników. Zawiera informacje tj.:
 1. **Status w postaci symbolu** - zielony - aktywny / czerwony - nieaktywny 
 2. **Nazwa urządzenia** 
 3. **Wartość** (Value) - wartość pomiaru (podawana w jednostkach odpowiednich dla urządzenia np temperatura, wilgotność itd. )
