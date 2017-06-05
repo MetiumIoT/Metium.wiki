@@ -16,7 +16,7 @@ Należy wybrać:
 Należy wybrać:
 
 1. czujnik z listy,
-2. opcję **chart** znajdującą się nad listą czujników
+2. opcję **Dashboard** znajdującą się nad listą czujników
 3. w zależności od rodzaju informacji jakie interesują użytkownika należy wybrać opcję **data**, aby wyświetlić wykres z danymi rejestrowanymi przez czujnik lub **VCC** aby wyświetlić wykres obrazujący wartości napięcia zasilającego urządzenie
 
 * Określanie zakresów wykresów/diagramów (dotyczy connection i chart)
