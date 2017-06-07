@@ -14,7 +14,7 @@ W oknie, które zostało wyświetlone po wyborze opcji należy wypełnić pola:
 
 ### HOST
 
-* **host num** - numer host
-* **URL** - adres chmury, do której mają zostać przekazywane dane pomiarowe zebrane przez system
-* **Login** - login użytkownika
-* **token-password** - hasło użytkownika, które zostało wygenerowane w programie 
+* **host num** - numer host,
+* **URL** - adres chmury, do której mają zostać przekazywane dane pomiarowe zebrane przez system,
+* **Login** - login użytkownika,
+* **token-password** - hasło użytkownika, które zostało wygenerowane w programie.
