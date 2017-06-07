@@ -5,13 +5,16 @@ W celu zapisu danych pomiarowych w chmurze należy skonfigurować połączenie, 
 
 Aby przejść do konfiguracji należy przejść do opcji **Akcja -> Administration -> Konfiguracja**
 
+W oknie, które zostało wyświetlone po wyborze opcji należy wypełnić pola:
+
 ### CHMURA
 
-W oknie, które zostało wyświetlone po wyborze opcji należy wypełnić pola:
+* **host num** - numer host (dla chmury)
+ 
+
+### HOST
+
 * **host num** - numer host
 * **URL** - adres chmury, do której mają zostać przekazywane dane pomiarowe zebrane przez system
 * **Login** - login użytkownika
 * **token-password** - hasło użytkownika, które zostało wygenerowane w programie 
-
-### HOST
-
