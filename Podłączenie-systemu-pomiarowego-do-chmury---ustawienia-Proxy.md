@@ -1,12 +1,17 @@
-W celu zapisu danych pomiarowych w chmurze należy skonfigurować połączenie, aby umożliwić komunikację pomiędzy systemem IRS, a serwerem. Przed podjęciem konfiguracji należy zebrać dane dotyczące chmury, z którą ma odbywać się połączenie. W tym celu niezbędny jest 
-* adres URL, 
+W celu zapisu danych pomiarowych w chmurze należy skonfigurować połączenie, aby umożliwić komunikację pomiędzy systemem IRS, a serwerem. Przed podjęciem konfiguracji należy zebrać dane dotyczące chmury oraz urządzeń (hostów), z którymi ma odbywać się połączenie. W tym celu niezbędny jest:
+* adres URL , 
 * nazwa użytkownika (login), 
 * hasło (wygenerowane automatycznie).
 
 Aby przejść do konfiguracji należy przejść do opcji **Akcja -> Administration -> Konfiguracja**
 
+### CHMURA
+
 W oknie, które zostało wyświetlone po wyborze opcji należy wypełnić pola:
 * **host num** - numer host
 * **URL** - adres chmury, do której mają zostać przekazywane dane pomiarowe zebrane przez system
 * **Login** - login użytkownika
-* **token-password** - hasło użytkownika, które zostało wygenerowane w programie
+* **token-password** - hasło użytkownika, które zostało wygenerowane w programie 
+
+### HOST
+
