@@ -5,7 +5,7 @@
 1. [Connection](https://github.com/MetiumIoT/Metium/wiki/Plyta_czolowa) to moduł programu, który wyświetla listę czujników. 
 2. [Sensor](https://github.com/MetiumIoT/Metium/wiki/Spot) - lista urządzeń - w tym miejscu można prowadzić edycję urządzeń (zmiana nazwy, określenie położenia, zakresu pomiarów itp.), 
 *  [Database](https://github.com/MetiumIoT/Metium/wiki/Database) - baza danych - podgląd danych, generowanie wykresy,
-3. [Chart](https://github.com/MetiumIoT/Metium/wiki/Dashboard) - odczyty z urządzeń - użytkownik ma możliwość podglądu bieżącego odczytu przedstawione w formie liczbowej lub graficznej,
+3. [Chart](https://github.com/MetiumIoT/Metium/wiki/Chart) - odczyty z urządzeń - użytkownik ma możliwość podglądu bieżącego odczytu przedstawione w formie liczbowej lub graficznej,
 4. [Dashboard](https://github.com/MetiumIoT/Metium/wiki/Chart) - możliwa jest tu wygenerowanie wykresu
 5. [Server](https://github.com/MetiumIoT/Metium/wiki/Server) - informacje techniczne związane z połączeniem urządzeń z serwerem,
 * **Akcja** - przycisk ten zawiera opcje:
