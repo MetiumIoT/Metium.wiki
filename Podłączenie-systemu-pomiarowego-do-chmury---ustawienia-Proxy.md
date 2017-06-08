@@ -16,6 +16,11 @@ W oknie wywołanym przez opcję **Akcja->profil** należy skopiować:
 
 * **token-password** 
 
+W opcji **Administracja -> Operatorzy** należy wybrać użytkownika, następnie przejść do opcji **Uprawnienia** i zaznaczyć **[v]** :
+
+* **zdalny dostęp**
+* **remote request**
+
 ### HOST
 
 W oknie konfiguracyjnym należy wypełnić pola:
