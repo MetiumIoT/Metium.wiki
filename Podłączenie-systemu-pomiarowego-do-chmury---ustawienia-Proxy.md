@@ -12,7 +12,7 @@ W oknie konfiguracyjnym należy wypełnić pola:
 
 * **host num** - numer host (dla chmury)
 
-W oknie wywołanym przez opcję **akcja->profil** należy skopiować:
+W oknie wywołanym przez opcję **Akcja->profil** należy skopiować:
 
 * **token-password** 
 
