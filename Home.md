@@ -10,7 +10,7 @@
 5. [Server](https://github.com/MetiumIoT/Metium/wiki/Server) - informacje techniczne związane z połączeniem urządzeń z serwerem,
 * **Akcja** - przycisk ten zawiera opcje:
 1. [Administration](https://github.com/MetiumIoT/Metium/wiki/Administration) - administracja programem,
-2. **Profil** - konfiguracja użytkownika
+2. **Profil** - konfiguracja profilu użytkownika,
 3. **Logout** - wylogowanie użytkownika z programu.
 
 ### Instrukcje konfiguracyjne
