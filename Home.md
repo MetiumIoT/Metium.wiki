@@ -10,6 +10,8 @@
 5. [Server](https://github.com/MetiumIoT/Metium/wiki/Server) - informacje techniczne związane z połączeniem urządzeń z serwerem,
 * **Akcja** - przycisk ten zawiera opcje:
 1. [Administration](https://github.com/MetiumIoT/Metium/wiki/Administration) - administracja programem,
+2. **Profil** - konfiguracja użytkownika
+3. **Logout** - wylogowanie użytkownika z programu.
 
 ### Instrukcje konfiguracyjne
 * [Jak wyświetlić pomiary na swojej stronie internetowej?](Wyświetlanie-pomiarów-na-stronie-internetowej)
