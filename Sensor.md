@@ -21,8 +21,8 @@ Aby dodać nowe urządzenia należy poprzez wybranie opcji **dopisz** w dolnej c
 Ustawienia w tej zakładce pozwalają skonfigurować rodzaj oraz wartości z zakresu wykresu 
 * **Chart** - rodzaj wykresu w dashboard dla dodawanego urządzenia (**gauge,meter**),
 * **Minimum** - wartość minimalna zakresu pomiarowego,
-* **Optimum low** - optymalnie minimalna wartość zakresu pomiarowego
-* **Optimum high** - optymalnie maksymalna wartość zakresu pomiarowego
+* **Optimum low** - optymalnie minimalna wartość zakresu pomiarowego,
+* **Optimum high** - optymalnie maksymalna wartość zakresu pomiarowego,
 * **Maximum** - wartość maksymalna zakresu pomiarowego.
 
 Po uzupełnieniu pól należy zapisać wprowadzone dane przy użyciu przycisku zatwierdź. Nowe urządzenie pojawi się w programie w ciągu 15 minut.
