@@ -8,9 +8,6 @@ Aby przejść do konfiguracji należy przejść do opcji **Akcja -> Administrati
 
 ### CHMURA
 
-W oknie konfiguracyjnym należy wypełnić pola:
-
-* **host num** - numer host (dla chmury)
 
 W oknie wywołanym przez opcję **Akcja->profil** należy skopiować:
 
@@ -29,3 +26,7 @@ W oknie konfiguracyjnym należy wypełnić pola:
 * **URL** - adres chmury, do której mają zostać przekazywane dane pomiarowe zebrane przez system,
 * **Login** - login użytkownika,
 * **token-password** - hasło, które zostało wygenerowane w programie zainstalowanym na chmurze (należy wkleić skopiowaną wcześniej wartość).
+
+### Problemy z synchronizacją
+Gdy konfiguracja została przeprowadzona w sposób przedstawiony powyżej jednak synchronizacją nie powiodła się należy sprawdzić komunikaty w konsoli urządzenia, które ma nawiązać połączenie z chmurą. W przypadku wyświetlenia komunikatu:
+* **HTTPSend internal connection error** jest to informacja o brakujących plikach w programie libeay32.dll oraz ssleay32.dll
