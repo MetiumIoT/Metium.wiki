@@ -1,3 +1,4 @@
+[Home](https://github.com/MetiumIoT/Metium/wiki) ‹‹
 Uzupełnianie pól przy dopisywaniu/edycji
 ### Dane
 * Nazwa - nazwa urządzenia
