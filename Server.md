@@ -9,7 +9,7 @@ W tabeli znajdują się kolumny:
 * **Connection** - informuje o statusie podłączenia urządzenia: 
   * server [1] 
   * slave [nr]
-  * remote [remote_id : nr] - CHMURA: połączone sensory z jednostki centralnej 
+  * remote [remote_id : nr] - [CHMURA](Pod%C5%82%C4%85czenie-systemu-pomiarowego-do-chmury---ustawienia-Proxy): połączone sensory z jednostki centralnej 
 W nawiasie kwadratowym podawany jest numer urządzenia podłączanego w sieci.
 
 * **RSSI** - zawiera informacje na temat zasięgu odbieranego przez serwer - siła sygnału, podawana w dBm.
