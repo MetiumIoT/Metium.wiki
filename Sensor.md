@@ -13,15 +13,16 @@ Aby dodać nowe urządzenia należy poprzez wybranie opcji **dopisz** w dolnej c
 * **Transmiter** - możliwość wykorzystania czujnika dodatkowo jako urządzenie transmitujące sygnał innego urządzenia,
 * **Steering** - możliwość wykorzystania czujnika dodatkowo jako urządzenie sterujące sygnałem,
 
-* **host** - CHMURA: numer serwera hosta, z którego są czytane sensory (jednostki centralnej)*,
-* **remote id** - CHMURA: numer id sensora na hoście, z którego są czytane sensory (jednostki centralnej),
+* **host** - CHMURA: numer serwera hosta, z którego są czytane sensory (jednostki centralnej) 1),
+* **remote id** - CHMURA: numer id sensora na hoście, z którego są czytane sensory,
 
 * **Rodzaj** - należy dokonać selekcji typu dodawanego urządzenia,
 * **Icon** - (opcjonalnie) istnieje możliwość wybrania ikony dla danego urządzenia, która jest widoczna w module Dashboard,
 * **Group** - (opcjonalnie) pozwala na przypisanie urządzenia do określonej grupy urządzeń pomiarowych,
 * **Address** - adres nadawany przez program na daną sesję połączeniową, pozwala programowi zidentyfikować urządzenie oraz należące do niego dane.
 
-* powiązane z numerem wprowadzonym na host - w opcji **kofiguracja** pole: _host_
+UWAGI
+1) powiązane z numerem wprowadzonym na host - w opcji **kofiguracja** pole: _host_
 
 ### Zakładka value3
 Ustawienia w tej zakładce pozwalają skonfigurować rodzaj oraz wartości z zakresu wykresu 
