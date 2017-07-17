@@ -1,3 +1,4 @@
+[Home](https://github.com/MetiumIoT/Metium/wiki) ‹‹
 Aby uruchomić czujnik pomiaru CO2 współpracującym z RPI 0 należy w:
 
 ### Administration -> Konfiguracja
