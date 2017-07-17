@@ -1,3 +1,5 @@
+[Home](https://github.com/MetiumIoT/Metium/wiki) ‹‹
+
 ### Profil użytkownika 
 
 Pola, które należy wypełnić lub można edytować:
