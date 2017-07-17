@@ -1,4 +1,5 @@
 [Home](https://github.com/MetiumIoT/Metium/wiki) ‹‹
+
 W celu zapisu danych pomiarowych w chmurze należy skonfigurować połączenie, aby umożliwić komunikację pomiędzy systemem IRS, a serwerem. Przed podjęciem konfiguracji należy zebrać dane dotyczące chmury oraz urządzeń (hostów), z którymi ma odbywać się połączenie. W tym celu niezbędny jest:
 * adres URL chmury oraz hosta 
 * nazwa użytkownika (login) hosta, 
