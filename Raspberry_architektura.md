@@ -5,6 +5,7 @@ Należy ustawić datę i godzinę:
 * date --set YYYY-MM-DD
 * date --set HH:MM:SS
 
+
 ## Katalogi 
 Należy założyć katalogi:
 * /bat - skrypty
