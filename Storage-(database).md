@@ -1,6 +1,6 @@
 [Home](https://github.com/MetiumIoT/Metium/wiki) ‹‹
 
-Database jest modułem, który zawiera wszystkie zapisy danych przesyłanych przez urządzenia. 
+Storage jest modułem, który zawiera wszystkie zapisy danych przesyłanych przez urządzenia. 
 
 ### Pola z danymi zapisywane w bazie
 Odczyty sensorów:
@@ -31,8 +31,8 @@ W opcji setup możliwe jest skonfigurowanie urządzenia.
 
 ### Wyświetlenie zapisów dotyczących określonych urządzeń
 
-W module database istnieje możliwość wyodrębnienia zapisów znajdujących się w bazie danych dotyczących wyłącznie określonego czujnika poprzez wybranie go w filtrze znajdującym się na listą zapisów bazy.
+W module Storage istnieje możliwość wyodrębnienia zapisów znajdujących się w bazie danych dotyczących wyłącznie określonego czujnika poprzez wybranie go w filtrze znajdującym się na listą zapisów bazy.
 
 ### Wyświetlanie zapisów serwisowych
 
-W module Database istnieje możliwość wyświetlenia tylko zapisów serwisowych ( hello, knock ) poprzez wybranie w filtrze opcji **sterowanie** ( opcja znajduje się w dolnej części okna poniżej listy zapisów w bazie ).
+W module Storage istnieje możliwość wyświetlenia tylko zapisów serwisowych ( hello, knock ) poprzez wybranie w filtrze opcji **sterowanie** ( opcja znajduje się w dolnej części okna poniżej listy zapisów w bazie ).
