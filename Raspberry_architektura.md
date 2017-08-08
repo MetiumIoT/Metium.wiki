@@ -11,6 +11,10 @@ Należy założyć katalogi:
 * /bat - skrypty
 * /opt/madar - dane + program irsmadar
 
+## Biblioteki ssl i crypto
+Należy stworzyć linki symboliczne 
+* ln -s /usr/lib/arm-linux-gnueabihf/libcrypto.so.1.0.0 /usr/lib/libcrypto.so
+* ln -s /usr/lib/arm-linux-gnueabihf/libssl.so.1.0.0 /usr/lib/libssl.so
 ## Autostart
 Dodany zapis pozwala na to, by program uruchamiał się po restarcie raspberry:
 
