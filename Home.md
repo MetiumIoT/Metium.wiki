@@ -16,6 +16,7 @@
 
 ### Instrukcje konfiguracyjne
 * [Jak wyświetlić pomiary na swojej stronie internetowej?](Wyświetlanie-pomiarów-na-stronie-internetowej)
+* [Jak ustawić powiadomienia mailem?](Powiadomienia-mail)
 * [[WebApi]]
 * [Podłączenie systemu pomiarowego do chmury ustawienia Proxy](https://github.com/MetiumIoT/Metium/wiki/Pod%C5%82%C4%85czenie-systemu-pomiarowego-do-chmury---ustawienia-Proxy)
 * [Konfiguracja czujnika pomiaru CO2](https://github.com/MetiumIoT/Metium/wiki/Konfiguracja-czujnika-pomiaru-CO2)
