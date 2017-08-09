@@ -10,3 +10,7 @@ Więcej informacji [BLOG: Wysyłanie poczty e-mail z Madara - konfiguracja ](htt
 
 ## Adres, na który ma być wysyłany email
 Zdefiniować operatora w opcji **Administration - Users** i wprowadzić adres, na który ma być wysyłana wiadomość w polu _E-mail_.
+
+## Konfiguracja czujnika
+* Opiekun - wybrać operatora z adresem email
+Ustawić wartości graniczne - zakładka [parametry] - sekcja `value`
