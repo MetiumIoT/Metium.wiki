@@ -2,7 +2,7 @@
 # Metium
 
 ## Program IRS 
-1. [Connection](https://github.com/MetiumIoT/Metium/wiki/Plyta_czolowa) to moduł programu, który wyświetla listę czujników. 
+1. [Connection](https://github.com/MetiumIoT/Metium/wiki/Connection) to moduł programu, który wyświetla listę czujników. 
 1. [Sensor](https://github.com/MetiumIoT/Metium/wiki/Sensor) - lista urządzeń - w tym miejscu można prowadzić edycję urządzeń (zmiana nazwy, określenie położenia, zakresu pomiarów itp.), 
 1.  [Storage](https://github.com/MetiumIoT/Metium/wiki/Storage-(database)) - baza danych - podgląd danych, generowanie wykresy,
 1. [Chart](https://github.com/MetiumIoT/Metium/wiki/Chart) - odczyty z urządzeń - użytkownik ma możliwość podglądu bieżącego odczytu przedstawione w formie liczbowej lub graficznej,
