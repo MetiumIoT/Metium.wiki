@@ -22,8 +22,8 @@
 * [Konfiguracja czujnika pomiaru CO2](https://github.com/MetiumIoT/Metium/wiki/Konfiguracja-czujnika-pomiaru-CO2)
 
 
-## Raspberry Pi
-* Opis i [architektura rozwiązania](https://github.com/MetiumIoT/Metium/wiki/Raspberry_architektura) na serwerze.
+## Jednostka centralna
+* Opis i [architektura rozwiązania](https://github.com/MetiumIoT/Metium/wiki/Raspberry_architektura) na serwerze (jednostce centralnej).
 
 # Inne
 * Zestaw [instalacyjno - serwisowy](https://github.com/MetiumIoT/Metium/wiki/Lista_do_instalacji)
