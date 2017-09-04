@@ -1,5 +1,7 @@
-
 # Metium
+
+## Jednostka centralna
+* Opis i [architektura rozwiązania](https://github.com/MetiumIoT/Metium/wiki/Raspberry_architektura) na serwerze (jednostce centralnej).
 
 ## Program IRS 
 1. [Connection](https://github.com/MetiumIoT/Metium/wiki/Connection) to moduł programu, który wyświetla listę czujników. 
@@ -21,9 +23,6 @@
 * [Podłączenie systemu pomiarowego do chmury ustawienia Proxy](https://github.com/MetiumIoT/Metium/wiki/Pod%C5%82%C4%85czenie-systemu-pomiarowego-do-chmury---ustawienia-Proxy)
 * [Konfiguracja czujnika pomiaru CO2](https://github.com/MetiumIoT/Metium/wiki/Konfiguracja-czujnika-pomiaru-CO2)
 
-
-## Jednostka centralna
-* Opis i [architektura rozwiązania](https://github.com/MetiumIoT/Metium/wiki/Raspberry_architektura) na serwerze (jednostce centralnej).
 
 # Inne
 * Zestaw [instalacyjno - serwisowy](https://github.com/MetiumIoT/Metium/wiki/Lista_do_instalacji)
