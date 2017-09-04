@@ -1,5 +1,10 @@
 [Home](https://github.com/MetiumIoT/Metium/wiki) ‹‹
+# Struktura
+* Program: /opt/madar/irsmadar
+* Katalog roboczy: /opt/madar/
+* Katalog ze skryptami: /bat
 
+# Ustawienia
 ## Data i godzina
 Należy ustawić datę i godzinę:
 * date --set YYYY-MM-DD
