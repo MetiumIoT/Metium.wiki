@@ -1,8 +1,8 @@
 [Home](https://github.com/MetiumIoT/Metium/wiki) ‹‹
 # Struktura
 * Program: ``/opt/madar/irsmadar``
-* Katalog roboczy: /opt/madar/
-* Katalog ze skryptami: /bat
+* Katalog roboczy: ``/opt/madar/``
+* Katalog ze skryptami: ``/bat``
 
 # Ustawienia
 ## Data i godzina
