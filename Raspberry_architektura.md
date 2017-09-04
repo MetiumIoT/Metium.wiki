@@ -1,6 +1,6 @@
 [Home](https://github.com/MetiumIoT/Metium/wiki) ‹‹
 # Struktura
-* Program: /opt/madar/irsmadar
+* Program: ``/opt/madar/irsmadar``
 * Katalog roboczy: /opt/madar/
 * Katalog ze skryptami: /bat
 
