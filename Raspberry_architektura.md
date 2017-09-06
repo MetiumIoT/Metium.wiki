@@ -53,10 +53,12 @@ echo "restart irsmadar $(date)" >> /bat/mob.log
 irsupdate
 ```
 ./irsstop
+cd /opt/madar
 rm ./irsmadar.1
 mv ./irsmadar ./rcpmadar.1
 wget http://emadar.eu/demo/irsmadar
 chmod a+x ./irsmadar
+cd /bat
 ./irsstart
 echo done
 #./irsmadar  
