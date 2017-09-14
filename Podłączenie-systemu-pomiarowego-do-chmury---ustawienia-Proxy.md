@@ -8,7 +8,7 @@ Należy utworzyć operatora, który będzie symulował dane urządzenie (jednost
 W tym celu w opcji **Administracja -> Operatorzy** należy utworzyć użytkownika, następnie zaznaczyć go na liście i kliknąć klawisz **Uprawnienia** i zaznaczyć **[v]** 
 * **zdalny dostęp**
 * **remote request**
-Jednocześnie należy skopiować zawartość pola **token-password**, która będzie wymagana do ustawienia konfiguracji HOSTA
+* Jednocześnie należy skopiować zawartość pola **token-password**, która będzie wymagana do ustawienia konfiguracji HOSTA
 
 ### HOST
 Konfigurację hosta należy przeprowadzić w opcji **Akcja -> Administration -> Konfiguracja**
