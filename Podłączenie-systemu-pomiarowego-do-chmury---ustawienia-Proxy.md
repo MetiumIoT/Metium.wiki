@@ -1,32 +1,22 @@
 [Home](https://github.com/MetiumIoT/Metium/wiki) ‹‹
-
-W celu zapisu danych pomiarowych w chmurze należy skonfigurować połączenie, aby umożliwić komunikację pomiędzy systemem IRS, a serwerem. Przed podjęciem konfiguracji należy zebrać dane dotyczące chmury oraz urządzeń (hostów), z którymi ma odbywać się połączenie. W tym celu niezbędny jest:
-* adres URL chmury oraz hosta 
-* nazwa użytkownika (login) hosta, 
-* hasło (wygenerowane automatycznie) token_password.
-
-Aby przejść do konfiguracji należy przejść do opcji **Akcja -> Administration -> Konfiguracja**
-
+Odczyty z czujników zapisywane są w jednostce centralnej - jest możliwość przesyłania tych danych z jednostki centralnej (wielu jednostek centralnych) na kont w chmurze.
+Aby możliwy był zapis danych pomiarowych w chmurze należy skonfigurować połączenie czyli umożliwić komunikację pomiędzy systemem Metium, a serwerem. 
+Należy wykonać konfigurację chmury oraz hosta (jednostki centralnej).
 
 ### CHMURA
-
-
-W oknie wywołanym przez opcję **Akcja->profil** należy skopiować:
-
-* **token-password** 
-
-W opcji **Administracja -> Operatorzy** należy wybrać użytkownika, następnie przejść do opcji **Uprawnienia** i zaznaczyć **[v]** :
-
+Należy utworzyć operatora, który będzie symulował dane urządzenie (jednostkę centalną).
+W tym celu w opcji **Administracja -> Operatorzy** należy utworzyć użytkownika, następnie zaznaczyć go na liście i kliknąć klawisz **Uprawnienia** i zaznaczyć **[v]** 
 * **zdalny dostęp**
 * **remote request**
+Jednocześnie należy skopiować zawartość pola **token-password**, która będzie wymagana do ustawienia konfiguracji HOSTA
 
 ### HOST
+Konfigurację hosta należy przeprowadzić w opcji **Akcja -> Administration -> Konfiguracja**
+Na wyświetlonym ekranie wypełnić pola:
 
-W oknie konfiguracyjnym należy wypełnić pola:
-
-* **host num** - numer host urządzenia,
+* **host num** - numer host urządzenia (wybrany przez użytkownika),
 * **URL** - adres chmury, do której mają zostać przekazywane dane pomiarowe zebrane przez system,
-* **Login** - login użytkownika,
+* **Login** - login utworzonego użytkownika,
 * **token-password** - hasło, które zostało wygenerowane w programie zainstalowanym na chmurze (należy wkleić skopiowaną wcześniej wartość).
 
 ### Problemy z synchronizacją
