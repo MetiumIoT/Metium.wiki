@@ -1,5 +1,5 @@
 [Home](https://github.com/MetiumIoT/Metium/wiki) ‹‹
-Odczyty z czujników zapisywane są w jednostce centralnej - jest możliwość przesyłania tych danych z jednostki centralnej (wielu jednostek centralnych) na kont w chmurze.
+Odczyty z czujników zapisywane są w jednostce centralnej - jest możliwość przesyłania tych danych z jednostki centralnej (wielu jednostek centralnych) na konto w chmurze.
 Aby możliwy był zapis danych pomiarowych w chmurze należy skonfigurować połączenie czyli umożliwić komunikację pomiędzy systemem Metium, a serwerem. 
 Należy wykonać konfigurację chmury oraz hosta (jednostki centralnej).
 
