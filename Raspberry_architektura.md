@@ -32,7 +32,7 @@ Dodany zapis pozwala na to, by program uruchamiał się po restarcie raspberry:
 ```
 
 
-## Serwer - dodarkowe oprogramowanie
+## Serwer - dodatkowe oprogramowanie
 ```
 apt-get install mc
 apt-get install zip
