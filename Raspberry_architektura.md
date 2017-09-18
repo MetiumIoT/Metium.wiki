@@ -16,7 +16,9 @@ Należy założyć katalogi:
 * /bat -    Do katalogu `/bat` wgrać skrypty :  [github](https://github.com/MetiumIoT/Metium/tree/master/install)
   [zip](http://emadar.eu/demo/irsbat.zip)
 
-aby pobrać bezpośrednio na jednostkę centralną można posłużyć się poleceniem: ` wget http://emadar.eu/demo/irsbat.zip`
+aby pobrać bezpośrednio na jednostkę centralną można posłużyć się poleceniem: 
+
+` wget http://emadar.eu/demo/irsbat.zip`
 
 * /opt/madar - dane + program irsmadar
 
