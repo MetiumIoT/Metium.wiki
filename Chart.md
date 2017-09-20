@@ -1,6 +1,6 @@
 [Home](https://github.com/MetiumIoT/Metium/wiki) ‹‹
 
-W tym module istnieje możliwość wygenerowania wykresów wartości mierzonych lub zasilania wybranego wcześniej urządzenia.
+W tym module istnieje możliwość wygenerowania wykresów wartości mierzonych lub zasilania wybranego urządzenia.
 Wykres generowany jest domyślnie na podstawie ostatnio pozyskanych danych.
 # Inne sposoby uzyskania wykresów:
 
