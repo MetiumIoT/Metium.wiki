@@ -1,25 +1,47 @@
 [Home](https://github.com/MetiumIoT/Metium/wiki) ‹‹
 
 # WebApi
-## connection
- 
-request: 
+Api to communicate with Metium. To prepare Api you have to create user with "remote access" permission. Then you make request to your page with specific params:
 
-    ``http://127.0.0.1:8001/json.htm?name=RPI;pass=6eaiLmzne6LMWNPY7YL66Q==;report=connection;``
+## connection -  check the connected devices (same info as in "Connection" panel)
+### request: 
 
-response: 
+```
+GET http://127.0.0.1:8001/json.htm?
+name={user-name};
+pass={full-user-pass};
+report=connection;
+```
 
-```JSON
+### response: 
+
+```JSON:
     {"time":1494761980401,"connection":[{"name":"","MAC":"00000000","addr":"","VCC":""},{"name":"hx711","MAC":"00190000","addr":"","VCC":""},{"name":"T - mmax zew","MAC":"00002200","addr":"","VCC":""},{"name":"T - mmax 2","MAC":"00210001","addr":"","VCC":""},{"name":"T - Biurko A1","MAC":"00170302","addr":"","VCC":""},{"name":"T - WC A5","MAC":"0017031F","addr":"","VCC":""},{"name":"T - temp A8","MAC":"00170383","addr":"","VCC":""},{"name":"T - Podloga A9","MAC":"001703FA","addr":"","VCC":""},{"name":"T - Okno u E_R temp2","MAC":"0017024C","addr":"","VCC":""},{"name":"T - Sufit A4","MAC":"00170485","addr":"","VCC":""},{"name":"K - mc6553","MAC":"00230000","addr":"","VCC":""},{"name":"test","MAC":"00130020","addr":"","VCC":""},{"name":"T - Zielona antena","MAC":"00170312","addr":"","VCC":""},{"name":"T - Antena WiFi","MAC":"001701ED","addr":"","VCC":""},{"name":"P - Monitor 1","MAC":"00220030","addr":"","VCC":""},{"name":"P - Komputer2","MAC":"00220031","addr":"","VCC":""},{"name":"K - Drzwi lazienki","MAC":"00230002","addr":"","VCC":""}]}
 ```
    
-## measure
+## measure - same as periodic report
 
-parameters:
-* mac - MAC address
+### parameters:
+* mac - sensors' MAC address
 * fromtime - unix time msec
 * tilltime - unix time msec
-* raster  - step between value (1 - month, 2 - days, 3 - hour, 4 - min, 5 - sec)
+* raster  - step between value (1 - month,2 - week, 3 - days, 4 - hour, 5 - min, 6 - sec)
+```
+GET http://127.0.0.1:8001/json.htm?
+name={user-name};
+pass={full-user-pass};
+report=measure;
+mac={MAC};
+fromtime={from-time};
+tilltime={till-time};
+param=3;
+raster={raster};
+```
+
+### resposnse: 
+```
+[ 0, 21.5, 20.8, 20.6, 20.5 ]
+```
 
 ## oscilloscope
   for fast changed signals (eq.heart preasure)
@@ -27,4 +49,3 @@ parameters:
 * mac - MAC address
 * fromtime - unix time msec
 * tilltime - unix time msec
-
