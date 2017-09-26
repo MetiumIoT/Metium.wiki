@@ -12,7 +12,7 @@ W opcji **Administracja -> Operatorzy** należy utworzyć użytkownika, następn
 * Jednocześnie należy skopiować zawartość pola **token-password**, która będzie wymagana do ustawienia konfiguracji HOSTA
 
 ### HOST
-Konfigurację hosta należy przeprowadzić w opcji **Akcja -> Administration -> Konfiguracja**
+Konfigurację hosta należy przeprowadzić w opcji **Akcja -> Administracja -> Konfiguracja**
 Na wyświetlonym ekranie wypełnić pola:
 
 * **host num** - numer host urządzenia (wybrany przez użytkownika),
@@ -21,5 +21,8 @@ Na wyświetlonym ekranie wypełnić pola:
 * **token-password** - hasło, które zostało wygenerowane w CHMURZE (należy wkleić skopiowaną wcześniej wartość).
 
 ### Problemy z synchronizacją
-Gdy konfiguracja została przeprowadzona w sposób przedstawiony powyżej jednak synchronizacją nie powiodła się należy sprawdzić komunikaty w konsoli urządzenia, które ma nawiązać połączenie z chmurą. W przypadku wyświetlenia komunikatu:
-* **HTTPSend internal connection error** jest to informacja o brakujących plikach w programie libeay32.dll oraz ssleay32.dll
+####Brak ustawień ssl
+1. sprawdzić komunikaty w konsoli urządzenia, które ma nawiązać połączenie z chmurą. W przypadku wyświetlenia komunikatu:
+` **HTTPSend internal connection error** jest to informacja o brakujących plikach w programie libeay32.dll oraz ssleay32.dll`.
+
+Sprawdzenie
