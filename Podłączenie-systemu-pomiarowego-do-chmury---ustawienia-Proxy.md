@@ -11,7 +11,7 @@ W opcji **Administracja -> Operatorzy** należy utworzyć użytkownika, następn
 * **remote request**
 * Jednocześnie należy skopiować zawartość pola **token-password**, która będzie wymagana do ustawienia konfiguracji HOSTA
 
-UWAGA - w chmurze muszą zostać dodane do listy czujniki (sensory) z hosta.
+UWAGA - w chmurze muszą zostać dodane do listy czujniki (sensory) z hosta - [Sensor](https://github.com/MetiumIoT/Metium/wiki/Sensor) .
 
 ## HOST
 Konfigurację hosta należy przeprowadzić w opcji **Akcja -> Administracja -> Konfiguracja**
