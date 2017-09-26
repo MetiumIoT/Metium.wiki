@@ -13,7 +13,7 @@
 1. [Dashboard](https://github.com/MetiumIoT/Metium/wiki/Dashboard) - możliwa jest tu wygenerowanie wykresu
 1. [Server](https://github.com/MetiumIoT/Metium/wiki/Server) - informacje techniczne związane z połączeniem urządzeń z serwerem,
 
-* **Akcja** - 
+**Akcja**  
 1. [Administration](https://github.com/MetiumIoT/Metium/wiki/Administration) - administracja programem,
 2.  [Profil](https://github.com/MetiumIoT/Metium/wiki/Profil) racja profilu użytkownika,
 3. **Logout** - wylogowanie użytkownika z programu.
