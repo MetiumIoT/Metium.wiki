@@ -33,6 +33,7 @@ Na wyświetlonym ekranie wypełnić pola:
 Należy stworzyć linki symboliczne:
 
 `    ln -s /usr/lib/arm-linux-gnueabihf/libcrypto.so.1.0.0 /usr/lib/libcrypto.so`
+
 `    ln -s /usr/lib/arm-linux-gnueabihf/libssl.so.1.0.0 /usr/lib/libssl.so`
 
 Więcej: [Instalacja i konfiguracja](https://github.com/MetiumIoT/Metium/wiki/Raspberry_instalacja)
