@@ -4,14 +4,14 @@ Odczyty z czujników zapisywane są w jednostce centralnej - jest możliwość p
 
 Należy skonfigurować połączenie dla chmury oraz hosta (jednostki centralnej).
 
-### CHMURA
+## CHMURA
 Należy utworzyć operatora, który będzie służył do komunikacji z urządzeniem (jednostkę centalną).
 W opcji **Administracja -> Operatorzy** należy utworzyć użytkownika, następnie zaznaczyć go na liście i kliknąć klawisz **Uprawnienia** i zaznaczyć **[v]** 
 * **zdalny dostęp**
 * **remote request**
 * Jednocześnie należy skopiować zawartość pola **token-password**, która będzie wymagana do ustawienia konfiguracji HOSTA
 
-### HOST
+## HOST
 Konfigurację hosta należy przeprowadzić w opcji **Akcja -> Administracja -> Konfiguracja**
 Na wyświetlonym ekranie wypełnić pola:
 
@@ -20,9 +20,16 @@ Na wyświetlonym ekranie wypełnić pola:
 * **Login** - login utworzonego użytkownika w CHMURZE,
 * **token-password** - hasło, które zostało wygenerowane w CHMURZE (należy wkleić skopiowaną wcześniej wartość).
 
-### Problemy z synchronizacją
-####Brak ustawień ssl
-1. sprawdzić komunikaty w konsoli urządzenia, które ma nawiązać połączenie z chmurą. W przypadku wyświetlenia komunikatu:
-` **HTTPSend internal connection error** jest to informacja o brakujących plikach w programie libeay32.dll oraz ssleay32.dll`.
+## Problemy z synchronizacją
+###Brak ustawień ssl
+* Sprawdzić komunikaty w konsoli urządzenia, które ma nawiązać połączenie z chmurą. Problem z ssl wystąpił, w przypadku wyświetlenia komunikatu:
 
-Sprawdzenie
+` **HTTPSend internal connection error** `.
+
+* Sprawdzenie uruchomienia programu irsmadar w trybie ssl
+
+1. W /opt/madar/ wpisać komendę: `./irsmadar -ssl PORT 8001`
+2. Sprawdzić działanie: https://nr_IP:8001/
+
+Rozwiązanie: 
+
