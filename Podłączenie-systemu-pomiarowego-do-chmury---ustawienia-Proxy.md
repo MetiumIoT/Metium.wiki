@@ -11,11 +11,13 @@ W opcji **Administracja -> Operatorzy** należy utworzyć użytkownika, następn
 * **remote request**
 * Jednocześnie należy skopiować zawartość pola **token-password**, która będzie wymagana do ustawienia konfiguracji HOSTA
 
+UWAGA - w chmurze muszą zostać dodane do listy czujniki (sensory) z hosta.
+
 ## HOST
 Konfigurację hosta należy przeprowadzić w opcji **Akcja -> Administracja -> Konfiguracja**
 Na wyświetlonym ekranie wypełnić pola:
 
-* **host num** - numer host urządzenia (wybrany przez użytkownika),
+* **host num** - numer host urządzenia (liczba 1..250) wpisywany przez użytkownika, unikalny dla danej chmury,
 * **URL** - adres chmury, do której mają zostać przekazywane dane pomiarowe zebrane przez system,
 * **Login** - login utworzonego użytkownika w CHMURZE,
 * **token-password** - hasło, które zostało wygenerowane w CHMURZE (należy wkleić skopiowaną wcześniej wartość).
