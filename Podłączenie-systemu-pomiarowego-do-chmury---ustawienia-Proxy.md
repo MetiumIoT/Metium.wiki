@@ -30,4 +30,7 @@ Na wyświetlonym ekranie wypełnić pola:
 2. Sprawdzić działanie: https://nr_IP:8001/
 
 Rozwiązanie: 
-
+Należy stworzyć linki symboliczne:
+`    ln -s /usr/lib/arm-linux-gnueabihf/libcrypto.so.1.0.0 /usr/lib/libcrypto.so`
+`    ln -s /usr/lib/arm-linux-gnueabihf/libssl.so.1.0.0 /usr/lib/libssl.so`
+Więcej: 
