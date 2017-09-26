@@ -21,16 +21,18 @@ Na wyświetlonym ekranie wypełnić pola:
 * **token-password** - hasło, które zostało wygenerowane w CHMURZE (należy wkleić skopiowaną wcześniej wartość).
 
 ## Problemy z synchronizacją
-### Brak ustawień ssl
+### Brak ustawień bibliotek ssl i crypto
+
 * Sprawdzić komunikaty w konsoli urządzenia, które ma nawiązać połączenie z chmurą. Problem z ssl wystąpił, w przypadku wyświetlenia komunikatu: ` **HTTPSend internal connection error** `.
 
 * Sprawdzenie uruchomienia programu irsmadar w trybie ssl
 
 1. W /opt/madar/ wpisać komendę: `./irsmadar -ssl PORT 8001`
-2. Sprawdzić działanie: https://nr_IP:8001/
+2. Sprawdzić działanie: https://nr_IP:8001/ - brak ustawień, jeśli program się nie uruchomi
 
-Rozwiązanie: 
 Należy stworzyć linki symboliczne:
+
 `    ln -s /usr/lib/arm-linux-gnueabihf/libcrypto.so.1.0.0 /usr/lib/libcrypto.so`
 `    ln -s /usr/lib/arm-linux-gnueabihf/libssl.so.1.0.0 /usr/lib/libssl.so`
-Więcej: 
+
+Więcej: [Instalacja i konfiguracja](https://github.com/MetiumIoT/Metium/wiki/Raspberry_instalacja)
