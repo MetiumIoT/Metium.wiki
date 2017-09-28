@@ -16,5 +16,14 @@
 UWAGA - podpięcie możliwe tylko przy restarcie
 
 ----
+
+## Torba serwisowa
 1. Laptop
+1. Ładowarka laptopa
 1. Kabel Ethernet
+1. Kabel HDMI
+1. Śrubokręt + i -
+1. Multimetr
+1. Baterie AA, aa, CR (rezerwa)
+1. Czujnik temperatury (rezerwa)
+
