@@ -4,6 +4,7 @@
 
 * Opis i architektura  jednostki centralnej.
 * [Instalacja i konfiguracja](https://github.com/MetiumIoT/Metium/wiki/Raspberry_instalacja) - Raspberry jako jednostka centralna
+* Zestaw [instalacyjno - serwisowy](https://github.com/MetiumIoT/Metium/wiki/Lista_do_instalacji)
 
 ## Program IRS 
 1. [Connection](https://github.com/MetiumIoT/Metium/wiki/Connection) to moduł programu, który wyświetla listę czujników. 
@@ -27,8 +28,6 @@
 
 
 # Inne
-* Zestaw [instalacyjno - serwisowy](https://github.com/MetiumIoT/Metium/wiki/Lista_do_instalacji)
-
 ### Metium blog
 * [Strona główna metium.blogspot.com](http://metium.blogspot.com/)
 * [Nawigacja po programie IRS](http://metium.blogspot.com/2017/04/nawigacja-po-programie-irs.html)
