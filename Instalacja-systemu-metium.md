@@ -1,3 +1,4 @@
+[Home](https://github.com/MetiumIoT/Metium/wiki) ‹‹
 # Podłączenie Jednostki Centralnej (rasbperry)
 ## Do prądu
 Po podłączeniu Jednostki Centralnej powinien uruchomić się program irsmadar, tak skonfigurowany by czujniki były widoczne w systemie.
