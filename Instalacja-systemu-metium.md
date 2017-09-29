@@ -16,7 +16,10 @@ Login i hasło podane jest w zestawie.
 
 ## Sprawdzenie poprawności działania systemu
 1. Po zalogowaniu do systemu w opcji [Serwer](server) powinny być widoczne wszystkie sensory.
-2. Zapisy powinny być również widoczne na zsynchronizowanej chmurze. Adres i hasła podane są w zestawie.
+2. Zapisy powinny być również widoczne na zsynchronizowanej chmurze. 
+Zobacz: [Podłączenie systemu pomiarowego do chmury ustawienia Proxy](https://github.com/MetiumIoT/Metium/wiki/Pod%C5%82%C4%85czenie-systemu-pomiarowego-do-chmury---ustawienia-Proxy)
+
+Adres i hasła podane są w zestawie.
 
 
 ## Najczęstsze przyczyny braku połączenia
