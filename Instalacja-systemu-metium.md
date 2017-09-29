@@ -3,16 +3,15 @@
 Po podłączeniu Jednostki Centralnej powinien uruchomić się program irsmadar, tak skonfigurowany by czujniki były widoczne w systemie.
 
 ## Poprzez kabel Ethernet do sieci.
-1. Ustalenie adresu IP w sieci
+1. Ustalenie adresu IP w sieci 
+***
 
 ⇒ Jeśli są problem z ustaleniem adresu IP na routerze można sprawdzić aktualne IP komputera wpiętego w sieć i sprawdzić numery "w pobliżu".
 
 1. Uruchomienie lokalne programu w przeglądarce
-
 Lokalnie (na komputerze w tej samej sieci) podając adres IP.
 
 1. Logowanie
-
 Login i hasło podane jest w zestawie.
 
 ## Sprawdzenie poprawności działania
