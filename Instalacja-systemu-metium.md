@@ -16,7 +16,9 @@ Login i hasło podane jest w zestawie.
 
 ## Sprawdzenie poprawności działania systemu
 1. Po zalogowaniu do systemu w opcji [Serwer](server) powinny być widoczne wszystkie sensory.
-2. Zapisy powinny być również widoczne na zsynchronizowanej chmurze.
+2. Zapisy powinny być również widoczne na zsynchronizowanej chmurze. Adres i hasła podane są w zestawie.
+
+
 ## Najczęstsze przyczyny braku połączenia
 ### Kanał radia
 Czujniki i Jednostka Centralna muszą nadawać i odbierać na tym samym kanale.
