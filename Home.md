@@ -20,6 +20,7 @@
 3. **Logout** - wylogowanie użytkownika z programu.
 
 ### Instrukcje konfiguracyjne
+* [Instalacja systemu - na co  zwrócić uwagę?](Instalacja-systemu-metium)
 * [Jak wyświetlić pomiary na swojej stronie internetowej?](Wyświetlanie-pomiarów-na-stronie-internetowej)
 * [Jak ustawić powiadomienia mailem?](Powiadomienia-mail)
 * [[WebApi]]
