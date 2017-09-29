@@ -5,6 +5,6 @@ Moduł pozwala na zarządzanie programem oraz umożliwia konfigurację związan�
 Opcje dostępne w module:
 * **archiwizacja** - pobranie zarchiwizowanych danych z bazy
 * **LOG** - załadowane pliki logów
-* **konfiguracja** - konfiguracja urządzeń
+* [konfiguracja](konfiguracja) - konfiguracja urządzeń
 * **operatorzy** - konfiguracja uprawnień użytkowników
 
