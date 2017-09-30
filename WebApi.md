@@ -7,7 +7,7 @@ Api to communicate with Metium. To prepare Api you have to create user with "rem
 ### request: 
 
 ```
-GET http://127.0.0.1:8001/json.htm?
+GET http://192.168.10.100:8001/json.htm?
 name={user-name};
 pass={full-user-pass};
 report=connection;
@@ -27,7 +27,7 @@ report=connection;
 * tilltime - unix time msec
 * raster  - step between value (1 - month,2 - week, 3 - days, 4 - hour, 5 - min, 6 - sec)
 ```
-GET http://127.0.0.1:8001/json.htm?
+GET http://192.168.10.100:8001/json.htm?
 name={user-name};
 pass={full-user-pass};
 report=measure;
