@@ -12,6 +12,9 @@ name={user-name};
 pass={full-user-pass};
 report=connection;
 ```
+For example:
+
+http://192.168.10.100:8001/json.htm?name={user-name};pass={full-user-pass};report=connection;
 
 ### response: 
 
