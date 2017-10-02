@@ -55,3 +55,13 @@ dtoverlay=pi3-disable-bt
 ```
 dwc_otg.lpm_enable=0 console=serial1,115200 console=tty1 root=/dev/mmcblk0p2 rootfstype=ext4 elevator=deadline fsck.repair=yes rootwait
 ```
+## HELP - pomocnicze komendy programu
+
+/opt/madar.irsmadar -help
+*  /opt/madar.irsmadar-ssl       : transmisja https://
+*  /opt/madar.irsmadar-d         : daemon (service)
+*  /opt/madar.irsmadar-quiet     : quiet (not output)
+*  /opt/madar.irsmadar-verbose   : default print messages
+*  /opt/madar.irsmadar-debug     : print lots of debugging information
+*  /opt/madar.irsmadar-flood     : server send KNOCK wit 100ms interval
+
