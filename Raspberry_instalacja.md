@@ -26,6 +26,15 @@ aby pobrać bezpośrednio na jednostkę centralną można posłużyć się polec
 Należy stworzyć linki symboliczne 
 * `ln -s /usr/lib/arm-linux-gnueabihf/libcrypto.so.1.0.0 /usr/lib/libcrypto.so`
 * `ln -s /usr/lib/arm-linux-gnueabihf/libssl.so.1.0.0 /usr/lib/libssl.so`
+
+Prawidłowo skonfigurowane linki symboliczne ssl są komunikowane w konsoli komunikatem:
+
+`SSL enable`
+
+W przypadku nieskonfigurowania linków symbolicznych lub nie właściwej konfiguracji zostanie wyświetlony komunikat: 
+
+`SSL enable error, try once more`
+
 ## Autostart
 Dodany zapis pozwala na to, by program uruchamiał się po restarcie raspberry:
 
