@@ -1,5 +1,8 @@
 Pomoc do programu Metium
+
 **1. [Connection](Connection)**
+
+* [Statusy urządzeń](https://github.com/MetiumIoT/Metium/wiki/Status-urz%C4%85dze%C5%84)
 
 **1. [Sensor](Sensor)**
 
@@ -26,3 +29,9 @@ Pomoc do programu Metium
 * [Raspberry instalacja](https://github.com/MetiumIoT/Metium/wiki/Raspberry_instalacja)
 * [Lista do instalacji](https://github.com/MetiumIoT/Metium/wiki/Lista_do_instalacji)
 * [Instalacja systemu Metium](https://github.com/MetiumIoT/Metium/wiki/Lista_do_instalacji)
+
+1. **Prezentacja danych
+
+* [Wyświetlanie pomiarów na stronie](https://github.com/MetiumIoT/Metium/wiki/Wy%C5%9Bwietlanie-pomiar%C3%B3w-na-stronie-internetowej)
+
+*[WebApi](https://github.com/MetiumIoT/Metium/wiki/WebApi)
