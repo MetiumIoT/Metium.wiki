@@ -22,7 +22,6 @@ Pomoc do programu Metium
 * [Powiadomienie email ](https://github.com/MetiumIoT/Metium/wiki/Powiadomienia-mail)
 * [Profil](https://github.com/MetiumIoT/Metium/wiki/Profil)
 
-
 1. **Przygotowanie systemu**
 * [Raspberry instalacja](https://github.com/MetiumIoT/Metium/wiki/Raspberry_instalacja)
 * [Lista do instalacji](https://github.com/MetiumIoT/Metium/wiki/Lista_do_instalacji)
