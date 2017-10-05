@@ -5,4 +5,4 @@ Pomoc do programu Metium
 * [Chart](Chart)
 * [Dashboard](Dashboard)
 * [Server](Server)
-* [Administracja] (Administracja)
+* [Administracja](Administracja)
