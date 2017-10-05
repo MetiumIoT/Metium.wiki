@@ -4,11 +4,11 @@ Pomoc do programu Metium
 
 * [Statusy urządzeń](https://github.com/MetiumIoT/Metium/wiki/Status-urz%C4%85dze%C5%84)
 
-**1. [Sensor](Sensor)**
+1. **[Sensor](Sensor)**
 
 * [Dodawanie / edycja urządzeń](https://github.com/MetiumIoT/Metium/wiki/Dodawanie-edycja-urz%C4%85dze%C5%84)
 
-**1. [Storage](Storage-(database))**
+1. **[Storage](Storage-(database))**
 
 **1. [Chart](Chart)**
 
