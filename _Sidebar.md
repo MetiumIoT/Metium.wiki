@@ -10,7 +10,7 @@ Pomoc do programu Metium
 
 1. **[Storage](Storage-(database))**
 
-**1. [Chart](Chart)**
+1. **[Chart](Chart)**
 
 **1. [Dashboard](Dashboard)**
 
