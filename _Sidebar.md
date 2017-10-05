@@ -1,22 +1,22 @@
 # Pomoc do programu Metium
 
-**[Connection](Connection)**
+**⇒[Connection](Connection)**
 
 * [Statusy urządzeń](https://github.com/MetiumIoT/Metium/wiki/Status-urz%C4%85dze%C5%84)
 
-**[Sensor](Sensor)**
+**⇒[Sensor](Sensor)**
 
 * [Dodawanie / edycja urządzeń](https://github.com/MetiumIoT/Metium/wiki/Dodawanie-edycja-urz%C4%85dze%C5%84)
 
-**[Storage](Storage-(database))**
+**⇒[Storage](Storage-(database))**
 
-**[Chart](Chart)**
+**⇒[Chart](Chart)**
 
-**[Dashboard](Dashboard)**
+**⇒[Dashboard](Dashboard)**
 
-**[Server](Server)**
+**⇒[Server](Server)**
 
-**[Administracja](Administracja)**
+**⇒[Administracja](Administracja)**
 
 1. **[Konfiguracja](Konfiguracja)**
 
