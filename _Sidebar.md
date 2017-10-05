@@ -8,9 +8,9 @@
 
 * [Dodawanie / edycja urządzeń](https://github.com/MetiumIoT/Metium/wiki/Dodawanie-edycja-urz%C4%85dze%C5%84)
 
-**[Storage](Storage-(database))**
+**[≡ Storage](Storage-(database))**
 
-**[Chart](Chart)**
+**[≡ Chart](Chart)**
 
 **[Dashboard](Dashboard)**
 
