@@ -34,4 +34,4 @@
 
 * [Wyświetlanie pomiarów na stronie](https://github.com/MetiumIoT/Metium/wiki/Wy%C5%9Bwietlanie-pomiar%C3%B3w-na-stronie-internetowej)
 
-*[WebApi](https://github.com/MetiumIoT/Metium/wiki/WebApi)
+* [WebApi](https://github.com/MetiumIoT/Metium/wiki/WebApi)
