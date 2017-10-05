@@ -3,6 +3,8 @@ Pomoc do programu Metium
 
 **1. [Sensor](Sensor)**
 
+* [Dodawanie / edycja urządzeń](https://github.com/MetiumIoT/Metium/wiki/Dodawanie-edycja-urz%C4%85dze%C5%84)
+
 **1. [Storage](Storage-(database))**
 
 **1. [Chart](Chart)**
