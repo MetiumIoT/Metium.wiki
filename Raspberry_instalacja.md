@@ -27,13 +27,19 @@ Należy stworzyć linki symboliczne
 * `ln -s /usr/lib/arm-linux-gnueabihf/libcrypto.so.1.0.0 /usr/lib/libcrypto.so`
 * `ln -s /usr/lib/arm-linux-gnueabihf/libssl.so.1.0.0 /usr/lib/libssl.so`
 
-Prawidłowo skonfigurowane linki symboliczne ssl są komunikowane w konsoli komunikatem:
+## Sprawdzenie poprawności działania SSL
+Aby sprawdzić prawidłowe działanie SSL można przeprowadzić poprzez wykorzystanie komendy `/opt/madar/irsmadar -ssl` w konsoli programu. 
 
-`SSL enable`
+Są dwa warianty statusu:
 
-W przypadku nieskonfigurowania linków symbolicznych lub nie właściwej konfiguracji zostanie wyświetlony komunikat: 
+* `SSL enable`
 
-`SSL enable error, try once more`
+oznacza to prawidłowe działanie SSL,
+
+* `SSL enable error, try once more`
+
+w przypadku nieskonfigurowania linków symbolicznych lub nie właściwej konfiguracji.
+
 
 ## Autostart
 Dodany zapis pozwala na to, by program uruchamiał się po restarcie raspberry:
