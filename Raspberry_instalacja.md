@@ -6,7 +6,7 @@
 
 # Ustawienia
 ## Data i godzina
-Ustawienie czasu oraz strefy czasowej można przeprowadzić poprzez opcję w konfiguracji `dietpi-config`. Istnieje możliwość bezpośredniego ustawienia daty i godziny poprzez komendy:
+Ustawienie czasu oraz strefy czasowej można przeprowadzić poprzez opcję w konfiguracji `dietpi-config` -> **5.Language/Regional Options -> 2.Timezone Location Setting**. Istnieje możliwość bezpośredniego ustawienia daty i godziny poprzez komendy:
 * `date --set YYYY-MM-DD`
 * `date --set HH:MM:SS`
 
