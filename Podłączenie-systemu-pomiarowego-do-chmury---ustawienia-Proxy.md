@@ -23,6 +23,7 @@ Na wyświetlonym ekranie wypełnić pola:
 * **token-password** - hasło, które zostało wygenerowane w CHMURZE (należy wkleić skopiowaną wcześniej wartość).
 
 ## Problemy z synchronizacją
+### Jednostka Centralna
 ### Brak ustawień bibliotek ssl i crypto
 
 * Sprawdzić komunikaty w konsoli urządzenia, które ma nawiązać połączenie z chmurą. Problem z ssl wystąpił, w przypadku wyświetlenia komunikatu: ` **HTTPSend internal connection error** `.
