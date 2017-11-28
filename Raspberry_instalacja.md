@@ -1,8 +1,4 @@
 [Home](https://github.com/MetiumIoT/Metium/wiki) ‹‹
-# Struktura
-* Program: ``/opt/madar/irsmadar``
-* Katalog roboczy: ``/opt/madar/``
-* Katalog ze skryptami: ``/bat``
 
 # Ustawienia
 ## Data i godzina
@@ -10,7 +6,12 @@ Ustawienie czasu oraz strefy czasowej można przeprowadzić poprzez opcję w kon
 * `date --set YYYY-MM-DD`
 * `date --set HH:MM:SS`
 
+## Serwer - dodatkowe oprogramowanie
+```
+apt-get install mc
+apt-get install zip
 
+```  
 ## Katalogi 
 Należy założyć katalogi:
 * /bat -    Do katalogu `/bat` wgrać skrypty :  [github](https://github.com/MetiumIoT/Metium/tree/master/install)
@@ -22,8 +23,20 @@ aby pobrać bezpośrednio na jednostkę centralną można posłużyć się polec
 
 * /opt/madar - dane + program irsmadar
 
+# Struktura
+* Program: ``/opt/madar/irsmadar``
+* Katalog roboczy: ``/opt/madar/``
+* Katalog ze skryptami: ``/bat``
+
+## Autostart
+Dodany zapis pozwala na to, by program uruchamiał się po restarcie raspberry:
+
+/etc/rc.local  
+```
+/bat/irsrestart
+```
 ## Biblioteki ssl i crypto
-Należy stworzyć linki symboliczne 
+Należy stworzyć linki symboliczne (niezbędne do komunikacji z chmurą)
 * `ln -s /usr/lib/arm-linux-gnueabihf/libcrypto.so.1.0.0 /usr/lib/arm-linux-gnueabihf/libcrypto.so`
 * `ln -s /usr/lib/arm-linux-gnueabihf/libssl.so.1.0.0 /usr/lib/arm-linux-gnueabihf/libssl.so`
 
@@ -41,21 +54,6 @@ oznacza to prawidłowe działanie SSL,
 w przypadku nieskonfigurowania linków symbolicznych lub nie właściwej konfiguracji.
 
 
-## Autostart
-Dodany zapis pozwala na to, by program uruchamiał się po restarcie raspberry:
-
-/etc/rc.local  
-```
-/bat/irsrestart
-```
-
-
-## Serwer - dodatkowe oprogramowanie
-```
-apt-get install mc
-apt-get install zip
-
-```  
 * firewall   - ???
 
 ## Włączenie UART
@@ -79,4 +77,3 @@ dwc_otg.lpm_enable=0 console=serial1,115200 console=tty1 root=/dev/mmcblk0p2 roo
 *  /opt/madar/irsmadar -verbose   : default print messages
 *  /opt/madar/irsmadar -debug     : print lots of debugging information
 *  /opt/madar/irsmadar -flood     : server send KNOCK wit 100ms interval
-
