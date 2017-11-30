@@ -1,18 +1,26 @@
 [Home](https://github.com/MetiumIoT/Metium/wiki) ‹‹
 
 # Ustawienia
-## Data i godzina
+## 1.Data i godzina
 Ustawienie czasu oraz strefy czasowej można przeprowadzić poprzez opcję w konfiguracji `dietpi-config` -> **5.Language/Regional Options -> 2.Timezone Location Setting**. Istnieje możliwość bezpośredniego ustawienia daty i godziny poprzez komendy:
 * `date --set YYYY-MM-DD`
 * `date --set HH:MM:SS`
 
-## Serwer - dodatkowe oprogramowanie
+## 2.Zmiana nazwy urządzenia 
+
+Jeśli chcemy zmienić nazwę hosta, wystarczy edytować dwa pliki.
+
+* `sudo nano /etc/hostname` i zmieniamy **dietpi** na naszą nową nazwę. Zapisujemy i zamykamy plik(ctrl+x)
+
+* `sudo nano /etc/hosts` - wiersz **127.0.1.1 dietpi** zmieniamy na **127.0.1.1 Nasza_Nowa_Nazwa**
+
+## 3.Serwer - dodatkowe oprogramowanie
 ```
 apt-get install mc
 apt-get install zip
 
 ```  
-## Katalogi 
+## 4.Katalogi 
 Należy założyć katalogi:
 * /bat -    Do katalogu `/bat` wgrać skrypty :  [github](https://github.com/MetiumIoT/Metium/tree/master/install)
   [zip](http://emadar.eu/demo/irsbat.zip)
@@ -23,24 +31,24 @@ aby pobrać bezpośrednio na jednostkę centralną można posłużyć się polec
 
 * /opt/madar - dane + program irsmadar
 
-# Struktura
+## 5.Struktura
 * Program: ``/opt/madar/irsmadar``
 * Katalog roboczy: ``/opt/madar/``
 * Katalog ze skryptami: ``/bat``
 
-## Autostart
+## 6.Autostart
 Dodany zapis pozwala na to, by program uruchamiał się po restarcie raspberry:
 
 /etc/rc.local  
 ```
 /bat/irsrestart
 ```
-## Biblioteki ssl i crypto
+## 7.Biblioteki ssl i crypto
 Należy stworzyć linki symboliczne (niezbędne do komunikacji z chmurą)
 * `ln -s /usr/lib/arm-linux-gnueabihf/libcrypto.so.1.0.0 /usr/lib/arm-linux-gnueabihf/libcrypto.so`
 * `ln -s /usr/lib/arm-linux-gnueabihf/libssl.so.1.0.0 /usr/lib/arm-linux-gnueabihf/libssl.so`
 
-## Sprawdzenie poprawności działania SSL
+## 8.Sprawdzenie poprawności działania SSL
 Aby sprawdzić prawidłowe działanie SSL można przeprowadzić poprzez wykorzystanie komendy `/opt/madar/irsmadar -ssl` w konsoli programu. 
 
 Są dwa warianty statusu:
@@ -56,7 +64,7 @@ w przypadku nieskonfigurowania linków symbolicznych lub nie właściwej konfigu
 
 * firewall   - ???
 
-## Włączenie UART
+## 9.Włączenie UART
 
 /dietpi/config.txt
 ```
