@@ -76,6 +76,16 @@ dtoverlay=pi3-disable-bt
 ```
 dwc_otg.lpm_enable=0 console=serial1,115200 console=tty1 root=/dev/mmcblk0p2 rootfstype=ext4 elevator=deadline fsck.repair=yes rootwait
 ```
+**Winsen MH-Z19**
+
+/bat/irsstart.txt
+
+```
+if [ ! -L /dev/ttyAMA0 ]; then
+        echo "ok"
+        ln -s -T /dev/ttyS1 /dev/ttyAMA0
+fi
+```
 ## HELP - pomocnicze komendy programu
 
 /opt/madar/irsmadar -help powoduje wyświetlenie dostępnych komend w programie:
