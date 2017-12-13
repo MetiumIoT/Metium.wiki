@@ -78,6 +78,12 @@ dwc_otg.lpm_enable=0 console=serial1,115200 console=tty1 root=/dev/mmcblk0p2 roo
 ```
 **Winsen MH-Z19**
 
+/bat/irsrestart.txt
+
+```
+/bat/irsstart
+```
+
 /bat/irsstart.txt
 
 ```
