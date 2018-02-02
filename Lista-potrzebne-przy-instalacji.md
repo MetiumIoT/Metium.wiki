@@ -17,6 +17,9 @@
 ### Przy pomocy `ssh`
 1. Drugie urządzenie wpięte w tą samą sieć
 2. Znajomość Ip Raspberry
+(domyślny użytkownik dla systemu DietPi)
+* User: dietpi
+* Pass: dietpi
 ----
 ## Torba serwisowa (dla instalatora)
 1. Laptop
