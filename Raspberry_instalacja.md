@@ -1,61 +1,49 @@
 [Home](https://github.com/MetiumIoT/Metium/wiki) ‹‹
 # Program Metium
 W celu uruchomieniu programu na Raspberry należy pobrać go i odpowiednio skonfigurować
-## 5.Struktura
+## Struktura
 * Program: ``/opt/madar/irsmadar``
 * Katalog roboczy: ``/opt/madar/``
 * Katalog ze skryptami: ``/bat``
-## Skrypty instalacyjne
-
-# Ustawienia
-## 1.Data i godzina
-Ustawienie czasu oraz strefy czasowej można przeprowadzić poprzez opcję w konfiguracji `dietpi-config` -> **5.Language/Regional Options -> 2.Timezone Location Setting**. Istnieje możliwość bezpośredniego ustawienia daty i godziny poprzez komendy:
-* `date --set YYYY-MM-DD`
-* `date --set HH:MM:SS`
-
-## 2.Zmiana nazwy urządzenia 
-
-Jeśli chcemy zmienić nazwę hosta, wystarczy edytować dwa pliki.
-
-* `sudo nano /etc/hostname` i zmieniamy **dietpi** na naszą nową nazwę. Zapisujemy i zamykamy plik(ctrl+x)
-
-* `sudo nano /etc/hosts` - wiersz **127.0.1.1 dietpi** zmieniamy na **127.0.1.1 Nasza_Nowa_Nazwa**
-
-## 3.Serwer - dodatkowe oprogramowanie
-```
-apt-get install mc
-apt-get install zip
-
-```  
-## 4.Katalogi 
-Należy założyć katalogi:
-* /bat -    Do katalogu `/bat` wgrać skrypty :  [github](https://github.com/MetiumIoT/Metium/tree/master/install)
-  [zip](http://emadar.eu/demo/irsbat.zip)
-
-aby pobrać bezpośrednio na jednostkę centralną można posłużyć się poleceniem: 
-
-` wget http://emadar.eu/demo/irsbat.zip`
-
-* /opt/madar - dane + program irsmadar
-
-## 5.Struktura
-* Program: ``/opt/madar/irsmadar``
-* Katalog roboczy: ``/opt/madar/``
-* Katalog ze skryptami: ``/bat``
-
-## 6.Autostart
-Dodany zapis pozwala na to, by program uruchamiał się po restarcie raspberry:
-
-/etc/rc.local  
+### Skrypty instalacyjne
+Są do pobrania w dwóch formatach:
+* Repozytorium na [GitHub](https://github.com/MetiumIoT/Metium/tree/master/install)
+* Bezpośrednio z serwera  [zip](http://emadar.eu/demo/irsbat.zip)
+### Program 
+Po uruchomieniu skryptu `\bat\irsupdate` do katalogu `\opt\madar` zostaje wgrany program. Komenda ta służy również do upgrade'u wersji (bez starty danych)
+### Autostart
+W przypadku ponownego uruchomienia maszyny warto zadbać aby program sam się uruchamiał
+Do katalogu `/etc/rc.local` dodajemy linię
 ```
 /bat/irsrestart
 ```
-## 7.Biblioteki ssl i crypto
+# Przydatne ustawienia
+### 1.Data i godzina
+Ustawienie czasu oraz strefy czasowej można spowoduje wiarygodne czasy zebranych pomiarów. Dla systemu DietPi `dietpi-config` -> **5.Language/Regional Options -> 2.Timezone Location Setting**. 
+Istnieje możliwość bezpośredniego ustawienia daty i godziny poprzez komendy:
+* `date --set YYYY-MM-DD`
+* `date --set HH:MM:SS`
+
+### 2.Zmiana nazwy hosta
+
+Ułatwia zarządzanie na routerze, edytujemy pliki:
+
+* `sudo nano /etc/hostname` i zmieniamy **dietpi** na naszą nową nazwę.
+
+* `sudo nano /etc/hosts` - wiersz **127.0.1.1 dietpi** zmieniamy na **127.0.1.1 Nasza_Nowa_Nazwa**
+
+### 3.Dodatkowe oprogramowanie ułatwiające zarządzanie
+```
+apt-get install mc
+apt-get install zip
+```  
+### 7.Biblioteki ssl i crypto
+Istotny punkt w celu konfiguracji i synchronizacji programu z chmurą
 Należy stworzyć linki symboliczne (niezbędne do komunikacji z chmurą)
 * `ln -s /usr/lib/arm-linux-gnueabihf/libcrypto.so.1.0.0 /usr/lib/arm-linux-gnueabihf/libcrypto.so`
 * `ln -s /usr/lib/arm-linux-gnueabihf/libssl.so.1.0.0 /usr/lib/arm-linux-gnueabihf/libssl.so`
 
-## 8.Sprawdzenie poprawności działania SSL
+### 8.Sprawdzenie poprawności działania SSL
 Aby sprawdzić prawidłowe działanie SSL można przeprowadzić poprzez wykorzystanie komendy `/opt/madar/irsmadar -ssl` w konsoli programu. 
 
 Są dwa warianty statusu:
@@ -72,7 +60,7 @@ w przypadku nieskonfigurowania linków symbolicznych lub nie właściwej konfigu
 * firewall   - ???
 
 ## 9.Włączenie UART
-
+(istotne w przypadku konfiguracji z czujnikami CO2 lub pyłów)
 /dietpi/config.txt
 ```
 #UART  //remove serial0 from cmdline.txt
@@ -99,7 +87,7 @@ if [ ! -L /dev/ttyAMA0 ]; then
         ln -s -T /dev/ttyS1 /dev/ttyAMA0
 fi
 ```
-## HELP - pomocnicze komendy programu
+# HELP - pomocnicze komendy programu
 
 /opt/madar/irsmadar -help powoduje wyświetlenie dostępnych komend w programie:
 *  /opt/madar/irsmadar -ssl       : transmisja https://
