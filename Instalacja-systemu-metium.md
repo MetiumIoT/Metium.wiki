@@ -1,24 +1,22 @@
 [Home](https://github.com/MetiumIoT/Metium/wiki) ‹‹
-# Podłączenie Jednostki Centralnej (rasbperry)
-## Do prądu
-Po podłączeniu Jednostki Centralnej powinien uruchomić się program irsmadar, tak skonfigurowany by czujniki były widoczne w systemie.
-
-## Poprzez kabel Ethernet do sieci.
-### 1. Ustalenie adresu IP w sieci 
+## Podłączenie jednostki centralnej (rasbperry):
+*  Do prądu - (w przypadku odpowiednio skonfigurowanym systemie powinien uruchomić się program irsmadar)
+*  Poprzez kabel Ethernet do sieci (umożliwia zobaczenie systemu oraz czujników)
+### Sprawdzenie systemu
+#### 1. Ustalenie adresu IP w sieci 
 Należy sprawdzić przydzielony numer IP urządzeniu. MAC adress podany jest w zestawie.
 
 ⇒ Jeśli są problem z ustaleniem adresu IP na routerze można sprawdzić aktualne IP komputera wpiętego w sieć i sprawdzić numery "w pobliżu".
 
-### 2. Uruchomienie lokalne programu w przeglądarce
-Lokalnie (na komputerze w tej samej sieci) podając adres IP.
+#### 2.Program Metium w sieci lokalnej
+Lokalnie (na komputerze w tej samej sieci) podając adres IP powinien się uruchomić panel logowania.
 
-### 3. Logowanie
+#### 3. Logowanie
 Login i hasło podane jest w zestawie.
 
-## Sprawdzenie poprawności działania systemu
+### Sprawdzenie poprawności działania systemu
 1. Po zalogowaniu do systemu w opcji [Serwer](server) powinny być widoczne wszystkie sensory.
-2. Zapisy powinny być również widoczne na zsynchronizowanej chmurze. 
-Zobacz: [Podłączenie systemu pomiarowego do chmury ustawienia Proxy](https://github.com/MetiumIoT/Metium/wiki/Pod%C5%82%C4%85czenie-systemu-pomiarowego-do-chmury---ustawienia-Proxy)
+2. Zapisy powinny być również widoczne na zsynchronizowanej chmurze (jeśli funkcja [chmury](https://github.com/MetiumIoT/Metium/wiki/Pod%C5%82%C4%85czenie-systemu-pomiarowego-do-chmury---ustawienia-Proxy) jest dostępna). 
 
 Adres i hasła podane są w zestawie.
 
