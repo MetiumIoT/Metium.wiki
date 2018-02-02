@@ -1,7 +1,7 @@
 # Przygotowanie systemu
-* [Raspberry instalacja](https://github.com/MetiumIoT/Metium/wiki/Raspberry--Instalacja-oprogramowania)
-* [Lista do instalacji](https://github.com/MetiumIoT/Metium/wiki/Lista--do--instalacji)
-* [Instalacja systemu Metium](https://github.com/MetiumIoT/Metium/wiki/Lista_do_instalacji)
+* [Raspberry instalacja](https://github.com/MetiumIoT/Metium/wiki/Instalacja-oprogramowania)
+* [Lista do instalacji](https://github.com/MetiumIoT/Metium/wiki/Lista-potrzebna-przy-instalacji)
+* [Instalacja systemu Metium](https://github.com/MetiumIoT/Metium/wiki/Instalacja-systemu-metium)
 
 # Pomoc do programu Metium
 
