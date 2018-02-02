@@ -24,15 +24,6 @@ System czujników zawiera sensory oraz jednostkę centralną
 2.  [Profil](https://github.com/MetiumIoT/Metium/wiki/Profil) racja profilu użytkownika,
 3. **Logout** - wylogowanie użytkownika z programu.
 
-### Instrukcje konfiguracyjne
-* [Instalacja systemu - na co  zwrócić uwagę?](Instalacja-systemu-metium)
-* [Jak wyświetlić pomiary na swojej stronie internetowej?](Wyświetlanie-pomiarów-na-stronie-internetowej)
-* [Jak ustawić powiadomienia mailem?](Powiadomienia-mail)
-* [[WebApi]]
-* [Podłączenie systemu pomiarowego do chmury ustawienia Proxy](https://github.com/MetiumIoT/Metium/wiki/Pod%C5%82%C4%85czenie-systemu-pomiarowego-do-chmury---ustawienia-Proxy)
-* [Konfiguracja czujnika pomiaru CO2](https://github.com/MetiumIoT/Metium/wiki/Konfiguracja-czujnika-pomiaru-CO2)
-
-
 # Inne
 ### Metium blog
 * [Strona główna metium.blogspot.com](http://metium.blogspot.com/)
