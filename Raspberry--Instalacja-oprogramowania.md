@@ -1,6 +1,5 @@
 [Home](https://github.com/MetiumIoT/Metium/wiki) ‹‹
-# Program Metium
-W celu uruchomieniu programu na Raspberry należy pobrać go i odpowiednio skonfigurować
+# W celu uruchomieniu programu na Raspberry należy pobrać go i odpowiednio skonfigurować
 ## Struktura
 * Program: ``/opt/madar/irsmadar``
 * Katalog roboczy: ``/opt/madar/``
