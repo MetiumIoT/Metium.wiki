@@ -58,7 +58,13 @@ w przypadku nieskonfigurowania linków symbolicznych lub nie właściwej konfigu
 
 * firewall   - ???
 
-## 9.Włączenie UART
+### 9.Auto ssh
+
+Na RPI należy zainstalować auto ssh
+
+`sudo apt-get install autossh ssh`
+
+## 10.Włączenie UART
 (istotne w przypadku konfiguracji z czujnikami CO2 lub pyłów)
 /dietpi/config.txt
 ```
