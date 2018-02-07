@@ -64,6 +64,10 @@ Na RPI należy zainstalować auto ssh
 
 `sudo apt-get install autossh ssh`
 
+ovh3
+
+https://raymii.org/s/tutorials/Autossh_persistent_tunnels.html
+
 ## 10.Włączenie UART
 (istotne w przypadku konfiguracji z czujnikami CO2 lub pyłów)
 /dietpi/config.txt
