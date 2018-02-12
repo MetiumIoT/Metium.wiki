@@ -92,7 +92,34 @@ https://raymii.org/s/tutorials/Autossh_persistent_tunnels.html
 `sshpass -p "YOUR_PASSWORD" ssh -o StrictHostKeyChecking=no YOUR_USERNAME@SOME_SITE.COM:2400`
 
 Stack overflow https://stackoverflow.com/questions/12202587/automatically-enter-ssh-password-with-script
-## 10.Włączenie UART
+
+### 10.Open VPN
+
+### Na serwerze ###
+
+generowanie certyfikatu dla klienta na serwerze
+
+cd /etc/openvpn/openvpn-ca			
+source vars
+./build-key nazwa_kluczy
+
+cd /etc/openvpn/client-configs
+./make_config.sh nazwa_kluczy -> zostanie wygenerowany plik *.ovpn z kluczami i certyfikatami który wgrywamy na rasbery
+
+
+### Na rasberry ###
+
+instalacja na rasbery
+apt-get install openvpn
+
+uruchomienie 
+openvpn -- config nazwa_pliku_z_certyfikatem.ovpn
+
+np.
+openvpn --config client1.ovpn& 
+
+
+## 11.Włączenie UART
 (istotne w przypadku konfiguracji z czujnikami CO2 lub pyłów)
 /dietpi/config.txt
 ```
