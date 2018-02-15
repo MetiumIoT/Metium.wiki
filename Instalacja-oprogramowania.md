@@ -119,6 +119,8 @@ np.
 openvpn --config client1.ovpn& 
 
 
+http://forum.r-pi.pl/poradniki/konfiguracja-openvpn-raspberry-t150703.html
+
 ## 11.Włączenie UART
 (istotne w przypadku konfiguracji z czujnikami CO2 lub pyłów)
 /dietpi/config.txt
