@@ -104,7 +104,7 @@ source vars
 ./build-key nazwa_kluczy
 
 cd /etc/openvpn/client-configs
-./make_config.sh nazwa_kluczy -> zostanie wygenerowany plik *.ovpn z kluczami i certyfikatami który wgrywamy na rasbery
+./make_config.sh nazwa_kluczy -> zostanie wygenerowany plik *.ovpn z kluczami i certyfikatami który wgrywamy na raspberry
 
 
 ### Na rasberry ###
@@ -113,13 +113,14 @@ instalacja na rasbery
 apt-get install openvpn
 
 uruchomienie 
-openvpn -- config nazwa_pliku_z_certyfikatem.ovpn
+openvpn --config nazwa_pliku_z_certyfikatem.ovpn
 
 np.
-openvpn --config client1.ovpn& 
+openvpn --config client1.ovpn 
 
+W logu sprawdzić IP
+local adress 10.8.0.22
 
-http://forum.r-pi.pl/poradniki/konfiguracja-openvpn-raspberry-t150703.html
 
 ## 11.Włączenie UART
 (istotne w przypadku konfiguracji z czujnikami CO2 lub pyłów)
