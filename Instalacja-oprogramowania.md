@@ -81,6 +81,7 @@ Na RPI należy zainstalować auto ssh
 `sudo nano /etc/rc.local`
 `autossh -M 10984 -N -f -o "PubkeyAuthentication=yes" -o "PasswordAuthentication=no" -i /root/.ssh/nopwd -R 6666:localhost:22 remy@middleman -p 2222 &`
 
+
 ovh3
 
 https://raymii.org/s/tutorials/Autossh_persistent_tunnels.html
@@ -92,6 +93,7 @@ https://raymii.org/s/tutorials/Autossh_persistent_tunnels.html
 `sshpass -p "YOUR_PASSWORD" ssh -o StrictHostKeyChecking=no YOUR_USERNAME@SOME_SITE.COM:2400`
 
 Stack overflow https://stackoverflow.com/questions/12202587/automatically-enter-ssh-password-with-script
+
 
 ### 10.Open VPN
 
