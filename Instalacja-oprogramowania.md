@@ -118,8 +118,9 @@ apt-get install openvpn
 uruchomienie 
 openvpn --config nazwa_pliku_z_certyfikatem.ovpn
 
+dopisać w rc.local
 np.
-openvpn --config client1.ovpn 
+openvpn --config client4.ovpn 
 
 W logu sprawdzić IP
 local adress 10.8.0.22
