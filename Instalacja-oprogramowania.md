@@ -97,6 +97,9 @@ Stack overflow https://stackoverflow.com/questions/12202587/automatically-enter-
 
 ### 10.Open VPN
 
+ssh root@IP_RPI
+
+
 ### Na serwerze ###
 
 generowanie certyfikatu dla klienta na serwerze
