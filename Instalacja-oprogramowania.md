@@ -1,15 +1,19 @@
 [Home](https://github.com/MetiumIoT/Metium/wiki) ‹‹
 # W celu uruchomieniu programu na Raspberry należy pobrać go i odpowiednio skonfigurować
+
 ## Struktura
 * Program: ``/opt/metium/irsmadar``
 * Katalog roboczy: ``/opt/metium/``
 * Katalog ze skryptami: ``/bat``
+
 ### Skrypty instalacyjne
 Są do pobrania w dwóch formatach:
 * Repozytorium na [GitHub](https://github.com/MetiumIoT/Metium/tree/master/install)
 * Bezpośrednio z serwera  [zip](http://emadar.eu/demo/irsbat.zip)
+
 ### Program 
 Po uruchomieniu skryptu `\bat\irsupdate` do katalogu `\opt\metium` zostaje wgrany program. Komenda ta służy również do upgrade'u wersji (bez starty danych)
+
 ### Autostart
 W przypadku ponownego uruchomienia maszyny warto zadbać aby program sam się uruchamiał
 Do katalogu `/etc/rc.local` dodajemy linię
@@ -17,6 +21,7 @@ Do katalogu `/etc/rc.local` dodajemy linię
 /bat/irsrestart
 ```
 # Przydatne ustawienia
+
 ### 1.Data i godzina
 Ustawienie czasu oraz strefy czasowej można spowoduje wiarygodne czasy zebranych pomiarów. Dla systemu DietPi `dietpi-config` -> **5.Language/Regional Options -> 2.Timezone Location Setting**. 
 Istnieje możliwość bezpośredniego ustawienia daty i godziny poprzez komendy:
