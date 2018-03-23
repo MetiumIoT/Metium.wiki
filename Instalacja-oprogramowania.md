@@ -124,6 +124,7 @@ instalacja na rasbery
 apt-get install openvpn
 
 uruchomienie 
+./update-resolv-conf nazwa_pliku_z_certyfikatem.ovpn
 openvpn --config nazwa_pliku_z_certyfikatem.ovpn
 
 dopisać w rc.local
