@@ -29,8 +29,10 @@ Ustawienia w tej zakładce pozwalają skonfigurować rodzaj oraz wartości z zak
 * **Chart** - rodzaj wykresu w dashboard dla dodawanego urządzenia (**gauge,meter**),
 * **Minimum** - wartość minimalna zakresu pomiarowego,
 * **Optimum low** - optymalnie minimalna wartość zakresu pomiarowego,
+* **Work limit**
 * **Optimum high** - optymalnie maksymalna wartość zakresu pomiarowego,
 * **Maximum** - wartość maksymalna zakresu pomiarowego.
+* **Histeresis** - wartość przesunięcia dla przekroczenia maximum dla tendencji rosnącej (początek alarmu) i malejącek (wskazanie końca alarmu)
 
 Po uzupełnieniu pól należy zapisać wprowadzone dane przy użyciu przycisku zatwierdź. Nowe urządzenie pojawi się w programie w ciągu 15 minut.
 
