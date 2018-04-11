@@ -11,8 +11,7 @@ Program IRS składa się z wielu części. Znaczna część z nich jest ogólnie
 ## System czujników
 System czujników zawiera sensory oraz jednostkę centralną
 ### Jednostka centralna
-* [Konfiguracja oprogramowania](https://github.com/MetiumIoT/Metium/wiki/Raspberry--Instalacja-oprogramowania)
-* 
+* [Konfiguracja oprogramowania](https://github.com/MetiumIoT/Metium/wiki/Instalacja-oprogramowania)
 * Opis i architektura  jednostki centralnej.
 * [Instalacja i konfiguracja](https://github.com/MetiumIoT/Metium/wiki/Raspberry_instalacja) - Raspberry jako jednostka centralna
 * Zestaw [instalacyjno - serwisowy](https://github.com/MetiumIoT/Metium/wiki/Lista_do_instalacji)
