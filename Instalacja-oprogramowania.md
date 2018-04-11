@@ -116,7 +116,10 @@ source vars
 cd /etc/openvpn/client-configs
 ./make_config.sh nazwa_kluczy -> zostanie wygenerowany plik *.ovpn z kluczami i certyfikatami który wgrywamy na raspberry
 
-logowanie ssh root@10.8.0.22
+logowanie ssh root@nr_IP
+gdzie: nr_IP - podawany jest w momencie ustawienia VPN na serwerze, np. 10.8.0.22
+
+przykład: ssh root@10.8.0.22
 
 ### Na rasberry ###
 
