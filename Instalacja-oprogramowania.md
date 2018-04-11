@@ -102,7 +102,8 @@ Stack overflow https://stackoverflow.com/questions/12202587/automatically-enter-
 
 ### 10.Open VPN
 Pozwala na zestawienie połączenia pomiędzy serwerem a urządzeniem rasberry.
-Wywołanie: `ssh root@IP_RPI`
+
+Wywołanie z poziomu serwera: `ssh root@IP_RPI`
 
 
 ### Na serwerze ###
@@ -116,8 +117,8 @@ source vars
 cd /etc/openvpn/client-configs
 ./make_config.sh nazwa_kluczy -> zostanie wygenerowany plik *.ovpn z kluczami i certyfikatami który wgrywamy na raspberry
 
-logowanie ssh root@nr_IP
-gdzie: nr_IP - podawany jest w momencie ustawienia VPN na serwerze, np. 10.8.0.22
+logowanie ssh root@IP_RPI
+gdzie: IP_RPI - numer IP podawany w momencie ustawienia VPN na serwerze, np. 10.8.0.22
 
 przykład: ssh root@10.8.0.22
 
