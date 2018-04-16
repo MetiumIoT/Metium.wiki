@@ -141,17 +141,28 @@ local adress 10.8.0.22
 
 ## 11.Włączenie UART
 (istotne w przypadku konfiguracji z czujnikami CO2 lub pyłów)
+
+**CO2**
+
 /dietpi/config.txt
+
+#-------SoundCard-------
+
+#UART //remove serial0 from cmdline.txt
 ```
-#UART  //remove serial0 from cmdline.txt
 dtoverlay=pi3-disable-bt
 ```
 
 /dietpi/cmdline.txt
 ```
-dwc_otg.lpm_enable=0 console=serial1,115200 console=tty1 root=/dev/mmcblk0p2 rootfstype=ext4 elevator=deadline fsck.repair=yes rootwait
+console=serial1,115200 console=tty1
 ```
+/dietpi/config.txt
+
 **Winsen MH-Z19**
+
+
+
 
 /bat/irsrestart.txt
 
