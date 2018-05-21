@@ -7,9 +7,23 @@ Link ma następującą składnię dla:
 
 `http://127.0.0.1:8001/meter.htm?name=operator;pass=haslo;procedura=Q; `
 
-### connection,
+### connection
 
 `http://127.0.0.1:8001/connection.htm?name=operator;pass=haslo;procedura=Q `
+
+Umieszczenie pomiarów określonej grupy czujników - sekcja TYPE zawiera kod grupy:
+
+`http://127.0.0.1:8001/connection.htm?name=M28;pass=6eaiLmzne6LMWNPY7YL66Q==;type=ABC;procedura=Q;`
+
+
+Umieszczenie pomiarów określonej grupy czujników po zalogowaniu się do programu przez przeglądarkę:
+
+`http://127.0.0.1:8001/connection.htm?type=ABC;procedura=Q;`
+
+
+Umieszczenie pomiarów określonej grupy czujników dla Facebook:
+
+`http://127.0.0.1:8001/connection.htm?type=ABC;frame=1;procedura=Q;`
 
 gdzie:
 
