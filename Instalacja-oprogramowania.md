@@ -178,6 +178,31 @@ if [ ! -L /dev/ttyAMA0 ]; then
         ln -s -T /dev/ttyS1 /dev/ttyAMA0
 fi
 ```
+
+### 12.TensorFlow
+
+#### Instalacja:
+```bash
+# instalacja Python 3 z potrzebnymi pakietami
+sudo apt update
+sudo apt-get install python3-numpy python3-dev python3-pip python3-wheel
+# instalacja TensorFlow nightly w wersji na Raspberry
+pip3 install --upgrade https://ci.tensorflow.org/view/Nightly/job/nightly-pi-python3/lastSuccessfulBuild/artifact/output-artifacts/tensorflow-1.8.0-cp34-none-any.whl
+```
+Najnowsza wersja nightly (aktualnie nie ma release dla Raspberry) do instalacji znajduje się [na serwerze CI TensorFlow](https://ci.tensorflow.org/view/Nightly/job/nightly-pi-python3/).
+
+#### Weryfikacja instalacji:
+Wywołanie Pythona z basha: `python3` <br>
+Następnie w interaktywnej konsoli Pythona:
+```python
+import tensorflow as tf
+hello = tf.constant('Hello, TensorFlow!')
+sess = tf.Session()
+print(sess.run(hello))
+```
+Jeśli TensorFlow działa poprawnie powinien wyświetlić `b'Hello, TensorFlow!'`.
+
+
 # HELP - pomocnicze komendy programu
 
 /opt/madar/irsmadar -help powoduje wyświetlenie dostępnych komend w programie:
