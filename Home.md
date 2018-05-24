@@ -18,7 +18,7 @@ System czujników zawiera sensory oraz jednostkę centralną
 
 
 **Akcja**  
-1. [Administration](https://github.com/MetiumIoT/Metium/wiki/Administration) - administracja programem,
+1. [Administration](https://github.com/MetiumIoT/Metium/wiki/Administracja) - administracja programem,
 2.  [Profil](https://github.com/MetiumIoT/Metium/wiki/Profil) racja profilu użytkownika,
 3. **Logout** - wylogowanie użytkownika z programu.
 
