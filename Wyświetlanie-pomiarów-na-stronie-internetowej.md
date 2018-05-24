@@ -33,8 +33,4 @@ gdzie:
 
 `haslo` to hasło (autopassword) dla wymienionego operatora
 
-**UWAGA!** nie należy podawać hasła, które wpisuje się przy logowaniu do programu a jedynie tzw. autopassword, który można sprawdzić dla danego użytkownika klikając w programie klikając w **Administration** następnie zaznaczając użytkownika i klikając w **uprawnienia**. 
-
-Przykładowy **autopassword** wygląda następująco: _BFfZfnqkVeKJsSo4XYwLMw==_ . 
-
-Ważne jest również zaznaczenie [v] opcji **remote request** znajdującej się na wysokości autopassword, aby wejście do linku spowodowało wyświetlenie oczekiwanej treści.
+**UWAGA!** nie należy podawać hasła, które wpisuje się przy logowaniu do programu a jedynie tzw. [**auto-password**](https://github.com/MetiumIoT/Metium/wiki/Profil).
