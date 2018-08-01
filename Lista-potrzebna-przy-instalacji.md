@@ -8,6 +8,7 @@
 1. Zasilacz do Raspberry
 1. Kabel Ethernet (jeśli łączenie Eth)
 
+
 ## Zestaw instalacyjny - konfiguracja
 ### Komunikacja fizyczna
 1. Klawiatura USB
