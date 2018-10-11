@@ -69,6 +69,10 @@ Na RPI należy zainstalować auto ssh
 
 `sudo apt-get install autossh ssh`
 
+Odinstalowanie:
+
+`sudo apt-get remove autossh ssh`
+
 **SSH-KEY**
 
 `ssh-keygen`
