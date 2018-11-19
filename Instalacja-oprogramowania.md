@@ -207,6 +207,12 @@ print(sess.run(hello))
 Jeśli TensorFlow działa poprawnie powinien wyświetlić `b'Hello, TensorFlow!'`.
 
 
+### 13. Zmiana MAC adresu WiFi
+
+The new WIFI MAC address must be changed on two places:
+- MAC must be changed in file /etc/udev/rules.d/70-persistent-net.rules
+- MAC must be changed in /etc/modprobe.d/xradio_wlan.conf
+
 # HELP - pomocnicze komendy programu
 
 /opt/madar/irsmadar -help powoduje wyświetlenie dostępnych komend w programie:
