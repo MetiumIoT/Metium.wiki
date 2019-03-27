@@ -1,5 +1,5 @@
 [Home](https://github.com/MetiumIoT/Metium/wiki) ‹‹
-# W celu uruchomieniu programu na Raspberry należy pobrać go i odpowiednio skonfigurować
+# W celu uruchomienia programu na Raspberry należy pobrać go i odpowiednio skonfigurować
 
 ## Struktura
 * Program: ``/opt/metium/irsmadar``
@@ -212,6 +212,15 @@ Jeśli TensorFlow działa poprawnie powinien wyświetlić `b'Hello, TensorFlow!'
 The new WIFI MAC address must be changed on two places:
 - MAC must be changed in file /etc/udev/rules.d/70-persistent-net.rules
 - MAC must be changed in /etc/modprobe.d/xradio_wlan.conf
+
+### 14. Uruchomienie programu Irsmadar z parametrem
+*  /opt/madar/irsmadar -help       : wyświetla dostępne parametry 
+*  /opt/madar/irsmadar -recorder   : uruchamia irsmadar w trybie dla geofonu z przetwornikiem AC/CA 
+*  /opt/madar/irsmadar -norecorder : uruchamia irsmadar w trybie dla geofonu z wyłączonym pipe mock
+*  /opt/madar/irsmadar -stmuart    : uruchamia irsmadar w trybie dla geofonu z przetwornikiem STM 
+*  /opt/madar/irsmadar -ads127     : uruchamia irsmadar w trybie dla geofonu z przetwornikiem ADS127L01EVM 
+    
+
 
 # HELP - pomocnicze komendy programu
 
