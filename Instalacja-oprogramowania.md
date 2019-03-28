@@ -231,3 +231,12 @@ The new WIFI MAC address must be changed on two places:
 *  `/opt/madar/irsmadar -verbose`   : default print messages
 *  `/opt/madar/irsmadar -debug`     : print lots of debugging information
 *  `/opt/madar/irsmadar -flood`     : server send KNOCK wit 100ms interval
+
+# Instalacja sterowników desktop dla ADS127L01EVM 
+sterowniki należy pobrać i zainstalować ze strony:
+http://www.ti.com/tool/ADS127L01EVM
+
+przy problemach z driverami należy je doistalować ręcznie. Po wybraniu "bulk device" należy wyszukać ręcznie sterownika, który znajduje się w:
+
+C:\Program files(x86)\Texas Instruments\DSEvalSW\Drivers
+
