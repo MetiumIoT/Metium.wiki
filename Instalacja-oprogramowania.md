@@ -182,8 +182,12 @@ if [ ! -L /dev/ttyAMA0 ]; then
         ln -s -T /dev/ttyS1 /dev/ttyAMA0
 fi
 ```
+### 12.Minicom
+```
+minicom -b 230400 -D/dev/ttyAMA0
+```
 
-### 12.TensorFlow
+### 13.TensorFlow
 
 #### Instalacja:
 ```bash
@@ -207,13 +211,13 @@ print(sess.run(hello))
 Jeśli TensorFlow działa poprawnie powinien wyświetlić `b'Hello, TensorFlow!'`.
 
 
-### 13. Zmiana MAC adresu WiFi
+### 14. Zmiana MAC adresu WiFi
 
 The new WIFI MAC address must be changed on two places:
 - MAC must be changed in file /etc/udev/rules.d/70-persistent-net.rules
 - MAC must be changed in /etc/modprobe.d/xradio_wlan.conf
 
-### 14. Uruchomienie programu Irsmadar z parametrem
+### 15. Uruchomienie programu Irsmadar z parametrem
 *  `/opt/madar/irsmadar -help`       : wyświetla dostępne parametry 
 *  `/opt/madar/irsmadar -recorder`   : uruchamia irsmadar w trybie dla geofonu z przetwornikiem AC/CA 
 *  `/opt/madar/irsmadar -norecorder` : uruchamia irsmadar w trybie dla geofonu z wyłączonym pipe mock
