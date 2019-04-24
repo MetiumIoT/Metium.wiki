@@ -2,6 +2,7 @@
 * [Raspberry instalacja](https://github.com/MetiumIoT/Metium/wiki/Instalacja-oprogramowania)
 * [Lista do instalacji](https://github.com/MetiumIoT/Metium/wiki/Lista-potrzebna-przy-instalacji)
 * [Instalacja systemu Metium](https://github.com/MetiumIoT/Metium/wiki/Instalacja-systemu-metium)
+* [Przetestowanie-firmware'u-TB2-w-SW4STM32](https://github.com/MetiumIoT/Metium/wiki/Przetestowanie-firmware'u-TB2-w-SW4STM32)
 
 ## Pomoc do programu Metium
 
