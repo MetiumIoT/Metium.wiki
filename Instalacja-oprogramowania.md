@@ -113,18 +113,26 @@ Wywołanie z poziomu serwera: `ssh root@IP_RPI`
 ### Na serwerze ###
 
 generowanie certyfikatu dla klienta na serwerze
-
+```
 cd /etc/openvpn/openvpn-ca			
 source vars
-./build-key nazwa_kluczy
-
+./build-key nazwa_klucza
 cd /etc/openvpn/client-configs
-./make_config.sh nazwa_kluczy -> zostanie wygenerowany plik *.ovpn z kluczami i certyfikatami który wgrywamy na raspberry
-
-logowanie ssh root@IP_RPI
+./make_config.sh nazwa_klucza
+```
+zostanie wygenerowany plik nazwa_klucza.ovpn z kluczami i certyfikatami, który wgrywamy na RPi do `/etc/openvpn/`
+zmieniamy rozszerzenie na `nazwa_klucza.conf` następnie uruchamiamy
+`systemctl enable openvpn@nazwa_klucza.service`
+Komendy
+```
+systemctl stop openvpn@nazwa_klucza.service
+systemctl start openvpn@nazwa_klucza.service
+```
+odpowiadają za uruchamianie i zatrzymywanie procesu
+logowanie `ssh root@IP_RPI`
 gdzie: IP_RPI - numer IP podawany w momencie ustawienia VPN na serwerze, np. 10.8.0.22
 
-przykład: ssh root@10.8.0.22
+przykład: `ssh root@10.8.0.22`
 
 ### Na rasberry ###
 
