@@ -106,13 +106,10 @@ Stack overflow https://stackoverflow.com/questions/12202587/automatically-enter-
 
 ### 10.Open VPN
 Pozwala na zestawienie połączenia pomiędzy serwerem a urządzeniem rasberry.
-
 Wywołanie z poziomu serwera: `ssh root@IP_RPI`
-
-
 ### Na serwerze ###
+generowanie certyfikatu dla klienta na serwerze:
 
-generowanie certyfikatu dla klienta na serwerze
 ```
 cd /etc/openvpn/openvpn-ca			
 source vars
@@ -120,8 +117,9 @@ source vars
 cd /etc/openvpn/client-configs
 ./make_config.sh nazwa_klucza
 ```
-zostanie wygenerowany plik nazwa_klucza.ovpn z kluczami i certyfikatami, który wgrywamy na RPi do `/etc/openvpn/`
-zmieniamy rozszerzenie na `nazwa_klucza.conf` następnie uruchamiamy
+zostanie wygenerowany plik `nazwa_klucza.ovpn` z kluczami i certyfikatami
+### Na rasberry ###
+Plik `nazwa_klucza.ovpn` wgrywamy na RPi do `/etc/openvpn/`, zmieniamy rozszerzenie na `nazwa_klucza.conf` następnie uruchamiamy:
 `systemctl enable openvpn@nazwa_klucza.service`
 Komendy
 ```
@@ -130,25 +128,16 @@ systemctl start openvpn@nazwa_klucza.service
 ```
 odpowiadają za uruchamianie i zatrzymywanie procesu
 logowanie `ssh root@IP_RPI`
-gdzie: IP_RPI - numer IP podawany w momencie ustawienia VPN na serwerze, np. 10.8.0.22
+gdzie: IP_RPI - numer IP podawany w momencie ustawienia VPN na serwerze
+IP_RPI odszukujemy w pliku `/etc/openvpn/openvpn.log` po 1. uruchomieniu VPN'a
 
-przykład: `ssh root@10.8.0.22`
-
-### Na rasberry ###
-
-instalacja na rasbery
+Autostart openvpn'a otrzymujemy otwierając plik `/etc/default/openvpn`
+Odkomentować  wiersz `AUTOSTART="all"`. Zapisać i zamknąć. Zrestartować system.
+Instalacja na RPi
 apt-get install openvpn
 
-uruchomienie 
-./update-resolv-conf nazwa_pliku_z_certyfikatem.ovpn
-openvpn --config nazwa_pliku_z_certyfikatem.ovpn
-
-dopisać w rc.local
-np.
-openvpn --config client4.ovpn 
-
-W logu sprawdzić IP
-local adress 10.8.0.22
+Przyporządkowanie nazwy hosta do IP odbywa się po stronie serwera w pliku `/etc/hosts`. Dopisujemy wiersz:
+`10.8.0.1    moja_nazwa`
 
 
 ## 11.Włączenie UART
