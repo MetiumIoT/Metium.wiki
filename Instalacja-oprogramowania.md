@@ -108,6 +108,10 @@ Stack overflow https://stackoverflow.com/questions/12202587/automatically-enter-
 Pozwala na zestawienie połączenia pomiędzy serwerem a urządzeniem rasberry.
 Wywołanie z poziomu serwera: `ssh root@IP_RPI`
 ### Na serwerze ###
+
+Instrukcja konfiguracji na serwerze: http://kb.rootbox.com/instalacja-i-konfiguracja-openvpn-serwerklient/
+
+
 generowanie certyfikatu dla klienta na serwerze:
 
 ```
