@@ -200,9 +200,9 @@ pip3 install --user --upgrade tensorflow  # install in $HOME
 ```
 #### Weryfikacja instalacji:
 ```
-python3 -c "import tensorflow as tf; tf.enable_eager_execution(); print(tf.reduce_sum(tf.random_normal([1000, 
+python3 -c "import tensorflow as tf; tf.enable_eager_execution(); print(tf.reduce_sum(tf.random_normal([1000, 1000])))"
 ```
-Jeśli TensorFlow działa poprawnie powinien wyświetlić `tf.Tensor(-596.2789, shape=(), dtype=float32)`.
+Jeśli TensorFlow działa poprawnie powinien wyświetlić coś podobnego do `tf.Tensor(-596.2789, shape=(), dtype=float32)`.
 
 
 ### 14. Zmiana MAC adresu WiFi
