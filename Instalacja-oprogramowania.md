@@ -185,31 +185,24 @@ fi
 ```
 ### 12.Minicom
 ```
-minicom -b 230400 -D/dev/ttyAMA0
+minicom -b 230400 -D /dev/ttyAMA0
 ```
 
 ### 13.TensorFlow
 
 #### Instalacja:
 ```bash
-# instalacja Python 3 z potrzebnymi pakietami
 sudo apt update
-sudo apt-get install python3-numpy python3-dev python3-pip python3-wheel
-# instalacja TensorFlow nightly w wersji na Raspberry
-pip3 install --upgrade https://ci.tensorflow.org/view/Nightly/job/nightly-pi-python3/lastSuccessfulBuild/artifact/output-artifacts/tensorflow-1.8.0-cp34-none-any.whl
+sudo apt install python3-dev python3-pip
+sudo apt install libatlas-base-dev        # required for numpy
+sudo pip3 install -U virtualenv           # system-wide install
+pip3 install --user --upgrade tensorflow  # install in $HOME
 ```
-Najnowsza wersja nightly (aktualnie nie ma release dla Raspberry) do instalacji znajduje się [na serwerze CI TensorFlow](https://ci.tensorflow.org/view/Nightly/job/nightly-pi-python3/).
-
 #### Weryfikacja instalacji:
-Wywołanie Pythona z basha: `python3` <br>
-Następnie w interaktywnej konsoli Pythona:
-```python
-import tensorflow as tf
-hello = tf.constant('Hello, TensorFlow!')
-sess = tf.Session()
-print(sess.run(hello))
 ```
-Jeśli TensorFlow działa poprawnie powinien wyświetlić `b'Hello, TensorFlow!'`.
+python3 -c "import tensorflow as tf; tf.enable_eager_execution(); print(tf.reduce_sum(tf.random_normal([1000, 
+```
+Jeśli TensorFlow działa poprawnie powinien wyświetlić `tf.Tensor(-596.2789, shape=(), dtype=float32)`.
 
 
 ### 14. Zmiana MAC adresu WiFi
