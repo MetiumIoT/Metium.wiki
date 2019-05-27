@@ -3,6 +3,7 @@
 * [Lista do instalacji](https://github.com/MetiumIoT/Metium/wiki/Lista-potrzebna-przy-instalacji)
 * [Instalacja systemu Metium](https://github.com/MetiumIoT/Metium/wiki/Instalacja-systemu-metium)
 * [Przetestowanie-firmware'u-TB2-w-SW4STM32](https://github.com/MetiumIoT/Metium/wiki/Przetestowanie-firmware'u-TB2-w-SW4STM32)
+* [Podłączenie urządzeń - pinout](https://github.com/MetiumIoT/Metium/wiki/Po%C5%82%C4%85czenie-urz%C4%85dze%C5%84---pinout)
 
 ## Pomoc do programu Metium
 
