@@ -250,7 +250,7 @@ extract modeswitch config:
 ```
 $ sudo tar xf /usr/share/usb_modeswitch/configPack.tar.gz 12d1\:14fe -C /usr/share/usb_modeswitch/
 ```
-add line to file /lib/udev/rules.d/40-usb_modeswitch.rules:
+add line to file `/lib/udev/rules.d/40-usb_modeswitch.rules`:
 ```
 ATTR{idVendor}=="12d1", ATTR{idProduct}=="14fe", RUN+="usb_modeswitch '/%k'"
 ```
@@ -262,10 +262,10 @@ Bus 001 Device 006: ID 12d1:1506 Huawei Technologies Co., Ltd. E398 LTE/UMTS/GSM
 ```
 W celu podłączenia do internetu idziemy do folderu umtskeeper i uruchamiamy
 ```
-./sakis3g connect USBINTERFACE="0" APN="internet" OTHER="USBMODEM"
+./sakis3g connect USBINTERFACE="0" APN="internet" OTHER="USBMODEM" USBMODEM="12d1:1506"
 ```
-(alternatywnie, aplikacja tekstowa `./sakis3g --interactive`)
-(źródła [tu](https://www.instructables.com/id/Raspberry-Pi-as-a-3g-Huawei-E303-wireless-Edima/) oraz [tu](https://askubuntu.com/a/1068056)
+(12d1:1506 jest to vid i pid; alternatywnie, aplikacja tekstowa `./sakis3g --interactive`)
+(źródła [tu](https://www.instructables.com/id/Raspberry-Pi-as-a-3g-Huawei-E303-wireless-Edima/) oraz [tu](https://askubuntu.com/a/1068056) )
 
 # HELP - pomocnicze komendy programu
 
