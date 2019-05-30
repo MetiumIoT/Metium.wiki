@@ -7,3 +7,12 @@ Połączenie Orange Pi z czujnikiem CO2 Winsen MH-Z19B
 
 Połączenie Orange Pi z czujnikiem pyłu zawieszonego Winsen ZH03A
 ![](https://github.com/MetiumIoT/Metium/blob/master/schematy_polaczen/winsen_zh03a_pyl.jpg)
+
+Wyprowadzenia płytki ADS127_REF1 (ADC dla jednego geofonu):
+![](https://github.com/MetiumIoT/Metium/blob/master/schematy_polaczen/ADS127_REF1_pinout.png)
+
+Wyprowadzenia płytki STM32F373_B1 (płytka do testowania STM32f373):
+![](https://github.com/MetiumIoT/Metium/blob/master/schematy_polaczen/STM32_B1_pinout.png)
+
+Podłączenie płytek powyższyk płytek B1 i REF1 do RaspberryPi:
+![](https://github.com/MetiumIoT/Metium/blob/master/schematy_polaczen/RasPi_B1_REF1_Connection.png)
