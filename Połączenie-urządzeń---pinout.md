@@ -14,5 +14,5 @@ Wyprowadzenia płytki ADS127_REF1 (ADC dla jednego geofonu):
 Wyprowadzenia płytki STM32F373_B1 (płytka do testowania STM32f373):
 ![](https://github.com/MetiumIoT/Metium/blob/master/schematy_polaczen/STM32_B1_pinout.png)
 
-Podłączenie płytek powyższyk płytek B1 i REF1 do RaspberryPi:
+Podłączenie powyższych płytek (B1 i REF1) do RaspberryPi:
 ![](https://github.com/MetiumIoT/Metium/blob/master/schematy_polaczen/RasPi_B1_REF1_Connection.png)
