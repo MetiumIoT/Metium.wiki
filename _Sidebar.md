@@ -8,14 +8,18 @@
 * [Zmiana MAC adresu WiFi](https://github.com/MetiumIoT/Metium/wiki/Zmiana-MAC-adresu-WiFi)
 * [Uruchomienie programu IRS Madar z paramtrem](https://github.com/MetiumIoT/Metium/wiki/Uruchomienie-programu-Irsmadar-z-parametrem)
 * [Podłączenie modemu Huwaei-E303](https://github.com/MetiumIoT/Metium/wiki/Pod%C5%82%C4%85czenie-modemu-(model-Hauwei-E303))
+* [Automatyczne uruchamianie sakis3g](https://github.com/MetiumIoT/Metium/wiki/Automatyczne-uruchamianie-sakis3g)
 * [HELP - pomocnicze komendy programu](https://github.com/MetiumIoT/Metium/wiki/HELP---pomocnicze-komendy-programu)
 * [Instalacja sterowników desktop dla ADS127L01EVM ](https://github.com/MetiumIoT/Metium/wiki/Instalacja-sterownik%C3%B3w-desktop-dla-ADS127L01EVM)
 * [Procedura naprawy zawieszonej karty (spowodowanej autostartem metium)](https://github.com/MetiumIoT/Metium/wiki/Procedura-naprawy-zawieszonej-karty-(spowodowanej-autostartem-metium))
-* [Lista do instalacji](https://github.com/MetiumIoT/Metium/wiki/Lista-potrzebna-przy-instalacji)
-* [Instalacja systemu Metium](https://github.com/MetiumIoT/Metium/wiki/Instalacja-systemu-metium)
-* [Przetestowanie-firmware'u-TB2-w-SW4STM32](https://github.com/MetiumIoT/Metium/wiki/Przetestowanie-firmware'u-TB2-w-SW4STM32)
-* [Podłączenie urządzeń - pinout](https://github.com/MetiumIoT/Metium/wiki/Po%C5%82%C4%85czenie-urz%C4%85dze%C5%84---pinout)
-* [Automatyczne uruchamianie sakis3g](https://github.com/MetiumIoT/Metium/wiki/Automatyczne-uruchamianie-sakis3g)
+
+**[≡ Lista do instalacji](https://github.com/MetiumIoT/Metium/wiki/Lista-potrzebna-przy-instalacji)**
+
+**[≡ Instalacja systemu Metium](https://github.com/MetiumIoT/Metium/wiki/Instalacja-systemu-metium)**
+
+**[≡ Przetestowanie-firmware'u-TB2-w-SW4STM32](https://github.com/MetiumIoT/Metium/wiki/Przetestowanie-firmware'u-TB2-w-SW4STM32)**
+
+**[≡ Podłączenie urządzeń - pinout](https://github.com/MetiumIoT/Metium/wiki/Po%C5%82%C4%85czenie-urz%C4%85dze%C5%84---pinout)**
 
 ## Pomoc do programu Metium
 
