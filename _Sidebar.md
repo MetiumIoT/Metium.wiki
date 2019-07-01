@@ -12,6 +12,7 @@
 * [HELP - pomocnicze komendy programu](https://github.com/MetiumIoT/Metium/wiki/HELP---pomocnicze-komendy-programu)
 * [Instalacja sterowników desktop dla ADS127L01EVM ](https://github.com/MetiumIoT/Metium/wiki/Instalacja-sterownik%C3%B3w-desktop-dla-ADS127L01EVM)
 * [Procedura naprawy zawieszonej karty (spowodowanej autostartem metium)](https://github.com/MetiumIoT/Metium/wiki/Procedura-naprawy-zawieszonej-karty-(spowodowanej-autostartem-metium))
+* [Programowanie STM32 z Raspberry](https://github.com/MetiumIoT/Metium/wiki/Programowanie-STM32-z-Raspberry)
 
 **[≡ Lista do instalacji](https://github.com/MetiumIoT/Metium/wiki/Lista-potrzebna-przy-instalacji)**
 
