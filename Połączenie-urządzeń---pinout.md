@@ -16,3 +16,6 @@ Wyprowadzenia płytki STM32F373_B1 (płytka do testowania STM32f373):
 
 Podłączenie powyższych płytek (B1 i REF1) do RaspberryPi:
 ![](https://github.com/MetiumIoT/Metium/blob/master/schematy_polaczen/RasPi_B1_REF1_Connection.png)
+
+Podłączenie płytek z STM32 w celu ich zaprogramowania (RaspberryPi jako programator SWD)
+![](https://github.com/MetiumIoT/Metium/blob/master/schematy_polaczen/RasPi_SWD_Connection.png)
