@@ -37,3 +37,18 @@ if [ ! -L /dev/ttyAMA0 ]; then
         ln -s -T /dev/ttyS1 /dev/ttyAMA0
 fi
 ```
+
+**Wyłączanie terminala UART**
+
+Rozwiązanie problemu zajętego uarta
+
+Wyłączanie serwisów (uruchamiane jako root):
+```
+systemctl stop serial-getty@ttyAMA00.service
+systemctl disable serial-getty@ttyAMA0.service
+```
+
+Usunięcie linii z pliku cmdline
+```
+dtoverlay=pi3-miniuart-bt
+```
