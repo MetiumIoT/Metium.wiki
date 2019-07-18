@@ -47,8 +47,8 @@ Należy stworzyć linki symboliczne (niezbędne do komunikacji z chmurą)
 * `ln -s /usr/lib/arm-linux-gnueabihf/libcrypto.so.1.0.2 /usr/lib/libcrypto.so`
 * `ln -s /usr/lib/arm-linux-gnueabihf/libssl.so.1.0.2 /usr/lib/libssl.so`
 
-# Sprawdzenie poprawności działania SSL
-Aby sprawdzić prawidłowe działanie SSL można przeprowadzić poprzez wykorzystanie komendy `/opt/madar/irsmadar -ssl` w konsoli programu. 
+### Sprawdzenie poprawności działania SSL
+Aby sprawdzić prawidłowe działanie SSL można przeprowadzić poprzez wykorzystanie komendy `/opt/madar/irsmadar -ssl` w konsoli RPI. 
 
 Są dwa warianty statusu:
 
