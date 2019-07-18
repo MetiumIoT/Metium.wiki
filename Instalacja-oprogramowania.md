@@ -44,8 +44,8 @@ apt-get install zip
 ### 7.Biblioteki ssl i crypto
 Istotny punkt w celu konfiguracji i synchronizacji programu z chmurą
 Należy stworzyć linki symboliczne (niezbędne do komunikacji z chmurą)
-* `ln -s /usr/lib/arm-linux-gnueabihf/libcrypto.so.1.0.0 /usr/lib/arm-linux-gnueabihf/libcrypto.so`
-* `ln -s /usr/lib/arm-linux-gnueabihf/libssl.so.1.0.0 /usr/lib/arm-linux-gnueabihf/libssl.so`
+* `ln -s /usr/lib/arm-linux-gnueabihf/libcrypto.so.1.0.2 /usr/lib/arm-linux-gnueabihf/libcrypto.so`
+* `ln -s /usr/lib/arm-linux-gnueabihf/libssl.so.1.0.2 /usr/lib/arm-linux-gnueabihf/libssl.so`
 
 ### 8.Sprawdzenie poprawności działania SSL
 Aby sprawdzić prawidłowe działanie SSL można przeprowadzić poprzez wykorzystanie komendy `/opt/madar/irsmadar -ssl` w konsoli programu. 
