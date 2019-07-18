@@ -41,13 +41,13 @@ Ułatwia zarządzanie na routerze, edytujemy pliki:
 apt-get install mc
 apt-get install zip
 ```  
-### 7.Biblioteki ssl i crypto
+### 4.Biblioteki ssl i crypto
 Istotny punkt w celu konfiguracji i synchronizacji programu z chmurą
 Należy stworzyć linki symboliczne (niezbędne do komunikacji z chmurą)
-* `ln -s /usr/lib/arm-linux-gnueabihf/libcrypto.so.1.0.2 /usr/lib/arm-linux-gnueabihf/libcrypto.so`
-* `ln -s /usr/lib/arm-linux-gnueabihf/libssl.so.1.0.2 /usr/lib/arm-linux-gnueabihf/libssl.so`
+* `ln -s /usr/lib/arm-linux-gnueabihf/libcrypto.so.1.0.2 /usr/lib/libcrypto.so`
+* `ln -s /usr/lib/arm-linux-gnueabihf/libssl.so.1.0.2 /usr/lib/libssl.so`
 
-### 8.Sprawdzenie poprawności działania SSL
+# Sprawdzenie poprawności działania SSL
 Aby sprawdzić prawidłowe działanie SSL można przeprowadzić poprzez wykorzystanie komendy `/opt/madar/irsmadar -ssl` w konsoli programu. 
 
 Są dwa warianty statusu:
@@ -63,7 +63,7 @@ w przypadku nieskonfigurowania linków symbolicznych lub nie właściwej konfigu
 
 * firewall   - ???
 
-### 9.Auto ssh
+### 5.Auto ssh
 
 Na RPI należy zainstalować auto ssh
 
@@ -104,8 +104,8 @@ https://raymii.org/s/tutorials/Autossh_persistent_tunnels.html
 Stack overflow https://stackoverflow.com/questions/12202587/automatically-enter-ssh-password-with-script
 
 
-### 10.Open VPN
-Pozwala na zestawienie połączenia pomiędzy serwerem a urządzeniem rasberry.
+### 6.Open VPN
+Pozwala na zestawienie połączenia pomiędzy serwerem a urządzeniem raspberry.
 Wywołanie z poziomu serwera: `ssh root@IP_RPI`
 ### Na serwerze ###
 
@@ -144,7 +144,7 @@ Przyporządkowanie nazwy hosta do IP odbywa się po stronie serwera w pliku `/et
 `10.8.0.1    moja_nazwa`
 
 
-## 11.Włączenie UART
+## 10.Włączenie UART
 (istotne w przypadku konfiguracji z czujnikami CO2 lub pyłów)
 
 **CO2**
@@ -183,12 +183,12 @@ if [ ! -L /dev/ttyAMA0 ]; then
         ln -s -T /dev/ttyS1 /dev/ttyAMA0
 fi
 ```
-### 12.Minicom
+### 7.Minicom
 ```
 minicom -b 230400 -D /dev/ttyAMA0
 ```
 
-### 13.TensorFlow
+### 8.TensorFlow
 
 #### Instalacja:
 ```bash
@@ -205,20 +205,20 @@ python3 -c "import tensorflow as tf; tf.enable_eager_execution(); print(tf.reduc
 Jeśli TensorFlow działa poprawnie powinien wyświetlić coś podobnego do `tf.Tensor(-596.2789, shape=(), dtype=float32)`.
 
 
-### 14. Zmiana MAC adresu WiFi
+### 9. Zmiana MAC adresu WiFi
 
 The new WIFI MAC address must be changed on two places:
 - MAC must be changed in file /etc/udev/rules.d/70-persistent-net.rules
 - MAC must be changed in /etc/modprobe.d/xradio_wlan.conf
 
-### 15. Uruchomienie programu Irsmadar z parametrem
+### 10. Uruchomienie programu Irsmadar z parametrem
 *  `/opt/madar/irsmadar -help`       : wyświetla dostępne parametry 
 *  `/opt/madar/irsmadar -recorder`   : uruchamia irsmadar w trybie dla geofonu z przetwornikiem AC/CA 
 *  `/opt/madar/irsmadar -norecorder` : uruchamia irsmadar w trybie dla geofonu z wyłączonym pipe mock
 *  `/opt/madar/irsmadar -stmuart`    : uruchamia irsmadar w trybie dla geofonu z przetwornikiem STM 
 *  `/opt/madar/irsmadar -ads127`     : uruchamia irsmadar w trybie dla geofonu z przetwornikiem ADS127L01EVM 
     
-### 16. Podłączenie modemu (model Hauwei E303)
+### 11. Podłączenie modemu (model Hauwei E303)
 Należy pobrać oprogramowanie:
 * usb_modem
 ```
