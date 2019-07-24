@@ -1,6 +1,6 @@
 ### Programowanie STM32 z RaspberryPi
 
-[Podłączenie SWD do Raspberry](https://github.com/MetiumIoT/Metium/wiki/Po%C5%82%C4%85czenie-urz%C4%85dze%C5%84---pinout)
+[Podłączenie SWD do Raspberry](https://github.com/MetiumIoT/Metium/wiki/Po%C5%82%C4%85czenie-urz%C4%85dze%C5%84---pinout#pod%C5%82%C4%85czenie-p%C5%82ytek-z-stm32-w-celu-ich-zaprogramowania-raspberrypi-jako-programator-swd)
 
 Przykład użycia (wgranie wsadu z pliku /root/test.elf)
 
