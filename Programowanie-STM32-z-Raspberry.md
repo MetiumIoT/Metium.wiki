@@ -37,7 +37,7 @@ reset_config srst_only
 reset_config srst_nogate
 reset_config connect_assert_srst
 
-source [find target/stm32f0x.cfg]
+source [find target/stm32f3x.cfg]
 
 adapter_nsrst_delay 100
 adapter_nsrst_assert_width 100
