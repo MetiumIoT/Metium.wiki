@@ -4,10 +4,6 @@
 
 Przykład użycia (wgranie wsadu z pliku /root/test.elf)
 
-`openocd -f min_openocd_config.cfg -f /root/test.elf`
-
-lub
-
 `openocd -f /root/openocd-code/min_openocd_config.cfg -c "program /root/test.elf" -c reset -c shutdown`
 
 **Instalacja OpenOCD na RaspberryPi**
@@ -15,7 +11,7 @@ lub
 Uruchamiane jako root:
 ```
 apt update
-apt install git autoconf libtool make pkg-config libusb-1.0-0 libusb-1.0-0-dev telnet
+apt install git autoconf libtool make pkg-config libusb-1.0-0 libusb-1.0-0-dev telnet autotools-dev automake
 git clone git://git.code.sf.net/p/openocd/code
 cd openocd-code
 ./bootstrap
