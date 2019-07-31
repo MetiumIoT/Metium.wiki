@@ -1,3 +1,7 @@
+### Podłączenie Przetwornika AD/DA z geofonem
+![](https://github.com/MetiumIoT/Metium/blob/master/schematy_polaczen/przetwornik.JPG)
+
+
 ### Podłączenie Raspberry Pi 0 z czujnikiem CO2 S 3003
 ![](https://github.com/MetiumIoT/Metium/blob/master/schematy_polaczen/s300s.JPG)
 
