@@ -13,7 +13,7 @@ Uruchamiane jako root:
 apt update
 apt install git autoconf libtool make pkg-config libusb-1.0-0 libusb-1.0-0-dev telnet autotools-dev automake
 git clone git://git.code.sf.net/p/openocd/code
-cd openocd-code
+cd code
 ./bootstrap
 ./configure --enable-sysfsgpio --enable-bcm2835gpio
 make
