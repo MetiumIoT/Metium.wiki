@@ -1,3 +1,6 @@
+### Cała instalacja powinna odbywać się przy pomocy skryptu w repozytorium `STM_geofon/_tools/openocd_install.sh`
+Skrypt uruchamiany jako root, pobiera i kompiluje openOCD, tworzy plik do konfiguracji oraz skrypt `flash.sh`, który służy do programowania stma podłączonego do rpi z poziomu Eclipse przez SSH
+
 ### Programowanie STM32 z RaspberryPi
 
 [Podłączenie SWD do Raspberry](https://github.com/MetiumIoT/Metium/wiki/Po%C5%82%C4%85czenie-urz%C4%85dze%C5%84---pinout#pod%C5%82%C4%85czenie-p%C5%82ytek-z-stm32-w-celu-ich-zaprogramowania-raspberrypi-jako-programator-swd)
