@@ -4,7 +4,7 @@
 
 Przykład użycia (wgranie wsadu z pliku /root/test.elf)
 
-`openocd -f /root/openocd-code/min_openocd_config.cfg -c "program /root/test.elf" -c reset -c shutdown`
+`openocd -f /root/code/min_openocd_config.cfg -c "program /root/test.elf" -c reset -c shutdown`
 
 **Instalacja OpenOCD na RaspberryPi**
 
