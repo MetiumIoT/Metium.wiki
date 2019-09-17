@@ -7,6 +7,7 @@
 * [TensorFlow](https://github.com/MetiumIoT/Metium/wiki/TensorFlow)
 * [Zmiana MAC adresu WiFi](https://github.com/MetiumIoT/Metium/wiki/Zmiana-MAC-adresu-WiFi)
 * [Uruchomienie programu IRS Madar z paramtrem](https://github.com/MetiumIoT/Metium/wiki/Uruchomienie-programu-Irsmadar-z-parametrem)
+* [Geofon](https://github.com/MetiumIoT/Metium/wiki/Uruchomienie-programu-Irsmadar-z-parametrem)
 * [Podłączenie modemu Huwaei-E303](https://github.com/MetiumIoT/Metium/wiki/Pod%C5%82%C4%85czenie-modemu-(model-Hauwei-E303))
 * [Automatyczne uruchamianie sakis3g](https://github.com/MetiumIoT/Metium/wiki/Automatyczne-uruchamianie-sakis3g)
 * [HELP - pomocnicze komendy programu](https://github.com/MetiumIoT/Metium/wiki/HELP---pomocnicze-komendy-programu)
