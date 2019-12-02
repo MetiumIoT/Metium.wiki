@@ -1,3 +1,7 @@
+### Podłączenie Radia
+![](https://github.com/MetiumIoT/Metium/blob/master/schematy_polaczen/radio_rpi.JPG)
+
+
 ### Podłączenie Przetwornika AD/DA z geofonem
 ![](https://github.com/MetiumIoT/Metium/blob/master/schematy_polaczen/prztwornik.JPG)
 
