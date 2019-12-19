@@ -1,6 +1,12 @@
 ### Uruchomienie programu Irsmadar z parametrem
-*  `/opt/madar/irsmadar -help`       : wyświetla dostępne parametry 
-*  `/opt/madar/irsmadar -recorder`   : uruchamia irsmadar w trybie dla geofonu z przetwornikiem AC/CA 
-*  `/opt/madar/irsmadar -norecorder` : uruchamia irsmadar w trybie dla geofonu z wyłączonym pipe mock
-*  `/opt/madar/irsmadar -stmuart`    : uruchamia irsmadar w trybie dla geofonu z przetwornikiem STM 
-*  `/opt/madar/irsmadar -ads127`     : uruchamia irsmadar w trybie dla geofonu z przetwornikiem ADS127L01EVM 
+*  `-help`       : wyświetla dostępne parametry 
+*  `-recorder`   : uruchamia irsmadar w trybie dla geofonu z przetwornikiem AC/CA 
+*  `-norecorder` : uruchamia irsmadar w trybie dla geofonu z wyłączonym pipe mock
+*  `-stmuart`    : uruchamia irsmadar w trybie dla geofonu z przetwornikiem STM 
+*  `-ads127`     : uruchamia irsmadar w trybie dla geofonu z przetwornikiem ADS127L01EVM 
+*  `-stm3ch`     : recorder (512Hz 16bit *1024 *3 channels) stm via UART step > 10s
+*  `-stm2k`      : recorder (2kHz 16bit* 1024 per frame) stm32 via UART 
+*  `-stm1k`      : recorder (1kHz 16bit* 1024 per frame) stm32 via UART
+*  `-recorder`   : recorder (512Hz 16 bit* 1024 per frame)stm32 via uart (mock on windows)
+*  `-norecorder` : only recorder base
+
