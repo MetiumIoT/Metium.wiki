@@ -22,6 +22,10 @@ Numery urządzeń nadających / odbierających - numery są zapisane w **spot** 
 * _**senderID**_ - wysyłający (urządzenie które wysłało; ważne przy używaniu transmiterów)
 * _**ReceiverID**_ - odbierający (urządzenie które odebrało; ważne przy używaniu transmiterów)
 
+### Rekordy w Storage dla geofonu
+
+W storage geofonu pod edycją pozycji powinny być wypełnione pola **sensor** oraz **gatunek** wartościami. W przypadku braku taki zapis należy uzupełnić w pierwszej pozycji dnia i posłużyć się opcją w **Storage operacje-repair data** , gdzie zostaną uzupełnione wartościami pola **sensor** i **gatunek** . Następne dane zapisywane po naprawie danych będą zawierały te wartości według schematu wcześniejszych danych.
+
 ### Wydruki i zestawienia
 Moduł daje możliwość wygenerowania wydruku zestawienia okresowego, błędów i serwisowego. Aby przejść do podglądu wybranego zestawienia należy wybrać opcję zestawienia i wybrać okresowy, błędów lub serwisowy. 
 
