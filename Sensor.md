@@ -24,12 +24,13 @@ Aby dodać nowe urządzenia należy poprzez wybranie opcji **dopisz** w dolnej c
 UWAGI
 1) powiązane z numerem wprowadzonym na host - w opcji **kofiguracja** pole: _host_
 
-### Zakładka value3
+### Zakładka alarmy
 Ustawienia w tej zakładce pozwalają skonfigurować rodzaj oraz wartości z zakresu wykresu 
-* **Chart** - rodzaj wykresu w dashboard dla dodawanego urządzenia (**gauge,meter**),
+W programie możliwa jest konfiguracja danych w postaci dwóch banków **value1** i **value3**
+* **value** - rodzaj wartości której dotycza wskazane limity,
 * **Minimum** - wartość minimalna zakresu pomiarowego,
 * **Optimum low** - optymalnie minimalna wartość zakresu pomiarowego,
-* **Work limit**
+* **Work limit** - ustalenie wartości wskazującej na wykonywaną pracę
 * **Optimum high** - optymalnie maksymalna wartość zakresu pomiarowego,
 * **Maximum** - wartość maksymalna zakresu pomiarowego.
 * **Histeresis** - wartość przesunięcia dla przekroczenia maximum dla tendencji rosnącej (początek alarmu) i malejącek (wskazanie końca alarmu)
