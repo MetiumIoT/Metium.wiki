@@ -40,3 +40,10 @@ W module Storage istnieje możliwość wyodrębnienia zapisów znajdujących si�
 ### Wyświetlanie zapisów serwisowych
 
 W module Storage istnieje możliwość wyświetlenia tylko zapisów serwisowych ( hello, knock ) poprzez wybranie w filtrze opcji **sterowanie** ( opcja znajduje się w dolnej części okna poniżej listy zapisów w bazie ).
+
+### Repair data
+Narzędzie repair data dostępne dla danych **MREC** oraz **MEAS** w **storage** dostępne pod opcją **operacje**.
+Zadaniem tego narzędzia jest wprowadzenie zmian/naprawa danych.
+Repair data należy użyć w przypadku:
+* wprowadzenia zmian w jednym rekordzie w **edycji** np. uzupełnienie pól gatunek i sensor
+* w **edycji** sensora, gdzie wprowadzone zostały zmiany np. w **account** w zakładce **alarmy**
