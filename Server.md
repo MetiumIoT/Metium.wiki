@@ -23,12 +23,11 @@ W nawiasie kwadratowym podawany jest numer urządzenia podłączanego w sieci.
 ## Okno opisu 
 Wybierając urządzenie z listy, wyświetlane są informacje w małym okienku. Znajdują się tu szczegółowe informacje o czujniku: 
 
-* **Logon [ ]** - godzina ostatniego logowania - w nawiasach obok: [ilość wylogowań], 
-* **Reset [ ]** - godzina ostatniego przerwanego połączenia - w nawiasach obok: [ilość przerwań], 
-* **Send RSSI** - siła sygnału wysyłania, **rec** - siła sygnału odbioru dBm,
-* **Messages [ ]** - ilość otrzymanych wiadomości z urządzenia (ramek) od ostatniego logowania; - w nawiasach obok: [ilość zgubionych ramek], 
+* **hello** - czas ostatniego komunikatu HELLO i liczba ogołem (synchronizacja )
+* **reset** - jw, jak zgubi syngronizację to wysyła
+* **send RSSI** - siła sygnału odebranego przez sensor z RPI i odwrotnie
+* **messages** - liczba odebranych( pominiętych/uszkodzonych)
 * **VCC** - napięcie baterii w urządzeniu,
 * **Mode** - interwał przesyłania danych, ustawiany w opcji **spot** w polu _interwał_,
 * **Adress** - adres połączenia urządzenia z serwerem,
 * **Version** - wersja oprogramowania urządzania.
-
