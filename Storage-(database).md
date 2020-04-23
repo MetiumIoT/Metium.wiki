@@ -29,6 +29,10 @@ W storage geofonu pod edycją pozycji powinny być wypełnione pola **sensor** o
 ### Wydruki i zestawienia
 Moduł daje możliwość wygenerowania wydruku zestawienia okresowego, błędów i serwisowego. Aby przejść do podglądu wybranego zestawienia należy wybrać opcję zestawienia i wybrać okresowy, błędów lub serwisowy. 
 
+* **serwisowy**:  podsumowanie liczby ramek, + filtrowanie rodzaju
+
+wydruk danych: zaznasz SEQ, podaje zgubione LOST
+
 Generowanie wykresu z tej części programu należy wybrać **wykres -> dane**. 
 
 W opcji setup możliwe jest skonfigurowanie urządzenia.
