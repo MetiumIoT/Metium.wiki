@@ -1,0 +1,1 @@
+Computer - jest to moduł dostępny dla programu uruchomionego z parametrem -recorder lub -norecorder
