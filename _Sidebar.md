@@ -39,6 +39,8 @@
 
 **[≡ Dashboard](Dashboard)**
 
+**[≡ Computer](Computer)**
+
 **[≡ Server](Server)**
 
 **[≡ Administracja](Administracja)**
