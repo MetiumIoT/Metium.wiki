@@ -1,1 +1,8 @@
-Computer - jest to moduł dostępny dla programu uruchomionego z parametrem -recorder lub -norecorder
+Computer - jest to moduł dostępny dla programu uruchomionego z parametrem -recorder lub -norecorder (dla geofonu)
+Moduł ten pozwala na wykonywanie obliczeń na podstawie zebranych danych w postaci wibracji. W oknie Computer należy wskazać dzień, w którym zostały zapisane dane w bazie, a następnie wybrać jeden z dostępnych sposobów obliczenia:
+* interval
+* training
+* shock
+* morse
+* stack
+Przeliczone dane są wyświetlone w tabeli znajdującej się poniżej definiowanych obliczeń
