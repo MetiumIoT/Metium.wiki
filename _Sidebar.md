@@ -41,6 +41,8 @@
 
 * [Frequences](https://github.com/MetiumIoT/Metium/wiki/frequences)
 
+* [Value](https://github.com/MetiumIoT/Metium/wiki/Chart---Value)
+
 **[≡ Dashboard](Dashboard)**
 
 **[≡ Computer](Computer)**
