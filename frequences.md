@@ -11,9 +11,9 @@ Pod *hamburgerem* dostępne są następujące opcje:
 * [] log scale - zaznaczenie spowoduje przedstawienie danych w postaci skali logarytmicznej {+?+} 
 * filter - możliwość zastosowania jednego z czterech filtrów wykresu:
    - [_____] - brak filtra,
-   - down - {+???+}
-   - fir 50 - filtr usuwający częstotliwość 50hz (sieć), wzmacnia niskie częstotliwości i ma częstotliwość odcięcia na poziomie 450Hz,
-   - sinc - {+???+}
+   - down - średnia wykładnicza, efektem jest też filtrowanie,
+   - fir 50 - filtr usuwający częstotliwość 50hz (sieć), wzmacnia niskie częstotliwości i ma częstotliwość odcięcia na poziomie 450Hz, filtr typu **fir** o długości 80, wycina *50Hz*, obcina powyżej *450Hz*, lekko podbija poniżej *40Hz*
+   - sinc - filtr  1−Z^5^  dolnoprzepustowy, jest opisany w *ADS127L01*
 * window - możliwość wyboru wariantu [okna czasowego](https://pl.wikipedia.org/wiki/Okno_czasowe) :
    - rectangle - okno prostokątne - *domyślne*,
    - hamming - okno czasowe Hamminga,
