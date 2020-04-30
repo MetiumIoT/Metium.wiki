@@ -39,6 +39,8 @@
 
 **[≡ Chart](Chart)**
 
+* [Frequences](https://github.com/MetiumIoT/Metium/wiki/frequences)
+
 **[≡ Dashboard](Dashboard)**
 
 **[≡ Computer](Computer)**
