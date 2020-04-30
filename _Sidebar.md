@@ -35,6 +35,8 @@
 
 **[≡ Storage](Storage-(database))**
 
+* [Rekord w Storage](https://github.com/MetiumIoT/Metium/wiki/Rekord-w-Storage)
+
 **[≡ Chart](Chart)**
 
 **[≡ Dashboard](Dashboard)**
