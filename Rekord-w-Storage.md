@@ -1,27 +1,27 @@
 Po przejściu do Storage przejście do szczegółow rekordu możliwe jest poprzez wybranie pozycji na liście i kliknięcie edycji.
 wyświetlone zostanie okno wybranego rekordu, gdzie znajdują się pola:
-* **number**
+* **number** - numer rekordu w bazie
 * **data i godzina rozpoczęcia pomiaru**
 * **data i godzina zakończenia pomiaru**
 * **sensor**
-* **gatunek**
+* **gatunek** - ID przypisane do wybranego dla danego typu czujnika gatunku sensora
 * **line**
-* **MAC**
+* **MAC** MAC adres czujnika
 * **count**
-* **disabled**
-* **factor**
-* **v1 - v50**
+* **disabled** - zaznaczony znacznik powoduje wyłączenie pomiaru przy zestawieniach i wykresach
+* **factor** - wartość faktor ( pomnożenie wartości, widoczne na wykresie
+* **v1 - v50** - wartości pomiaru zebrane przez czujnik
 
 **Magnitude**
-* max-min
-* RMS
-* I frequency
-* II frequency
-* I Amplitude
-* II Amplitude
-* Kurtosis
-* FFT Energy
-* i-Kaz
-* training
-* predict
-* t1-t16
+* **max-min** - różnica pomiędzy wartością maksymalną a minimalną
+* **RMS**
+* **I frequency** - pierwsza częstotliwość
+* **II frequency** - druga częstotliwość 
+* **I Amplitude** - pierwsza amplituda
+* **II Amplitude** - druga amplituda
+* **Kurtosis** - kurtoza
+* **FFT Energy** - energia FFT
+* **i-Kaz**
+* **training** - wpisanie wartości w pole wskazuje na pomiar potrzebny do ML
+* **predict**
+* **t1-t16**
