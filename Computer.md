@@ -1,6 +1,6 @@
 Computer - jest to moduł dostępny dla programu uruchomionego z parametrem `-recorder` lub -norecorder (dla geofonu)
 Moduł ten pozwala na wykonywanie obliczeń na podstawie zebranych danych w postaci wibracji. W oknie Computer należy wskazać dzień, w którym zostały zapisane dane w bazie, a następnie wybrać jeden z dostępnych sposobów obliczenia:
-* interval - 
+* interval - wybiera rekordy co 10 min, tzn. za dzień 24*6 rekordów
 * training - wyświetlone zostaną pozycje, które zostały oznaczone, czyli w edycji rekordu zostało uzupełnione pole training
 * shock - wyświetlenie danych wygenerowanych ze stuknięć (np. poruszanie się po schodach)
 * morse
