@@ -35,8 +35,6 @@ wydruk danych: zaznaczyć SEQ, program podaje zgubione LOST. Ostani numer lp. ok
 
 * **serwisowy**:  podsumowanie liczby ramek, + filtrowanie rodzaju
 
-wydruk danych: zaznasz SEQ, podaje zgubione LOST
-
 Generowanie wykresu z tej części programu należy wybrać **wykres -> dane**. 
 
 W opcji setup możliwe jest skonfigurowanie urządzenia.
