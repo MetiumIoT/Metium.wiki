@@ -4,7 +4,7 @@ Moduł ten pozwala na wykonywanie obliczeń na podstawie zebranych danych w post
 * training - wyświetlone zostaną pozycje, które zostały oznaczone, czyli w edycji rekordu zostało uzupełnione pole training
 * shock - wyświetlenie danych wygenerowanych ze stuknięć (np. poruszanie się po schodach)
 * morse
-* stack
+* stack 
 
 
 Przeliczone dane są wyświetlone w tabeli znajdującej się poniżej definiowanych obliczeń
