@@ -33,6 +33,7 @@
 
 **[≡ Storage](Storage-(database))**
 * [Rekord w Storage](https://github.com/MetiumIoT/Metium/wiki/Rekord-w-Storage)
+* [Raporty](https://github.com/MetiumIoT/Metium/wiki/Raporty)
 
 **[≡ Chart](Chart)**
 * [Frequences](https://github.com/MetiumIoT/Metium/wiki/Chart---frequences)
