@@ -33,6 +33,11 @@ Moduł daje możliwość wygenerowania wydruku zestawienia okresowego, błędów
 
 wydruk danych: zaznaczyć SEQ, program podaje zgubione LOST. Ostani numer lp. określa liczbę message
 
+**Format:**
+ 1. **[pusty]** - generowane jest standardowe zestawienie wyświetlane w programie z możliwością zapisu w formacie PDF
+ 1. **csv** - generowane jest zestawienie w formacie csv (umożliwia wykonanie eksportu na zewnątrz z programu Metium)
+ 1. **audio** - generowane jest zestawienie audio
+
 * **serwisowy**:  podsumowanie liczby ramek, + filtrowanie rodzaju
 
 Generowanie wykresu z tej części programu należy wybrać **wykres -> dane**. 
