@@ -7,6 +7,10 @@ wydruk danych: zaznaczyć SEQ, program podaje zgubione LOST. Ostani numer lp. ok
 **Format:**
  1. **[pusty]** - generowane jest standardowe zestawienie wyświetlane w programie z możliwością zapisu w formacie PDF
  1. **csv** - generowane jest zestawienie w formacie csv (umożliwia wykonanie eksportu na zewnątrz z programu Metium)
- 1. **audio** - generowane jest zestawienie audio
+ 1. **audio** - generowane jest zestawienie audio 
+
+**Ważne!!!**
+
+Plik należy generować tylko za badany okres,tzn. w taki sposób, aby plik po wygenerowaniu nie był większy niż 30MB dla Metium na Raspberry oraz 300MB dla Metium w wersji Windows. Zalecanym edytorem do podlądu/edycji zawartości jest Notepad++.
 
 * **serwisowy**:  podsumowanie liczby ramek, + filtrowanie rodzaju
