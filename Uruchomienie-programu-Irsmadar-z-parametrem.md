@@ -9,4 +9,6 @@
 *  `-stm1k`      : recorder (1kHz 16bit* 1024 per frame) stm32 via UART
 *  `-recorder`   : recorder (512Hz 16 bit* 1024 per frame)stm32 via uart (mock on windows)
 *  `-norecorder` : only recorder base
+*  `-mock1line` : mock dla irsmadar uruchomionego w trybie recorder (1kHz 16 bit) 1 linia co 1s
+*  `-mock3line` : mock dla irsmadar uruchomionego w trybie recorder (1kHz 16 bit) 3 linie co 1s
 
