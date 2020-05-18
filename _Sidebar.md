@@ -36,6 +36,7 @@
 * [Raporty](https://github.com/MetiumIoT/Metium/wiki/Raporty)
 
 **[≡ Chart](Chart)**
+* [Spectrum](https://github.com/MetiumIoT/Metium/wiki/Chart-Spectrum)
 * [Frequences](https://github.com/MetiumIoT/Metium/wiki/Chart---frequences)
 * [Value](https://github.com/MetiumIoT/Metium/wiki/Chart---Value)
 
