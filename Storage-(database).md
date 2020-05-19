@@ -31,13 +31,16 @@ Generowanie wykresu z tej części programu należy wybrać **wykres -> dane**.
 
 W opcji setup możliwe jest skonfigurowanie urządzenia.
 
-### Wyświetlenie zapisów dotyczących określonych urządzeń
 
-W module Storage istnieje możliwość wyodrębnienia zapisów znajdujących się w bazie danych dotyczących wyłącznie określonego czujnika poprzez wybranie go w filtrze znajdującym się na listą zapisów bazy.
+### Wyświetlanie wyselekcjonowanych zapisów
 
-### Wyświetlanie zapisów serwisowych
-
-W module Storage istnieje możliwość wyświetlenia tylko zapisów serwisowych ( hello, knock ) poprzez wybranie w filtrze opcji **sterowanie** ( opcja znajduje się w dolnej części okna poniżej listy zapisów w bazie ).
+W module Storage istnieje możliwość wyświetlenia tylko wyselekcjonowanych zapisów poprzez wybranie w filtrze (filtr znajduje się w dolnej części okna poniżej listy zapisów w bazie ) opcji:
+1. **line1**- dane tylko z jednej linii geofonu
+1. **line2**- dane tylko z drugiej linii geofonu
+1. **line3** - dane tylko z trzeciej linii geofonu
+1. **training** - dane oznaczone jako training
+1. **fir50** - dane nie zawierające przydźwięku wynikającego z zasilania AC (50Hz)
+1. **control** - dane serwisowe (knock, status, hello) informujące o stanie urządzenia.
 
 ### Repair data
 Narzędzie repair data dostępne dla danych **MREC** oraz **MEAS** w **storage** dostępne pod opcją **operacje**.
