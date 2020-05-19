@@ -18,12 +18,17 @@ Pod *hamburgerem* dostępne są następujące opcje:
    - rectangle - okno prostokątne - *domyślne*,
    - hamming - okno czasowe Hamminga,
    - blackman - okno czasowe Blackmana,
-* smooth FFT - wygładzenie szybkiej transformacji Fouriera : 
-   - [_____] - *domyślne*,
-   - avr - {+???+}
-   - not FFT - wyświetla przebieg danych w jednym rekordzie (raw data)
+* chart - sposób prezentacji wykresu: 
+   - FFT - szybka transformacja Fouriera,
+   - smooth FFT avr - wygładzenie szybkiej transformacji Fouriera,
+   - raw wave - wyświetla przebieg danych w jednym rekordzie,
+   - histogram - prezentacja w formie histogramu,
+* lenght - długość okna czasowego: 
+   - 1 record (1024),
+   - 2 record (2048),
+   - 2 record (4096),
 
-Wykres frequences pozwala porównać na jednym wykresie więcej niż jedną ramkę (rekord). W tym celu należy zaznaczyć pierwszy wybrany rekord następnie wygenerować wykres (**chart - frequences**). Następnie zamykamy ekran wykresu i zaznaczamy drugi wybrany rekord i znów wygenerować wykres (**chart - frequences**). Kolejne rekordy dodaje się do wykresu analogicznie.
+Wykres frequences pozwala porównać na jednym wykresie więcej niż jedną ramkę (rekord). W tym celu należy zaznaczyć wybrany rekord następnie wygenerować wykres (**chart - frequences**). Następnie zamykamy ekran wykresu i zaznaczamy drugi wybrany rekord i znów wygenerować wykres (**chart - frequences**). Kolejne rekordy dodaje się do wykresu analogicznie. UWAGA! Nie należy zaznaczać pierwszego rekord do wykresu.
 Nałożone dane na wykres z różnych rekordów można "wyczyścić" poprzez przejście np. do opcji Monitor.
 ## Ważne!
 Podczas generowania wykresu frequences należy zwrócić uwagę na wybraną pozycję w Storage - musi zostać wybrana każda z wyjątkiem pierwszej z listy - w przeciwnym razie program nie wygeneruje wykresu informując komunikatem "**pred record not read**".
