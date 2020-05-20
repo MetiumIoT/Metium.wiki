@@ -54,3 +54,50 @@ reset halt
 
 [https://github.com/google/stm32_bare_lib](https://github.com/google/stm32_bare_lib)
 
+
+## wgrywanie firmware do stm32 przy pomocy zdeploy'owanych configów
+
+- [x] wymagania (openOCD, jak sprawdzić)
+
+Sprawdzenie poprawności instalacji openocd to wykonanie komendy:
+```
+root@wibrotest:~# openocd -v
+Open On-Chip Debugger 0.10.0
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+root@wibrotest:~# 
+```
+Każdy inny komunikat świadczy o niepoprawnej instalacji, lub braku openocd.
+- [x] jak zainstalować openOCD
+
+W celu instalacji openocd użyjemy skryptu openocd_install.sh. Skrypt ten instaluje openocd z repozytorium DietPi (apt -y install openocd) i przygotowuje odpowiednie środowisko do pobierania i wgrywania firmware STM z sieci.
+
+- [x] źródło ELF
+
+Firmware dostępny jest z dwóch źródeł:
+
+[Wersja deweloperska](http://emadar.eu/demo/)
+
+[Wersja produkcyjna](https://hub.metium.pl/stable/)
+
+Dostępne są następujące odmiany firmware:
+```
+3ch-1024-10s-500k.elf
+3ch-1024-10s.elf
+3ch-1024-1s-500k.elf
+3ch-1024-2s-500k.elf
+ch1-1024-10s.elf
+ch1-1024-1s.elf
+ch1-512-2s.elf
+ch2-1024-1s.elf
+ch3-1024-1s.elf 
+```
+
+- [x] komenda wykonawcza
+
+Wgranie nowego firmware wykonujemy, jak w przykładzie poniżej: 
+```
+# ./openocd-code/flash-dev.sh ch1-1024-1s-500k.elf
+```
+Dla wersji deweloperskiej mamy skrypt: flash-dev.sh , a dla wersji produkcyjnej: flash-prod.sh . 
