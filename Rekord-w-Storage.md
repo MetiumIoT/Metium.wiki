@@ -9,7 +9,7 @@ wyświetlone zostanie okno wybranego rekordu, gdzie znajdują się pola:
 * **MAC** MAC adres czujnika
 * **count**
 * **disabled** - zaznaczony znacznik powoduje wyłączenie pomiaru przy zestawieniach i wykresach
-* **factor** - wartość faktor ( pomnożenie wartości, widoczne na wykresie
+* **[Factor](https://github.com/MetiumIoT/Metium/wiki/Factor)** - wartość faktor ( pomnożenie wartości, widoczne na wykresie
 * **v1 - v50** - wartości pomiaru zebrane przez czujnik
 
 **Magnitude**
