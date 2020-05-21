@@ -34,10 +34,10 @@
 * [Dodawanie / edycja urządzeń](https://github.com/MetiumIoT/Metium/wiki/Dodawanie-edycja-urz%C4%85dze%C5%84)
 
 **[≡ Storage Wave](https://github.com/MetiumIoT/Metium/wiki/Storage-Wave-(database-mrec))**
-
-**[≡ Storage](Storage-(database))**
 * [Rekord w Storage](https://github.com/MetiumIoT/Metium/wiki/Rekord-w-Storage)
 * [Raporty](https://github.com/MetiumIoT/Metium/wiki/Raporty)
+
+**[≡ Storage Discreet](Storage-(database))**
 
 **[≡ Chart](Chart)**
 * [Spectrum](https://github.com/MetiumIoT/Metium/wiki/Chart-Spectrum)
