@@ -28,6 +28,8 @@
 **[≡ Connection](Connection)**
 * [Statusy urządzeń](https://github.com/MetiumIoT/Metium/wiki/Status-urz%C4%85dze%C5%84)
 
+**[≡ Monitor](https://github.com/MetiumIoT/Metium/wiki/Monitor)**
+
 **[≡ Sensor](Sensor)**
 * [Dodawanie / edycja urządzeń](https://github.com/MetiumIoT/Metium/wiki/Dodawanie-edycja-urz%C4%85dze%C5%84)
 
