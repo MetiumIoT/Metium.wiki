@@ -18,7 +18,7 @@ W module Storage istnieje możliwość wyświetlenia tylko wyselekcjonowanych za
 1. **control** - dane serwisowe (knock, status, hello) informujące o stanie urządzenia.
 
 ### Repair data
-Narzędzie repair data dostępne dla danych **MREC** oraz **MEAS** w **storage** dostępne pod opcją **operacje**.
+Narzędzie repair data dostępne pod opcją **operacje**.
 Zadaniem tego narzędzia jest wprowadzenie zmian/naprawa danych.
 Repair data należy użyć w przypadku:
 * wprowadzenia zmian w jednym rekordzie w **edycji** np. uzupełnienie pól gatunek i sensor
