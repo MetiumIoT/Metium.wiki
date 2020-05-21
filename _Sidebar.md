@@ -37,7 +37,7 @@
 * [Rekord w Storage](https://github.com/MetiumIoT/Metium/wiki/Rekord-w-Storage)
 * [Raporty](https://github.com/MetiumIoT/Metium/wiki/Raporty)
 
-**[≡ Storage Discreet](Storage-(database))**
+**[≡ Storage Discreet](https://github.com/MetiumIoT/Metium/wiki/Storage-Discreet-(database-meas))**
 
 **[≡ Chart](Chart)**
 * [Spectrum](https://github.com/MetiumIoT/Metium/wiki/Chart-Spectrum)
