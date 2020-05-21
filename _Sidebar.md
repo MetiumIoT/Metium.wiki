@@ -40,6 +40,8 @@
 **[≡ Storage Discreet](https://github.com/MetiumIoT/Metium/wiki/Storage-Discreet-(database-meas))**
 
 **[≡ Chart](Chart)**
+
+**[≡ Chart Wave](https://github.com/MetiumIoT/Metium/wiki/Chart-Wave)**
 * [Spectrum](https://github.com/MetiumIoT/Metium/wiki/Chart-Spectrum)
 * [Frequences](https://github.com/MetiumIoT/Metium/wiki/Chart---frequences)
 * [Value](https://github.com/MetiumIoT/Metium/wiki/Chart---Value)
