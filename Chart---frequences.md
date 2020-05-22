@@ -1,5 +1,5 @@
 Metium posiada możliwość wykonania wykresów zależności pomiędzy amplitudą drgań i ich częstotliwością. 
-Wykresy frequences są dostępne wyłącznie w wariancie MREC. 
+Wykresy frequences są dostępne wyłącznie w module Wave. 
 
 Generowanie wykresu znajduje się w opcji **Storage - chart - frequences**.
 Aby skorzystać z tej opcji należy w pierwszej kolejności zaznaczyć rekord (ramkę), z którego ma być wykonany wykres. 
