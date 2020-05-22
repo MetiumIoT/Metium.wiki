@@ -4,6 +4,29 @@ Opcja daje możliwość wygenerowania wydruku zestawienia okresowego, błędów 
 
 wydruk danych: zaznaczyć SEQ, program podaje zgubione LOST. Ostani numer lp. określa liczbę message
 
+* **csv report**: pozwala na wygenerowanie dokumentu zapisanego w formacie csv zawierającego informacje takie jak: time,training,step,status,factor,date. Wygenerowanie opiera się na określeniu:
+
+  * **zakres czasu** (ważne jest określenie niezbędnego okresu z dokładnością do minut, w celu ograniczenia zbędnej wielkości pliku)
+  * **line**, czyli wskazanie, której linii pomiarowej ma dotyczyć zestawienie (do wyboru jest line1, line2 i line3)
+  * **filtr**:
+     * all
+     * training
+     * shock
+     * morse
+     * stabilise
+  * **format**
+     * raw 1024
+     * FFT 512
+     * raw slice 128
+     * FFT slice 64
+     * FFT quard 256
+     * image 8*256
+  * **Augm**
+     * raw
+     * offset*2
+  * **Limit**
+
+
 **Format:**
  1. **[pusty]** - generowane jest standardowe zestawienie wyświetlane w programie z możliwością zapisu w formacie PDF
  1. **csv** - generowane jest zestawienie w formacie csv (umożliwia wykonanie eksportu na zewnątrz z programu Metium)
