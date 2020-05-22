@@ -1,14 +1,13 @@
 [Home](https://github.com/MetiumIoT/Metium/wiki) ‹‹
 
-Moduł pozwala na zarządzanie programem oraz umożliwia konfigurację związaną z użytkownikami i bazą danych.
-
-Swap menu pozwala na przełączenie programu w zależności od typu bazy:
-* mrec - baza danych dla pomiarów geofonu
-* meas - baza danych dla standardowych czujników np. temperatura, wilgotność,napięcie
-
-Opcje dostępne w module:
-* **archiwizacja** - pobranie zarchiwizowanych danych z bazy
-* **LOG** - załadowane pliki logów
-* [konfiguracja](Konfiguracja) - konfiguracja urządzeń
-* **operatorzy** - konfiguracja uprawnień użytkowników
+W prawym, górnym rogu programu znajduje się ikonka avatara, po kliknięciu w którą otrzymujemy następujące opcje administracyjne: 
+* **Profil** - pozwala na edycję użytkownika w programie - umożliwia zmianę loginu, hasła, nazwy użytkownika itp, 
+* **Administracja** - wejście do opcji administracyjnych:
+  * **archiwizacja** - pobranie kopii zapasowej bazy danych,
+  * [konfiguracja](Konfiguracja) - konfiguracja urządzeń,
+  * **operatorzy** - konfiguracja uprawnień użytkowników,
+  * **hosts** - podpięte hosty,
+  * **LOG** - przeglądanie poszczególnych logów systemu,
+* **Discreet module / Wave module** - przełączanie pomiędzy poszczególnymi modułami
+* **Logout** - wylogowanie z systemu.
 
