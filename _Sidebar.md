@@ -25,34 +25,36 @@
 
 ## Pomoc do programu Metium
 
+**[≡ Administracja](Administracja)**
+
+### [Discreet module](url)
 **[≡ Connection](Connection)**
 * [Statusy urządzeń](https://github.com/MetiumIoT/Metium/wiki/Status-urz%C4%85dze%C5%84)
 
-**[≡ Monitor](https://github.com/MetiumIoT/Metium/wiki/Monitor)**
-
 **[≡ Sensor](Sensor)**
 * [Dodawanie / edycja urządzeń](https://github.com/MetiumIoT/Metium/wiki/Dodawanie-edycja-urz%C4%85dze%C5%84)
+
+**[≡ Dashboard](Dashboard)**
+
+**[≡ Chart](Chart)**
+
+**[≡ Server](Server)**
+
+**[≡ Storage Discreet](https://github.com/MetiumIoT/Metium/wiki/Storage-Discreet-(database-meas))**
+
+### [Wave module](url)
+**[≡ Monitor](https://github.com/MetiumIoT/Metium/wiki/Monitor)**
 
 **[≡ Storage Wave](https://github.com/MetiumIoT/Metium/wiki/Storage-Wave-(database-mrec))**
 * [Rekord w Storage](https://github.com/MetiumIoT/Metium/wiki/Rekord-w-Storage)
 * [Raporty](https://github.com/MetiumIoT/Metium/wiki/Raporty)
 
-**[≡ Storage Discreet](https://github.com/MetiumIoT/Metium/wiki/Storage-Discreet-(database-meas))**
-
-**[≡ Chart](Chart)**
+**[≡ Computer](Computer)**
 
 **[≡ Chart Wave](https://github.com/MetiumIoT/Metium/wiki/Chart-Wave)**
 * [Spectrum](https://github.com/MetiumIoT/Metium/wiki/Chart-Spectrum)
 * [Frequences](https://github.com/MetiumIoT/Metium/wiki/Chart---frequences)
 * [Value](https://github.com/MetiumIoT/Metium/wiki/Chart---Value)
-
-**[≡ Dashboard](Dashboard)**
-
-**[≡ Computer](Computer)**
-
-**[≡ Server](Server)**
-
-**[≡ Administracja](Administracja)**
 
 ## Instrukcje konfiguracyjne
 * [Jak ustawić powiadomienia mailem?](Powiadomienia-mail)
