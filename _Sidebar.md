@@ -36,7 +36,7 @@
 
 **[≡ Dashboard](Dashboard)**
 
-**[≡ Chart](Chart)**
+**[≡ Chart](https://github.com/MetiumIoT/Metium/wiki/Chart-Discreet)**
 
 **[≡ Server](Server)**
 
