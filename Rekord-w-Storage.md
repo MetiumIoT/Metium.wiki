@@ -3,18 +3,22 @@ wyświetlone zostanie okno wybranego rekordu, gdzie znajdują się pola:
 * **number** - numer rekordu w bazie
 * **data i godzina rozpoczęcia pomiaru**
 * **data i godzina zakończenia pomiaru**
-* **sensor**
+* **sensor** - ID czujnika
 * **gatunek** - ID przypisane do wybranego dla danego typu czujnika gatunku sensora
-* **line**
+* **line** - numer wejścia
 * **MAC** MAC adres czujnika
-* **count**
+* **count** - liczba zarejestrowanych pomiarów
 * **disabled** - zaznaczony znacznik powoduje wyłączenie pomiaru przy zestawieniach i wykresach
 * **[Factor](https://github.com/MetiumIoT/Metium/wiki/Factor)** - wartość faktor ( pomnożenie wartości, widoczne na wykresie
-* **v1 - v50** - wartości pomiaru zebrane przez czujnik
+* **v1 - v50** - wartości pomiaru zebrane przez czujnik (wewnętrznie jest ich 1024)
+* **training** - wpisanie wartości w pole wskazuje na pomiar potrzebny do ML
+* **predict** - wartość importowana z ML
+* **t1-t16** - wartości pomocnicze
 
-**Magnitude**
+
+## **Magnitude** - wielkości obliczane dla całego rekordu
 * **max-min** - różnica pomiędzy wartością maksymalną a minimalną
-* **RMS**
+* **RMS** - wartośc skuteczna
 * **I frequency** - pierwsza częstotliwość
 * **II frequency** - druga częstotliwość 
 * **I Amplitude** - pierwsza amplituda
@@ -22,6 +26,3 @@ wyświetlone zostanie okno wybranego rekordu, gdzie znajdują się pola:
 * **Kurtosis** - kurtoza
 * **FFT Energy** - energia FFT
 * **i-Kaz**
-* **training** - wpisanie wartości w pole wskazuje na pomiar potrzebny do ML
-* **predict**
-* **t1-t16**
