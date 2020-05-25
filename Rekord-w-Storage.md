@@ -26,3 +26,6 @@ wyświetlone zostanie okno wybranego rekordu, gdzie znajdują się pola:
 * **Kurtosis** - kurtoza
 * **FFT Energy** - energia FFT
 * **i-Kaz**
+
+
+Powród do [Storage Wave](https://github.com/MetiumIoT/Metium/wiki/Storage-Wave-(database-mrec))
