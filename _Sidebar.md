@@ -48,7 +48,7 @@
 
 **[≡ Storage Wave](https://github.com/MetiumIoT/Metium/wiki/Storage-Wave-(database-mrec))**
 * [Rekord w Storage](https://github.com/MetiumIoT/Metium/wiki/Rekord-w-Storage)
-* [Raporty](https://github.com/MetiumIoT/Metium/wiki/Raporty)
+* [Raporty](https://github.com/MetiumIoT/Metium/wiki/Raporty-Wave)
 
 **[≡ Computer](Computer)**
 
