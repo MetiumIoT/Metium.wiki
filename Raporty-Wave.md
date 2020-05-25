@@ -2,7 +2,6 @@ Opcja daje możliwość wygenerowania wydruku zestawienia okresowego, błędów 
 
 * **kartoteka**: pozwala na wyświetlenie zestawienia z przeliczeniem wartości na: amplitude, RMS, energię FFT, wartość pierwszej i drugiej częstotliwości, training i kurtozę. Wcześniej należy zdefiniować za jaki okres i czujnik ma zostać wygenerowane zestawienie.
 
-wydruk danych: zaznaczyć SEQ, program podaje zgubione LOST. Ostani numer lp. określa liczbę message
 
 * **csv report**: pozwala na wygenerowanie dokumentu zapisanego w formacie csv zawierającego informacje takie jak: time,training,step,status,factor,date. Wygenerowanie opiera się na określeniu:
 
