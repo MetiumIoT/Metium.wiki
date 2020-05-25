@@ -6,7 +6,7 @@ Opcja daje możliwość wygenerowania wydruku zestawienia okresowego, błędów 
    *  SEQ+lost, program podaje zgubione LOST. Ostani numer lp. określa liczbę message 
 
 2. **Okresowy**
-3. **Serwisowy**
+3. **Serwisowy**:  podsumowanie liczby ramek, + filtrowanie rodzaju
 4. **Wykaz alarmów**
 5. **Raport pracy**
 
