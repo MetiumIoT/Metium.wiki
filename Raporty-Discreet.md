@@ -9,3 +9,5 @@ Opcja daje możliwość wygenerowania wydruku zestawienia okresowego, błędów 
 3. **Serwisowy**
 4. **Wykaz alarmów**
 5. **Raport pracy**
+
+Powrót do [Storage Discreet](https://github.com/MetiumIoT/Metium/wiki/Storage-Discreet-(database-meas))
