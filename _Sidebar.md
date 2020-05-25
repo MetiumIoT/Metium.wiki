@@ -42,13 +42,14 @@
 **[≡ Server](Server)**
 
 **[≡ Storage Discreet](https://github.com/MetiumIoT/Metium/wiki/Storage-Discreet-(database-meas))**
+* [Raporty Discreet](https://github.com/MetiumIoT/Metium/wiki/Raporty-Discreet)
 
 ### [Wave module](url)
 **[≡ Monitor](https://github.com/MetiumIoT/Metium/wiki/Monitor)**
 
 **[≡ Storage Wave](https://github.com/MetiumIoT/Metium/wiki/Storage-Wave-(database-mrec))**
 * [Rekord w Storage](https://github.com/MetiumIoT/Metium/wiki/Rekord-w-Storage)
-* [Raporty](https://github.com/MetiumIoT/Metium/wiki/Raporty-Wave)
+* [Raporty Wave](https://github.com/MetiumIoT/Metium/wiki/Raporty-Wave)
 
 **[≡ Computer](Computer)**
 
