@@ -44,7 +44,7 @@
 **[≡ Storage Discreet](https://github.com/MetiumIoT/Metium/wiki/Storage-Discreet-(database-meas))**
 * [Raporty Discreet](https://github.com/MetiumIoT/Metium/wiki/Raporty-Discreet)
 
-### [Wave module](url)
+### [Wave module](https://github.com/MetiumIoT/Metium/wiki/Wave-module)
 **[≡ Monitor](https://github.com/MetiumIoT/Metium/wiki/Monitor)**
 
 **[≡ Storage Wave](https://github.com/MetiumIoT/Metium/wiki/Storage-Wave-(database-mrec))**
