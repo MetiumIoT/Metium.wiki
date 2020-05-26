@@ -8,7 +8,7 @@ Wykres **Value** prezentuje wartości wskazań sensora - zależnie od czujnika m
 - geofon:
   - Wave - długość fali,
   - Training - oznaczone rekordy,
-  - RMS,
+  - RMS - wartość skuteczna,
   - Amplit - amplituda drgań,
   - Frequency - częstotliwość drgań,
 - czujnik temperatury
