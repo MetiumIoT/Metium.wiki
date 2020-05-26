@@ -27,7 +27,7 @@
 
 **[≡ Administracja](Administracja)**
 
-### [Discreet module](url)
+### [Discreet module](https://github.com/MetiumIoT/Metium/wiki/Discreet-module)
 **[≡ Connection](Connection)**
 * [Statusy urządzeń](https://github.com/MetiumIoT/Metium/wiki/Status-urz%C4%85dze%C5%84)
 
