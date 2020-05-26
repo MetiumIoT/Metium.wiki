@@ -1,13 +1,14 @@
 [Home](https://github.com/MetiumIoT/Metium/wiki) ‹‹
 
-Storage jest modułem, który zawiera wszystkie zapisy danych przesyłanych przez urządzenia. 
+Storage Discrete jest modułem, który zawiera wszystkie zapisy danych przesyłanych przez urządzenia, zarówno dla sygnałów rejestrowanych w trybie rejestracji sygnału ciągłego (Wave), jak i wskazań dyskretnych (Discreet). 
 
 ### Pola z danymi zapisywane w bazie
-Odczyty sensorów:
+Odczyty sensorów (Discreet):
 * _**v1**_ - Vcc
 * _**v2**_ - RSSI
 * _**v3 .. v5**_ - dane pomiarowe 
 
+UWAGA. Dla odczytów z rejestracji sygnału ciągłego (Wave) pola zawierają obliczone dane, takie jak amplituda, częstotliwość itp. 
 
 Dane o urządzeniu
 * **SEQ** - numer ramki (numerowane od 1 ... 256)
