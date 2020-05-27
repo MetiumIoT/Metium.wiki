@@ -23,6 +23,27 @@ make
 make install
 ```
 
+```bash
+cd /root
+touch openocd_install.sh
+nano openocd_install.sh
+<wkleić zawartość. Do łatwiejszego kopiowania, po wybraniu pliku na repozytorium, można wybrać opcję wyświetlania *raw*>
+```
+lub pobrać ten plik z repozytorium i poprzez scp przesłać go do tej lokalizacji.
+
+
+Następnie:
+```bash
+cd /root
+sh openocd_install.sh
+```
+
+Po instalacji pojawi się folder:
+```bash
+cd /root/openocd_code
+```
+W którym są skrypty *flash-prod.sh*
+
 **Konfiguracja**
 
 Plik /root/openocd-code/min_openocd_config.cfg
