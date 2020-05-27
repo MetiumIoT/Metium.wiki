@@ -10,7 +10,7 @@ wyświetlone zostanie okno wybranego rekordu, gdzie znajdują się pola:
 * **count** - liczba zarejestrowanych pomiarów
 * **disabled** - zaznaczony znacznik powoduje wyłączenie pomiaru przy zestawieniach i wykresach
 * **[Factor](https://github.com/MetiumIoT/Metium/wiki/Factor)** - wartość faktor ( pomnożenie wartości, widoczne na wykresie
-* **v1 - v50** - wartości pomiaru zebrane przez czujnik (wewnętrznie jest ich 1024)
+* **v1 - v50** - wartości pomiaru zebrane przez czujnik (wewnętrznie jest ich 1024, wszystkie wartości można uzyskać poprzez [raporty](https://github.com/MetiumIoT/Metium/wiki/Raporty-Wave))
 * **training** - wpisanie wartości w pole wskazuje na pomiar potrzebny do ML
 * **predict** - wartość importowana z ML
 * **t1-t16** - wartości pomocnicze
