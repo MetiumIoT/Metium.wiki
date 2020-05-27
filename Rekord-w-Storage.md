@@ -23,7 +23,7 @@ wyświetlone zostanie okno wybranego rekordu, gdzie znajdują się pola:
 * **II frequency** - druga częstotliwość, druga z największych wybrana po wykonaniu FFT 
 * **I Amplitude** - pierwsza amplituda
 * **II Amplitude** - druga amplituda
-* **Kurtosis** - kurtoza
+* **Kurtosis** - współczynnik podobieństwo do rozkładu normalnego (0 - rozkład normalny)
 * **FFT Energy** - energia FFT
 * **i-Kaz**
 
