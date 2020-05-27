@@ -19,8 +19,8 @@ wyświetlone zostanie okno wybranego rekordu, gdzie znajdują się pola:
 ## **Magnitude** - wielkości obliczane dla całego rekordu
 * **max-min** - różnica pomiędzy wartością maksymalną a minimalną
 * **RMS** - wartośc skuteczna
-* **I frequency** - pierwsza częstotliwość
-* **II frequency** - druga częstotliwość 
+* **I frequency** - pierwsza częstotliwość, największa wybrana po wykonaniu FFT (otrzymujemy spektrum częstotliwości)
+* **II frequency** - druga częstotliwość, druga z największych wybrana po wykonaniu FFT 
 * **I Amplitude** - pierwsza amplituda
 * **II Amplitude** - druga amplituda
 * **Kurtosis** - kurtoza
