@@ -5,7 +5,7 @@ Opcja daje możliwość wygenerowania wydruku zestawienia danych oraz wygenerowa
 
 * **csv report**: pozwala na wygenerowanie dokumentu zapisanego w formacie csv zawierającego informacje takie jak: time,training,step,status,factor,date. Wygenerowanie opiera się na określeniu:
 
-  * **zakres czasu** (ważne jest określenie niezbędnego okresu z dokładnością do minut, w celu ograniczenia zbędnej wielkości pliku)
+  * **zakres czasu** (ważne jest określenie niezbędnego okresu z dokładnością do minut, w celu ograniczenia ilości zapisów do analizy i wielkości pliku)
   * **line**, czyli wskazanie, której linii pomiarowej ma dotyczyć zestawienie (do wyboru jest line1, line2 i line3)
   * **filtr**:
      * all
@@ -14,7 +14,7 @@ Opcja daje możliwość wygenerowania wydruku zestawienia danych oraz wygenerowa
      * morse
      * stabilise
   * **format**
-     * raw 1024
+     * raw 1024 - zapisywane są faktyczne liczby z odczytów, odpowiednio w kolumnach C_1 ... C_1024 
      * FFT 512
      * raw slice 128
      * FFT slice 64
