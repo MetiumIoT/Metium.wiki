@@ -1,4 +1,4 @@
-Po przejściu do Storage przejście do szczegółow rekordu możliwe jest poprzez wybranie pozycji na liście i kliknięcie edycji.
+Po przejściu do Storage Wave przejście do szczegółów rekordu możliwe jest poprzez wybranie pozycji na liście i kliknięcie edycji.
 wyświetlone zostanie okno wybranego rekordu, gdzie znajdują się pola:
 * **number** - numer rekordu w bazie
 * **data i godzina rozpoczęcia pomiaru** - data wg zegara rejestratora RPi 
@@ -9,7 +9,7 @@ wyświetlone zostanie okno wybranego rekordu, gdzie znajdują się pola:
 * **MAC** MAC adres czujnika
 * **count** - liczba zarejestrowanych pomiarów
 * **disabled** - zaznaczony znacznik powoduje wyłączenie pomiaru przy zestawieniach i wykresach
-* **[Factor](https://github.com/MetiumIoT/Metium/wiki/Factor)** - wartość faktor ( pomnożenie wartości, widoczne na wykresie
+* **[Factor](https://github.com/MetiumIoT/Metium/wiki/Factor)** - wartość faktor (wpółczynnik przeliczenia wartości do wartości fizycznie rejestrowanych, widoczne na wykresie)
 * **v1 - v50** - wartości pomiaru zebrane przez czujnik (wewnętrznie jest ich 1024, wszystkie wartości można uzyskać poprzez [raporty](https://github.com/MetiumIoT/Metium/wiki/Raporty-Wave))
 * **training** - wpisanie wartości w pole wskazuje na pomiar potrzebny do ML
 * **predict** - wartość importowana z ML
