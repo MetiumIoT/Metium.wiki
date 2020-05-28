@@ -119,6 +119,7 @@ ch3-1024-1s.elf
 
 Wgranie nowego firmware wykonujemy, jak w przykładzie poniżej: 
 ```
-# ./openocd-code/flash-dev.sh ch1-1024-1s-500k.elf
+cd /root/openocd-code
+sh flash-dev.sh ch1-1024-1s-500k.elf
 ```
 Dla wersji deweloperskiej mamy skrypt: flash-dev.sh , a dla wersji produkcyjnej: flash-prod.sh . 
