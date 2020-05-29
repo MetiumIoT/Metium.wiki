@@ -66,7 +66,7 @@
 * [Podłączenie do chmury](https://github.com/MetiumIoT/Metium/wiki/Pod%C5%82%C4%85czenie-systemu-pomiarowego-do-chmury---ustawienia-Proxy)
 * [Powiadomienie email ](https://github.com/MetiumIoT/Metium/wiki/Powiadomienia-mail)
 * [Profil](https://github.com/MetiumIoT/Metium/wiki/Profil)
-
+* [Używanie z geofonami](https://github.com/MetiumIoT/Metium/wiki/U%C5%BCytkowanie-dla-rejestracji-sygna%C5%82u-ci%C4%85g%C5%82ego-(geofony))
 
 ## Prezentacja danych
 
