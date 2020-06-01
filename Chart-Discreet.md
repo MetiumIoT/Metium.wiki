@@ -1,7 +1,13 @@
 [Home](https://github.com/MetiumIoT/Metium/wiki) ‹‹
 
 W tym module istnieje możliwość wygenerowania wykresów wartości mierzonych lub zasilania wybranego urządzenia.
-Wykres generowany jest domyślnie na podstawie ostatnio pozyskanych danych.
+W Chart istnieje możliwość wygenerowania wykresów:
+* VCC
+* Value 
+* Random
+* Spectrum
+
+W funcji Chart jest funkcja wygenerownia zestawień 
 # Inne sposoby uzyskania wykresów:
 
 * Aby wygenerować wykres o określonych parametrach należy posłużyć się opcją **database -> wykres -> dane**
