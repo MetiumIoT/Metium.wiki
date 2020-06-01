@@ -7,7 +7,15 @@ W Chart istnieje możliwość wygenerowania wykresów:
 * Random
 * Spectrum
 
-W funcji Chart jest funkcja wygenerownia zestawień 
+W funcji Chart jest możliwość wygenerownia zestawień w postaci tabeli:
+* Interval - domyślne dane czujnika skonfigurowane w opcji Sensor
+* Alarms - zarejestrowane alarmów
+* Random - dane pomiarowe wskazanej wartości
+* Working - ilość i czas wykonanej pracy
+* State - status czujników dopisanych do bazy
+
+
+
 # Inne sposoby uzyskania wykresów:
 
 * Aby wygenerować wykres o określonych parametrach należy posłużyć się opcją **database -> wykres -> dane**
