@@ -7,7 +7,7 @@ W Chart istnieje możliwość wygenerowania wykresów:
 * Random
 * [Spectrum](https://github.com/MetiumIoT/Metium/wiki/Spectrum-discreet)
 
-W funcji Chart jest możliwość wygenerownia zestawień w postaci tabeli:
+W funkcji Chart jest możliwość wygenerownia zestawień w postaci tabeli:
 * Interval - domyślne dane czujnika skonfigurowane w opcji Sensor
 * Alarms - zarejestrowane alarmów
 * Random - dane pomiarowe wskazanej wartości
