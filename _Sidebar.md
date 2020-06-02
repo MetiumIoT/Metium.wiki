@@ -37,6 +37,7 @@
 **[≡ Dashboard](Dashboard)**
 
 **[≡ Chart Discreet](https://github.com/MetiumIoT/Metium/wiki/Chart-Discreet)**
+* [Random](https://github.com/MetiumIoT/Metium/wiki/Chart-Random-(Discreet))
 * [Spectrum](https://github.com/MetiumIoT/Metium/wiki/Spectrum-Discreet)
 
 **[≡ Server](Server)**
