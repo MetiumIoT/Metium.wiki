@@ -4,7 +4,7 @@ W tym module istnieje możliwość wygenerowania wykresów wartości mierzonych 
 W Chart istnieje możliwość wygenerowania wykresów:
 * VCC
 * Value 
-* Random
+* [Random](https://github.com/MetiumIoT/Metium/wiki/Chart-Random-(Discreet))
 * [Spectrum](https://github.com/MetiumIoT/Metium/wiki/Spectrum-discreet)
 
 W funkcji Chart jest możliwość wygenerownia zestawień w postaci tabeli:
