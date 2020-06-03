@@ -17,6 +17,11 @@ W module Storage istnieje możliwość wyświetlenia tylko wyselekcjonowanych za
 1. **fir50** - dane nie zawierające przydźwięku wynikającego z zasilania AC (50Hz)
 1. **control** - dane serwisowe (knock, status, hello) informujące o stanie urządzenia.
 
+### Download zip
+
+Opcja **operacje - download zip** umożliwia na wygenerowanie i pobranie archiwum zapisanego w formacie **.zip** . Po rozpakowaniu pliku do katalogu istnieje możliwość uruchomienia programu w wersji desktopowej na tych danych w celu analizy zebranych przez urządzenie informacji. **Download zip generowane jest z jednego dnia, aktualnie wyświetlanego w Storage.**
+
+
 ### Repair data
 Narzędzie repair data dostępne pod opcją **operacje**.
 Zadaniem tego narzędzia jest wprowadzenie zmian/naprawa danych.
