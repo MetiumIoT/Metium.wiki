@@ -9,9 +9,9 @@ wyświetlone zostanie okno wybranego rekordu, gdzie znajdują się pola:
 * **MAC** MAC adres czujnika
 * **count** - liczba zarejestrowanych pomiarów
 * **disabled** - zaznaczony znacznik powoduje wyłączenie pomiaru przy zestawieniach i wykresach
-* **[Factor](https://github.com/MetiumIoT/Metium/wiki/Factor)** - wartość faktor (wpółczynnik przeliczenia wartości do wartości fizycznie rejestrowanych, widoczne na wykresie)
+* **[Factor](https://github.com/MetiumIoT/Metium/wiki/Factor)** - wartość faktor (współczynnik przeliczenia wartości do wartości fizycznie rejestrowanych, widoczne na wykresie)
 * **v1 - v50** - wartości pomiaru zebrane przez czujnik (wewnętrznie jest ich 1024, wszystkie wartości można uzyskać poprzez [raporty](https://github.com/MetiumIoT/Metium/wiki/Raporty-Wave))
-* **training** - wpisanie wartości w pole wskazuje na pomiar potrzebny do ML
+* **training** - wpisanie wartości w pole wskazuje na pomiar potrzebny do ML, zapisy widoczne będą również w module [Computer](https://github.com/MetiumIoT/Metium/wiki/Computer) jako database [training]
 * **predict** - wartość importowana z ML
 * **t1-t16** - wartości pomocnicze
 
