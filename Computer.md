@@ -30,6 +30,11 @@ W celu skonfigurowania tabeli względem wyświetlanych wartości należy posłu�
 * I Frq
 * II Frq
 
+### Przełączanie typu wykresu
+Kliknięcie na nagłówek kolumny **LINE** powoduje przełączenie się na wykres **FFT** -> **AMDF** -> **FFT slice**
+
+
+
 # Uzyskiwanie wybranych danych
 
 ## Training - tylko oznaczone dane
