@@ -5,6 +5,24 @@ Moduł ten pozwala na wykonywanie obliczeń na podstawie zebranych danych w post
 * shock - wyświetlenie danych wygenerowanych ze stuknięć (np. poruszanie się po schodach)
 * morse
 * stack 
+* stabilise
 
 
-Przeliczone dane są wyświetlone w tabeli znajdującej się poniżej definiowanych obliczeń
+Przeliczone dane są wyświetlone w tabeli znajdującej się poniżej. W celu skonfigurowania tabeli względem wyświetlanych wartości należy posłużyć się opcją Setup. Możliwe jest wybranie 5 parametrów wyświetlonych jednocześnie:
+
+period
+count
+line
+training
+epoch
+steps
+RMS
+Amplitude
+I frequency
+I Amplitude
+II Frequency
+II Amplitude
+Kurtosis
+IKaz
+I Frq
+II Frq
