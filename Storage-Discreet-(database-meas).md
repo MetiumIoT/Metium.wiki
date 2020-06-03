@@ -23,6 +23,10 @@ Numery urządzeń nadających / odbierających - numery są zapisane w **spot** 
 * _**senderID**_ - wysyłający (urządzenie które wysłało; ważne przy używaniu transmiterów)
 * _**ReceiverID**_ - odbierający (urządzenie które odebrało; ważne przy używaniu transmiterów)
 
+### Download zip
+
+Opcja **operacje - download zip** umożliwia na wygenerowanie i pobranie archiwum zapisanego w formacie **.zip** . Po rozpakowaniu pliku do katalogu istnieje możliwość uruchomienia programu na tych danych w celu analizy zebranych przez urządzenie informacji. **Download zip generowane jest z jednego dnia, aktualnie wyświetlanego w Storage.**
+
 
 ### Repair data
 Narzędzie repair dostępne pod opcją **operacje**.
