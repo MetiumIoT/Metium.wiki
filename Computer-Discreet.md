@@ -1,0 +1,3 @@
+Opcja **Computer** znajduje się w module **Discreet - Storage** w górnym menu na liście opcji **operacje**.
+
+Computer umożliwia wykonanie szeregu obliczeń na pomiarach z wybranego sensora, z określonego przedziału czasu. Możliwe jest przykładowo uzyskanie różnych danych statystycznych jak maksymalnej i minimalnej wartości odczytu, średniej arytmetycznej, wariancji, współczynników korelacji liniowej Pearsona itp.
