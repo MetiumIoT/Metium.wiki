@@ -1,28 +1,47 @@
 Computer - jest to moduł dostępny dla programu uruchomionego z parametrem `-recorder` lub -norecorder (dla geofonu)
-Moduł ten pozwala na wykonywanie obliczeń na podstawie zebranych danych w postaci wibracji. W oknie Computer należy wskazać dzień, w którym zostały zapisane dane w bazie, a następnie wybrać jeden z dostępnych sposobów obliczenia:
+Moduł ten pozwala na wyświetlanie wybranych pozycji i wykonywanie obliczeń na podstawie zebranych danych wibracji w bazie Storage Wave.
+
+# Obsługa
+W oknie Computer należy wskazać dzień, w którym zostały zapisane dane w bazie, a następnie wybrać jeden z dostępnych sposobów obliczenia w polu _database_:
 * interval - wybiera rekordy co 10 min, tzn. za dzień 24*6 rekordów
-* training - wyświetlone zostaną pozycje, które zostały oznaczone, czyli w edycji rekordu zostało uzupełnione pole training
-* shock - wyświetlenie danych wygenerowanych ze stuknięć (np. poruszanie się po schodach)
+* **training** - wyświetlone zostaną pozycje, które zostały oznaczone, czyli w edycji rekordu zostało uzupełnione pole training
+* **shock** - wyświetlenie danych wygenerowanych ze stuknięć (np. poruszanie się po schodach)
 * morse
 * stack 
 * stabilise
+Przeliczone dane są wyświetlone w tabeli znajdującej się poniżej. 
 
+## Konfiguracja kolumn
+W celu skonfigurowania tabeli względem wyświetlanych wartości należy posłużyć się opcją **Setup**, znajdującą się na dole okna. Możliwe jest wybranie 5 parametrów wyświetlonych jednocześnie:
+* period
+* count
+* line
+* training
+* epoch
+* steps
+* RMS
+* Amplitude
+* I frequency
+* I Amplitude
+* II Frequency
+* II Amplitude
+* Kurtosis
+* IKaz
+* I Frq
+* II Frq
 
-Przeliczone dane są wyświetlone w tabeli znajdującej się poniżej. W celu skonfigurowania tabeli względem wyświetlanych wartości należy posłużyć się opcją Setup. Możliwe jest wybranie 5 parametrów wyświetlonych jednocześnie:
+# Uzyskiwanie wybranych danych
 
-period
-count
-line
-training
-epoch
-steps
-RMS
-Amplitude
-I frequency
-I Amplitude
-II Frequency
-II Amplitude
-Kurtosis
-IKaz
-I Frq
-II Frq
+## Training - tylko oznaczone dane
+Zapisy w bazie, które mają podlegać dalszej analizie na przykład na potrzeby Machine Learning powinny być oznaczone, poprzez wpisanie wartości różnej od 0 w polu _training_. Można wykonać to:
+* ręcznie - poprzez wpisanie wartości w bazie Storage dla wybranej pozycji,
+* poprzez kliknięcie znaku V na pomiarze w opcji Monitor.
+
+UWAGA. Jakie dane zostały oznaczone widoczne będzie również w opcji **Storage - raporty - kartoteka** z zaznaczonym _[V] filtr trained_.
+
+Tak oznaczone zapisy będą również widoczne w opcji Computer, po wybraniu w polu _database_ pozycji **[training]**. 
+
+## Shock - zapisy z przekroczoną amplitudą
+Wybierając w opcji Computer w polu _database_ pozycji **[shock]** oraz wpisując wartość w polu _limit_ różną od 0 uzyskamy zapisy z sygnałów, dla których wartość amplitudy została przekroczona.
+
+UWAGA! nie jest pokazywana cała ramka, jeśli wartość amplitudy została przekroczona - a jedynie wybrana część (w uproszczeniu ograniczona do 256 zapisów przed i po momencie wystąpienia przekroczenia).
