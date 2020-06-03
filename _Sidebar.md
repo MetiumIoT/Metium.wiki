@@ -43,7 +43,8 @@
 **[≡ Server](Server)**
 
 **[≡ Storage Discreet](https://github.com/MetiumIoT/Metium/wiki/Storage-Discreet-(database-meas))**
-* [Raporty Discreet](https://github.com/MetiumIoT/Metium/wiki/Raporty-Discreet)
+* [Raporty](https://github.com/MetiumIoT/Metium/wiki/Raporty-Discreet)
+* [Operacje](https://github.com/MetiumIoT/Metium/wiki/Operacje-Discreet)
 
 ### [Wave module](https://github.com/MetiumIoT/Metium/wiki/Wave-module)
 **[≡ Monitor](https://github.com/MetiumIoT/Metium/wiki/Monitor)**
