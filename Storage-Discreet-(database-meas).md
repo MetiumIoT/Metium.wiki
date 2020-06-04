@@ -23,6 +23,8 @@ Numery urządzeń nadających / odbierających - numery są zapisane w **spot** 
 * _**senderID**_ - wysyłający (urządzenie które wysłało; ważne przy używaniu transmiterów)
 * _**ReceiverID**_ - odbierający (urządzenie które odebrało; ważne przy używaniu transmiterów)
 
+* [Factor](https://github.com/MetiumIoT/Metium/wiki/Factor)-jest parametrem przez który przeliczane są surowe dane o liniowy współczynnik w celu uzyskania pomiarów w danej jednostce
+
 ### Download zip
 
 Opcja **operacje - download zip** umożliwia na wygenerowanie i pobranie archiwum zapisanego w formacie **.zip** . Po rozpakowaniu pliku do katalogu istnieje możliwość uruchomienia programu w wersji desktopowej na tych danych w celu analizy zebranych przez urządzenie informacji. **Download zip generowane jest z jednego dnia, aktualnie wyświetlanego w Storage.**
