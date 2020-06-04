@@ -10,6 +10,6 @@ Możliwe jest także:
 ## Oczekiwane działanie
 Factor przelicza "na stałe" parametry sygnału tz. min-max, amplitude, rms itp. Surowe dane zostają przeliczone dopiero na wykresie. Wykres **values** oraz **frequency** pokazuje dane z uwzględnieniem parametru **factor**.
 
-W jaki sposób przeliczane są dane z uwzględnieniem faktora?
+W jaki sposób przeliczane są dane z uwzględnieniem factora?
 * Jeżeli zbierane są wskazania dyskretne (Discreet module) czyli np. temperatura, CO2 itp to wówczas faktor uzupełniany jest w każdym rekordzie w polu **FACTOR** i odpowiednie wartości w danym rekordzie są przeliczone.
 * Jeżeli natomiast zbierane dane są falowe (Wave module) czyli np. dane z geofonu, wówczas faktor uzupełniany jest w każdym rekordzie w polu **factor** natomiast po zmianie modułu na **Discreet module** w rekordach przeliczonych z danych falowych pole **FACTOR** pozostaje puste ponieważ zostały one przeliczone z uwzględnieniem faktora zapisanego w bazie **Wave module** (w innym przypadku dane falowe zostałyby przeliczone w module Discreet module po raz drugi).
