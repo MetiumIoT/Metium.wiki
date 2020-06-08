@@ -3,17 +3,24 @@
 Storage Discrete jest modułem, który zawiera wszystkie zapisy danych przesyłanych przez urządzenia, zarówno dla sygnałów rejestrowanych w trybie rejestracji sygnału ciągłego (Wave), jak i wskazań dyskretnych (Discreet). 
 
 ### Pola z danymi zapisywane w bazie
+
+* **Number** - numer identyfikujący konkretny pomiar zapisany w bazie
+* **date** - pole zwierające datę oraz dokładny czas zapisu pomiaru
+* **sensor** - wskazany sensor, który wykonał pomiar
+* **sensor id** - numer identyfikacyjny sensora
+* **gatunek** - wyrażony w postaci liczby gatunek sensora
+
 Odczyty sensorów (Discreet):
-* _**v1**_ - Vcc
-* _**v2**_ - RSSI
-* _**v3 .. v5**_ - dane pomiarowe 
+* _**w0**_ - Vcc
+* _**w1**_ - RSSI
+* _**w2 .. w5**_ - dane pomiarowe 
 
 UWAGA. Dla odczytów z rejestracji sygnału ciągłego (Wave) pola zawierają obliczone dane, takie jak amplituda, częstotliwość itp. 
 
 Dane o urządzeniu
-* **SEQ** - numer ramki (numerowane od 1 ... 256)
+* **SEQUENCE** - numer ramki (numerowane od 1 ... 256)
 * **MAC** - numer Mac address
-
+* **RSSI**- wartość zasięgu czujnika
 Dane o transmisji
 * **ACTION** - wartość: 9 - przesył bezpośredni 
 
@@ -22,8 +29,10 @@ Numery urządzeń nadających / odbierających - numery są zapisane w **spot** 
 * _**DestinationID**_ - docelowy (do jakiego urządzenia)
 * _**senderID**_ - wysyłający (urządzenie które wysłało; ważne przy używaniu transmiterów)
 * _**ReceiverID**_ - odbierający (urządzenie które odebrało; ważne przy używaniu transmiterów)
+* _**channel S**_
 
 * [Factor](https://github.com/MetiumIoT/Metium/wiki/Factor)-jest parametrem przez który przeliczane są surowe dane o liniowy współczynnik w celu uzyskania pomiarów w danej jednostce
+* **account** (1-3) - pole z wartością wyliczonego account według konfiguracji ustawionej w sensorze
 
 ### Download zip
 
