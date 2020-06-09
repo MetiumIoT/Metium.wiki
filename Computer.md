@@ -52,5 +52,4 @@ Wybierając w opcji Computer w polu _database_ pozycji **[shock]** oraz wpisują
 UWAGI 
 1. Nie jest pokazywana cała ramka, jeśli wartość amplitudy została przekroczona - a jedynie wybrana część (w uproszczeniu ograniczona do 256 zapisów przed i po momencie wystąpienia przekroczenia).
 1. Podawane dane dotyczą wybranego dnia w polu daty.
-1. Można dodatkowo ograniczyć dane - jeśli zostanie zaznaczone pole [v] _from training_:
-   * dane zostaną ograniczone, jeśli w **Storage** istnieje zapis, w którym w polu _training_ wartość wynosi powyżej 11. Wtedy pierwszy taki rekord będzie pierwszym pokazanym zapisem, pozostałę zgodnie z filtrem. 
+1. Można dodatkowo ograniczyć dane - jeśli zostanie zaznaczone pole [v] _from training_. Wtedy dane zostaną ograniczone, jeśli w **Storage** istnieje zapis, w którym w polu _training_ wartość wynosi powyżej 11. Wtedy pierwszy taki rekord będzie pierwszym pokazanym zapisem, pozostałe zgodnie z filtrem. 
