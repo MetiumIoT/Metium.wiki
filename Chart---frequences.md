@@ -16,17 +16,17 @@ Pod *hamburgerem* dostępne są następujące opcje:
    - sinc - filtr  1−Z^5^  dolnoprzepustowy, jest opisany w *ADS127L01*
 * window - możliwość wyboru wariantu [okna czasowego](https://pl.wikipedia.org/wiki/Okno_czasowe) :
    - rectangle - okno prostokątne - *domyślne*,
-   - hamming - okno czasowe Hamminga,
+   - hamming - okno czasowe Hamminga (rozmycie widma na końcach),
    - blackman - okno czasowe Blackmana,
 * chart - sposób prezentacji wykresu: 
    - FFT - szybka transformacja Fouriera,
    - smooth FFT avr - wygładzenie szybkiej transformacji Fouriera,
-   - raw wave - wyświetla przebieg danych w jednym rekordzie,
+   - raw wave - "surowy" sygnał, wyświetla przebieg danych w jednym rekordzie,
    - histogram - prezentacja w formie histogramu,
-* lenght - długość okna czasowego: 
-   - 1 record (1024),
-   - 2 record (2048),
-   - 2 record (4096),
+* lenght - długość okna czasowego / okna pomiarowego: 
+   - 1 record (1024) - wyświetla dane z 1 ramki,
+   - 2 record (2048) - wyświetla dane z 2 ramek,
+   - 4 record (4096) - wyświetla dane z 2 ramek.
 
 Wykres frequences pozwala porównać na jednym wykresie więcej niż jedną ramkę (rekord). W tym celu należy zaznaczyć wybrany rekord następnie wygenerować wykres (**chart - frequences**). Następnie zamykamy ekran wykresu i zaznaczamy drugi wybrany rekord i znów wygenerować wykres (**chart - frequences**). Kolejne rekordy dodaje się do wykresu analogicznie. UWAGA! Nie należy zaznaczać pierwszego rekord do wykresu.
 Nałożone dane na wykres z różnych rekordów można "wyczyścić" poprzez przejście np. do opcji Monitor.
