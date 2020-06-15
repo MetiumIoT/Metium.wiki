@@ -28,3 +28,13 @@ Zadaniem tego narzędzia jest wprowadzenie zmian/naprawa danych.
 Repair data należy użyć w przypadku:
 * wprowadzenia zmian w jednym rekordzie w **edycji** np. uzupełnienie pól gatunek i sensor
 * w **edycji** sensora, gdzie wprowadzone zostały zmiany np. w **account** w zakładce **alarmy**
+
+
+### Akcja
+Narzędzie **Akcja** pozwala na zarządzanie danymi w bazie danych. Zarządzanie odbywa się przy wykorzystaniu opcji:
+* **dopisywanie F2** - umożliwia utworzenie na nowo rekordu w bazie
+* **duplikowanie Ctrl F2** - umożliwia na skopiowanie/+edycję zaznaczonego rekordu
+* **szukanie F7** - otwiera okno z polem wyszukiwania
+* **kasowanie** - usuwa trwale zaznaczony rekord w bazie
+
+Przy używaniu opcji **dopisywanie** oraz **duplikowanie**, należy pamiętać, iż zapisane rekordy w bazie są widoczne na końcu listy w **Storage**. Aby dopisane rekordy były wyświetlone w bazie chronologicznie, należy wykonać **sortowanie** poprzez wybranie klawisza **F6**.
