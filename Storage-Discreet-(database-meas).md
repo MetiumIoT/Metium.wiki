@@ -29,7 +29,7 @@ Numery urządzeń nadających / odbierających - numery są zapisane w **spot** 
 * _**DestinationID**_ - docelowy (do jakiego urządzenia)
 * _**senderID**_ - wysyłający (urządzenie które wysłało; ważne przy używaniu transmiterów)
 * _**ReceiverID**_ - odbierający (urządzenie które odebrało; ważne przy używaniu transmiterów)
-* _**channel S**_
+
 
 * [Factor](https://github.com/MetiumIoT/Metium/wiki/Factor)-jest parametrem przez który przeliczane są surowe dane o liniowy współczynnik w celu uzyskania pomiarów w danej jednostce
 * **account** (1-3) - pole z wartością wyliczonego account według konfiguracji ustawionej w sensorze
