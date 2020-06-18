@@ -22,4 +22,4 @@ Uzupełnianie pól przy dopisywaniu/edycji
 * Maximum - wartość maksymalna
 * [Factor](https://github.com/MetiumIoT/Metium/wiki/Factor) - Faktor jest parametrem przez który przeliczane są surowe dane o liniowy współczynnik w celu uzyskania pomiarów w danej jednostce
 
-Ustawienie tych wartości ma wpływ na zakres wykresów w **Connection** oraz diagramów w **Dashboard**.
+Ustawienie tych wartości ma wpływ na zakres wykresów w **[Connection](https://github.com/MetiumIoT/Metium/wiki/Connection)** oraz diagramów w **[Dashboard](https://github.com/MetiumIoT/Metium/wiki/Dashboard)**.
