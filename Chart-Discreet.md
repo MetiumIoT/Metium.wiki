@@ -3,7 +3,7 @@
 W tym module istnieje możliwość wygenerowania wykresów wartości mierzonych lub zasilania wybranego urządzenia.
 W Chart istnieje możliwość wygenerowania wykresów:
 * VCC
-* Value 
+* [Value](https://github.com/MetiumIoT/Metium/wiki/Chart-Value) 
 * [Random](https://github.com/MetiumIoT/Metium/wiki/Chart-Random-(Discreet))
 * [Spectrum](https://github.com/MetiumIoT/Metium/wiki/Spectrum-discreet)
 
