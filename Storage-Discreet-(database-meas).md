@@ -46,6 +46,15 @@ Repair data należy użyć w przypadku:
 * wprowadzenia zmian w jednym rekordzie w **edycji** np. uzupełnienie pól gatunek i sensor
 * w **edycji** sensora, gdzie wprowadzone zostały zmiany np. w **account** w zakładce **alarmy**
 
+### Wykonanie repair measure
+
+**Repair measure** jest to opcja dostępna w **Wave module**. Jej zastosowaniem jest wygenerowanie nowych danych dla **Storage Discreet** dla nowo dopisanych kanałów jako odrębne czujniki, które wcześniej generowały dane nie będąc zdefiniowanmi w opcji Sensor. Po dopisaniu kanałów jako czujniki należy usunąć plik **meas** odpowiadającego za określony dzień, a następnie z modułu **Discreet** należy przejść do **Storage Wave- operacje**, a następnie wybrać opcje w kolejności:
+
+1. **repair data**
+2. **repair measure**
+
+Po przejściu ponownie do **Storage** w **Discreet** rekordy w bazie danych będą przypisane odpowiednio do kanałów (czujników), co jest widoczne po uzupełnieniu się etykiet.
+
 ### Akcja
 Narzędzie Akcja pozwala na zarządzanie danymi w bazie danych. Zarządzanie odbywa się przy wykorzystaniu opcji:
 * **dopisywanie F2** - umożliwia utworzenie na nowo rekordu w bazie
