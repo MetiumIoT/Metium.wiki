@@ -65,4 +65,4 @@ Narzędzie Akcja pozwala na zarządzanie danymi w bazie danych. Zarządzanie odb
 Przy używaniu opcji **dopisywanie** oraz **duplikowanie**, należy pamiętać, iż zapisane rekordy w bazie są widoczne na końcu listy w **Storage**. Aby dopisane rekordy były wyświetlone w bazie chronologicznie, należy wykonać **sortowanie** poprzez wybranie klawisza **F6**.
 
 ### Plik
-mrecRRRRMMDD.dat na przykład mrec20200619.dat
+measRRRRMMDD.dat na przykład meas20200619.dat
