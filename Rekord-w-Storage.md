@@ -18,7 +18,7 @@ wyświetlone zostanie okno wybranego rekordu, gdzie znajdują się pola:
 
 ## **Magnitude** - wielkości obliczane dla całego rekordu
 * **max-min** - różnica pomiędzy wartością maksymalną a minimalną
-* **RMS** - współczynnik przeliczający zapisy w bazie do wartości fizycznych (napięcia) 
+* **RMS** - średnia kwadratowa z ramki, w obliczenia uwzględniony jest współczynnik przeliczający factor, co pozwala na odniesienie do wartości fizycznych (napięcia) 
 * **I frequency** - pierwsza częstotliwość, największa wybrana po wykonaniu FFT (otrzymujemy spektrum częstotliwości)
 * **II frequency** - druga częstotliwość, druga z największych wybrana po wykonaniu FFT 
 * **I Amplitude** - pierwsza amplituda
