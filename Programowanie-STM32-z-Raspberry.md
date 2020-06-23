@@ -123,3 +123,8 @@ cd /root/openocd-code
 sh flash-dev.sh ch1-1024-1s-500k.elf
 ```
 Dla wersji deweloperskiej mamy skrypt: flash-dev.sh , a dla wersji produkcyjnej: flash-prod.sh . 
+
+- [x] sprawdzenie wgranego firmware
+W katalogu: /root/openocd-code jest "ukryty" podkatalog: ./flash_history a w nim pliki z datą i nazwą wgrywanego firmware. 
+
+UWAGA! Dotyczy to tego konkretnego RPi i operacji programowania na nim wykonanych. Jeśli płytka jest "nowa" to najlepiej wgrać wymagany firmware.
