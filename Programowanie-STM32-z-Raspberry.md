@@ -1,14 +1,18 @@
-### Cała instalacja powinna odbywać się przy pomocy skryptu w repozytorium `STM_geofon/_tools/openocd_install.sh`
-Skrypt uruchamiany jako root, pobiera i kompiluje openOCD, tworzy plik do konfiguracji oraz skrypt `flash.sh`, który służy do programowania stma podłączonego do rpi z poziomu Eclipse przez SSH
+## Instalacja
+Cała instalacja powinna odbywać się przy pomocy skryptu w repozytorium `STM_geofon/_tools/openocd_install.sh`
+Skrypt uruchamiany jako root, pobiera i kompiluje openOCD, tworzy plik do konfiguracji oraz skrypt `flash.sh`, który służy do programowania stma podłączonego do rpi z poziomu Eclipse przez SSH.
 
-### Programowanie STM32 z RaspberryPi
+## Programowanie STM32 z RaspberryPi
 
-[Podłączenie SWD do Raspberry](https://github.com/MetiumIoT/Metium/wiki/Po%C5%82%C4%85czenie-urz%C4%85dze%C5%84---pinout#pod%C5%82%C4%85czenie-p%C5%82ytek-z-stm32-w-celu-ich-zaprogramowania-raspberrypi-jako-programator-swd)
+### Podłączenie przetwornika do RPi
+* [Podłączenie SWD do Raspberry](https://github.com/MetiumIoT/Metium/wiki/Po%C5%82%C4%85czenie-urz%C4%85dze%C5%84---pinout#pod%C5%82%C4%85czenie-p%C5%82ytek-z-stm32-w-celu-ich-zaprogramowania-raspberrypi-jako-programator-swd)
 
+### Wgranie z pliku
 Przykład użycia (wgranie wsadu z pliku /root/test.elf)
 
 `openocd -f /root/code/min_openocd_config.cfg -c "program /root/test.elf" -c reset -c shutdown`
 
+### OpenOCD
 **Instalacja OpenOCD na RaspberryPi**
 
 Uruchamiane jako root:
@@ -76,9 +80,9 @@ reset halt
 [https://github.com/google/stm32_bare_lib](https://github.com/google/stm32_bare_lib)
 
 
-## wgrywanie firmware do stm32 przy pomocy zdeploy'owanych configów
+## Wgrywanie firmware do stm32 przy pomocy zdeploy'owanych configów
 
-- [x] wymagania (openOCD, jak sprawdzić)
+### Sprawdzenie instalacji openOCD
 
 Sprawdzenie poprawności instalacji openocd to wykonanie komendy:
 ```
@@ -90,11 +94,12 @@ For bug reports, read
 root@wibrotest:~# 
 ```
 Każdy inny komunikat świadczy o niepoprawnej instalacji, lub braku openocd.
-- [x] jak zainstalować openOCD
+
+#### Jak zainstalować openOCD
 
 W celu instalacji openocd użyjemy skryptu openocd_install.sh. Skrypt ten instaluje openocd z repozytorium DietPi (apt -y install openocd) i przygotowuje odpowiednie środowisko do pobierania i wgrywania firmware STM z sieci.
 
-- [x] źródło ELF
+### Pobranie firmware (źródło ELF)
 
 Firmware dostępny jest z dwóch źródeł:
 
@@ -115,7 +120,7 @@ ch2-1024-1s.elf
 ch3-1024-1s.elf 
 ```
 
-- [x] komenda wykonawcza
+### Komenda wykonawcza
 
 Wgranie nowego firmware wykonujemy, jak w przykładzie poniżej: 
 ```
@@ -124,7 +129,7 @@ sh flash-dev.sh ch1-1024-1s-500k.elf
 ```
 Dla wersji deweloperskiej mamy skrypt: flash-dev.sh , a dla wersji produkcyjnej: flash-prod.sh . 
 
-- [x] sprawdzenie wgranego firmware
+### Sprawdzenie wersji wgranego firmware
 W katalogu: /root/openocd-code jest "ukryty" podkatalog: ./flash_history a w nim pliki z datą i nazwą wgrywanego firmware. 
 
 UWAGA! Dotyczy to tego konkretnego RPi i operacji programowania na nim wykonanych. Jeśli płytka jest "nowa" to najlepiej wgrać wymagany firmware.
