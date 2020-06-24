@@ -1,27 +1,31 @@
 ## Przygotowanie systemu
+**[≡ Lista do instalacji](https://github.com/MetiumIoT/Metium/wiki/Lista-potrzebna-przy-instalacji)**
+
 **[≡ Raspberry instalacja](https://github.com/MetiumIoT/Metium/wiki/Instalacja-oprogramowania)**
-* [Auto SSH](https://github.com/MetiumIoT/Metium/wiki/Auto-ssh)
-* [Open VPN](https://github.com/MetiumIoT/Metium/wiki/Open-VPN)
-* [Włączenie UART](https://github.com/MetiumIoT/Metium/wiki/W%C5%82%C4%85czenie-UART)
-* [Minicom](https://github.com/MetiumIoT/Metium/wiki/Minicom)
 * [TensorFlow](https://github.com/MetiumIoT/Metium/wiki/TensorFlow)
-* [Zmiana MAC adresu WiFi](https://github.com/MetiumIoT/Metium/wiki/Zmiana-MAC-adresu-WiFi)
-* [Uruchomienie programu IRS Madar z paramtrem](https://github.com/MetiumIoT/Metium/wiki/Uruchomienie-programu-Irsmadar-z-parametrem)
-* [Geofon](https://github.com/MetiumIoT/Metium/wiki/Geofon)
-* [Podłączenie modemu Huwaei-E303](https://github.com/MetiumIoT/Metium/wiki/Pod%C5%82%C4%85czenie-modemu-(model-Hauwei-E303))
+* [Programowanie STM32 z Raspberry](https://github.com/MetiumIoT/Metium/wiki/Programowanie-STM32-z-Raspberry)
 * [Automatyczne uruchamianie sakis3g](https://github.com/MetiumIoT/Metium/wiki/Automatyczne-uruchamianie-sakis3g)
 * [HELP - pomocnicze komendy programu](https://github.com/MetiumIoT/Metium/wiki/HELP---pomocnicze-komendy-programu)
 * [Instalacja sterowników desktop dla ADS127L01EVM ](https://github.com/MetiumIoT/Metium/wiki/Instalacja-sterownik%C3%B3w-desktop-dla-ADS127L01EVM)
 * [Procedura naprawy zawieszonej karty (spowodowanej autostartem metium)](https://github.com/MetiumIoT/Metium/wiki/Procedura-naprawy-zawieszonej-karty-(spowodowanej-autostartem-metium))
-* [Programowanie STM32 z Raspberry](https://github.com/MetiumIoT/Metium/wiki/Programowanie-STM32-z-Raspberry)
-
-**[≡ Lista do instalacji](https://github.com/MetiumIoT/Metium/wiki/Lista-potrzebna-przy-instalacji)**
+* [Geofon](https://github.com/MetiumIoT/Metium/wiki/Geofon)
+* [Włączenie UART](https://github.com/MetiumIoT/Metium/wiki/W%C5%82%C4%85czenie-UART)
+* [Podłączenie urządzeń - pinout](https://github.com/MetiumIoT/Metium/wiki/Po%C5%82%C4%85czenie-urz%C4%85dze%C5%84---pinout)
 
 **[≡ Instalacja systemu Metium](https://github.com/MetiumIoT/Metium/wiki/Instalacja-systemu-metium)**
+* [Uruchomienie programu IRS Madar z paramtrem](https://github.com/MetiumIoT/Metium/wiki/Uruchomienie-programu-Irsmadar-z-parametrem)
+
+### ≡ Łączność
+* [Auto SSH](https://github.com/MetiumIoT/Metium/wiki/Auto-ssh)
+* [Open VPN](https://github.com/MetiumIoT/Metium/wiki/Open-VPN)
+
+* [Minicom](https://github.com/MetiumIoT/Metium/wiki/Minicom)
+* [Zmiana MAC adresu WiFi](https://github.com/MetiumIoT/Metium/wiki/Zmiana-MAC-adresu-WiFi)
+* [Podłączenie modemu Huwaei-E303](https://github.com/MetiumIoT/Metium/wiki/Pod%C5%82%C4%85czenie-modemu-(model-Hauwei-E303))
+
 
 **[≡ Przetestowanie-firmware'u-TB2-w-SW4STM32](https://github.com/MetiumIoT/Metium/wiki/Przetestowanie-firmware'u-TB2-w-SW4STM32)**
 
-**[≡ Podłączenie urządzeń - pinout](https://github.com/MetiumIoT/Metium/wiki/Po%C5%82%C4%85czenie-urz%C4%85dze%C5%84---pinout)**
 
 ## Pomoc do programu Metium
 
