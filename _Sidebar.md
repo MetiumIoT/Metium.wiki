@@ -5,7 +5,6 @@
 * [TensorFlow](https://github.com/MetiumIoT/Metium/wiki/TensorFlow)
 * [Programowanie STM32 z Raspberry](https://github.com/MetiumIoT/Metium/wiki/Programowanie-STM32-z-Raspberry)
 * [Automatyczne uruchamianie sakis3g](https://github.com/MetiumIoT/Metium/wiki/Automatyczne-uruchamianie-sakis3g)
-* [HELP - pomocnicze komendy programu](https://github.com/MetiumIoT/Metium/wiki/HELP---pomocnicze-komendy-programu)
 * [Instalacja sterowników desktop dla ADS127L01EVM ](https://github.com/MetiumIoT/Metium/wiki/Instalacja-sterownik%C3%B3w-desktop-dla-ADS127L01EVM)
 * [Procedura naprawy zawieszonej karty (spowodowanej autostartem metium)](https://github.com/MetiumIoT/Metium/wiki/Procedura-naprawy-zawieszonej-karty-(spowodowanej-autostartem-metium))
 * [Geofon](https://github.com/MetiumIoT/Metium/wiki/Geofon)
@@ -14,8 +13,9 @@
 
 **[≡ Instalacja systemu Metium](https://github.com/MetiumIoT/Metium/wiki/Instalacja-systemu-metium)**
 * [Uruchomienie programu IRS Madar z paramtrem](https://github.com/MetiumIoT/Metium/wiki/Uruchomienie-programu-Irsmadar-z-parametrem)
+* [HELP - pomocnicze komendy programu](https://github.com/MetiumIoT/Metium/wiki/HELP---pomocnicze-komendy-programu)
 
-### ≡ Łączność
+**≡ Łączność**
 * [Auto SSH](https://github.com/MetiumIoT/Metium/wiki/Auto-ssh)
 * [Open VPN](https://github.com/MetiumIoT/Metium/wiki/Open-VPN)
 
@@ -23,8 +23,8 @@
 * [Zmiana MAC adresu WiFi](https://github.com/MetiumIoT/Metium/wiki/Zmiana-MAC-adresu-WiFi)
 * [Podłączenie modemu Huwaei-E303](https://github.com/MetiumIoT/Metium/wiki/Pod%C5%82%C4%85czenie-modemu-(model-Hauwei-E303))
 
-
-**[≡ Przetestowanie-firmware'u-TB2-w-SW4STM32](https://github.com/MetiumIoT/Metium/wiki/Przetestowanie-firmware'u-TB2-w-SW4STM32)**
+**≡ Inne**
+* [Przetestowanie-firmware'u-TB2-w-SW4STM32](https://github.com/MetiumIoT/Metium/wiki/Przetestowanie-firmware'u-TB2-w-SW4STM32)
 
 
 ## Pomoc do programu Metium
