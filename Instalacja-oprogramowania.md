@@ -5,6 +5,11 @@
 * Program: ``/opt/metium/irsmadar``
 * Katalog roboczy: ``/opt/metium/``
 * Katalog ze skryptami: ``/bat``
+  * **irsstart** - uruchomienie Metium (z ustawionym w skrypcie parametrem),
+  * **irsstop** - zatrzymanie działania Metium,
+  * **irsrestart** - restart, czyli uruchomienie skryptu **irsstop**, a następnie **irsstart**,
+  * **irsupdate** - aktualizacja Metium (po ukończeniu pracy skryptu należy zastosować **irsrestart**),
+  * **irswatchdog** - odpowiada za automatyczny restart w przypadku zakończenia pracy programu w wyniku wystąpienia błędu.
 
 ### Skrypty instalacyjne
 Są do pobrania w dwóch formatach:
