@@ -46,13 +46,14 @@ W programie możliwa jest konfiguracja danych w postaci dwóch banków **value1*
 #### Blok pól account służących do wyboru obliczanych i zapisywanych wartości wirtualnych
 Pola **mode account 1**, **mode account 2**, **mode account 3** pozwalają na wybór funkcji według, której będzie obliczana wirtualna wartość dla każdego pomiaru (np. wybrana wartość statystyczna). Wartość ta jest następnie zapisywana w każdym rekordzie z pomiarem w analogicznym polu **account 1**, **account 2**, **account 3**.
 Pola **mode account 1**, **mode account 2**, **mode account 3** pozwalają na wybór następujących funkcji (modeli matematycznych):
-* **moving avr long** - [średnia krocząca](https://pl.wikipedia.org/wiki/%C5%9Arednia_ruchoma) długa
-* **difference long** - 
-* **time of rise** - 
-* **rise avr** - 
-* **moving avr short** - 
+* **moving avr long** - [średnia krocząca](https://pl.wikipedia.org/wiki/%C5%9Arednia_ruchoma) długa,
+* **difference long** - [indeks łańcuchowy](https://pl.wikipedia.org/wiki/Indeks_%C5%82a%C5%84cuchowy),
+* **time of rise** - informacja od ilu pomiarów wartość pomiaru rośnie,
+* **rise avr** - time of rise na średniej kroczącej,
+* **moving avr short** - [średnia krocząca](https://pl.wikipedia.org/wiki/%C5%9Arednia_ruchoma) krótka,
 * **collect hour** -
-* **time rest** -
+* **time rest** - czas jaki upłynął od ostatniej zakończonej pracy monitorowanego urządzenia (Czas ten liczony jest od ostatniego rekordu oznaczonego jako [V]working).
+Przy każdym polu **mode account** należy dodatkowo wybrać wartość, z której będzie liczona wartość wirtualna - należy wybrać jedną wartość z dostępnych **V1**, **V2**, **V3**, **V4**. 
 
 Po uzupełnieniu pól należy zapisać wprowadzone dane przy użyciu przycisku zatwierdź. Nowe urządzenie pojawi się w programie w ciągu 15 minut.
 
