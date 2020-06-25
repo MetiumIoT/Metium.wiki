@@ -14,3 +14,14 @@ Wykres **Value** prezentuje wartości wskazań sensora - zależnie od czujnika m
 - czujnik temperatury
   - temperatura w stopniach Celsiusza,
   - account 1..3 - wybrane w **Sensor - edycja - alarmy** w polach *mode account* współczynniki, które są obliczane dla danego odczytu
+
+
+### Poruszanie się po wykresie 
+
+Po wygenerowanym wykresie możliwe jest przemieszanie się poprzez przesuwanie za pomocą myszy (lewy przycisk) w lewo lub w prawo. Możliwe jest przybliżenie i oddalenie widoku wykresy za pomocą rolki myszy (scroll). Ponadto na samym wykresie znajdują się przyciski nawigacyjne, które są odpowiedzialne za:
+
+* Up - przesunięcie wykresu do góry,
+* Max - pomniejszenie wykresu/powiększenie skali w celu prezentacji wartości maksymalnych,
+* Lock - zablokowanie zmiany skali - pozwala to na pozostawienie tej samej skali podczas poruszania się po wykresie,
+* Min - powiększenie wykresu/pomniejszenie skali w celu prezentacji wartości minimalnych,
+* Down - przesunięcie wykresu na dół.
