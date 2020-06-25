@@ -12,3 +12,13 @@
 *  `-mock1line` : mock dla irsmadar uruchomionego w trybie recorder (1kHz 16 bit) 1 linia co 1s
 *  `-mock3line` : mock dla irsmadar uruchomionego w trybie recorder (1kHz 16 bit) 3 linie co 1s
 
+### HELP - pomocnicze komendy programu
+
+/opt/madar/irsmadar -help powoduje wyświetlenie dostępnych komend w programie:
+*  `/opt/madar/irsmadar -ssl`       : transmisja https://
+*  `/opt/madar/irsmadar -d`         : daemon (service)
+*  `/opt/madar/irsmadar -quiet`     : quiet (not output)
+*  `/opt/madar/irsmadar -verbose`   : default print messages
+*  `/opt/madar/irsmadar -debug`     : print lots of debugging information
+*  `/opt/madar/irsmadar -flood`     : server send KNOCK wit 100ms interval
+
