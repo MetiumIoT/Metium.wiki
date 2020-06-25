@@ -13,7 +13,6 @@
 
 **[≡ Instalacja systemu Metium](https://github.com/MetiumIoT/Metium/wiki/Instalacja-systemu-metium)**
 * [Uruchomienie programu IRS Madar z paramtrem](https://github.com/MetiumIoT/Metium/wiki/Uruchomienie-programu-Irsmadar-z-parametrem)
-* [HELP - pomocnicze komendy programu](https://github.com/MetiumIoT/Metium/wiki/HELP---pomocnicze-komendy-programu)
 
 **≡ Łączność**
 * [Auto SSH](https://github.com/MetiumIoT/Metium/wiki/Auto-ssh)
