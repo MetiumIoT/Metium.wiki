@@ -25,15 +25,34 @@ UWAGI
 1) powiązane z numerem wprowadzonym na host - w opcji **kofiguracja** pole: _host_
 
 ### Zakładka alarmy
+#### Blok pól związanych z ustawieniem parametrów monitorowanej pracy oczujnikowanego urządzenia
 Ustawienia w tej zakładce pozwalają skonfigurować rodzaj oraz wartości z zakresu wykresu 
-W programie możliwa jest konfiguracja danych w postaci dwóch banków **value1** i **value3**
-* **value** - rodzaj wartości której dotycza wskazane limity,
+W programie możliwa jest konfiguracja danych w postaci dwóch banków **value1** i **value2**
+* **value** - rodzaj wartości której dotyczą wskazane limity,
 * **Minimum** - wartość minimalna zakresu pomiarowego,
 * **Optimum low** - optymalnie minimalna wartość zakresu pomiarowego,
 * **Work limit** - ustalenie wartości wskazującej na wykonywaną pracę
 * **Optimum high** - optymalnie maksymalna wartość zakresu pomiarowego,
 * **Maximum** - wartość maksymalna zakresu pomiarowego.
 * **Histeresis** - wartość przesunięcia dla przekroczenia maximum dla tendencji rosnącej (początek alarmu) i malejącek (wskazanie końca alarmu)
+
+#### Blok pól związanych zarejestrowaną pracą oczujnikowanego urządzenia
+* **Factor** - parametr przeliczający określone wartości do porządanego rzędu wielkości.
+* **Working Count** - liczba cykli rozpoznanej pracy oczujnikowanego urządzenia liczona jako ilość przekroczeń wartości podanej w polu **Work limit*,* z tolerancją wartości podanej w polu **Histeresis**. Pole uzupełniane automatycznie.
+* **Working collect time** - sumaryczny czas rozpoznanej pracy oczujnikowanego urządzenia liczony jako suma czasu przekroczeń wartości podanej w polu **Work limit*,* z tolerancją wartości podanej w polu **Histeresis**. Pole uzupełniane automatycznie.
+* **collect period from** - data i godzina od której naliczane są wartości pól **Working Count** oraz **Working collect time**. Pole uzupełniane automatycznie.
+* **collect period till** - data i godzina do której naliczane są wartości pól **Working Count** oraz **Working collect time**. Pole uzupełniane automatycznie.
+
+#### Blok pól account służących do wyboru obliczanych i zapisywanych wartości wirtualnych
+Pola **mode account 1**, **mode account 2**, **mode account 3** pozwalają na wybór funkcji według, której będzie obliczana wirtualna wartość dla każdego pomiaru (np. wybrana wartość statystyczna). Wartość ta jest następnie zapisywana w każdym rekordzie z pomiarem w analogicznym polu **account 1**, **account 2**, **account 3**.
+Pola **mode account 1**, **mode account 2**, **mode account 3** pozwalają na wybór następujących funkcji (modeli matematycznych):
+* **moving avr long** - [średnia krocząca](https://pl.wikipedia.org/wiki/%C5%9Arednia_ruchoma) długa
+* **difference long** - 
+* **time of rise** - 
+* **rise avr** - 
+* **moving avr short** - 
+* **collect hour** -
+* **time rest** -
 
 Po uzupełnieniu pól należy zapisać wprowadzone dane przy użyciu przycisku zatwierdź. Nowe urządzenie pojawi się w programie w ciągu 15 minut.
 
