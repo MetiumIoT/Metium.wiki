@@ -16,6 +16,22 @@ Są do pobrania w dwóch formatach:
 * Repozytorium na [GitHub](https://github.com/MetiumIoT/Metium/tree/master/install)
 * Bezpośrednio z serwera  [zip](http://emadar.eu/demo/irsbat.zip)
 
+### wersje **Metium**
+
+#### wersja developerska
+
+* windows - `win32` - [irsmadar.exe](https://emadar.eu/demo/irsmadar.exe)
+* linux - `a64` - [metium64](https://emadar.eu/demo/metium64)
+* linux Rpi - `arm32` [irsmadar](https://emadar.eu/demo/irsmadar)
+
+#### wersja produkcyjna
+ 
+* windows - `win32` - [irsmadar.exe](https://hub.metium.pl/stable/irsmadar.exe)
+* linux - `a64` - [metium64](https://hub.metium.pl/stable/metium64)
+* linux Rpi - `arm32` [irsmadar](https://hub.metium.pl/stable/irsmadar)
+
+
+
 ### Program 
 Po uruchomieniu skryptu `\bat\irsupdate` do katalogu `\opt\metium` zostaje wgrany program. Komenda ta służy również do upgrade'u wersji (bez starty danych)
 
