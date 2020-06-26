@@ -1,6 +1,12 @@
 ### Open VPN
 Pozwala na zestawienie połączenia pomiędzy serwerem a urządzeniem rasberry.
 Wywołanie z poziomu serwera: `ssh root@IP_RPI`
+
+Oprogramowanie niezbędne do połączenia:
+* PuTTY
+* OpenVPN GUI
+
+
 ### Na serwerze ###
 
 Instrukcja konfiguracji na serwerze: http://kb.rootbox.com/instalacja-i-konfiguracja-openvpn-serwerklient/
