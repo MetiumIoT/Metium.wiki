@@ -10,6 +10,7 @@
 * [Geofon](https://github.com/MetiumIoT/Metium/wiki/Geofon)
 * [Włączenie UART](https://github.com/MetiumIoT/Metium/wiki/W%C5%82%C4%85czenie-UART)
 * [Podłączenie urządzeń - pinout](https://github.com/MetiumIoT/Metium/wiki/Po%C5%82%C4%85czenie-urz%C4%85dze%C5%84---pinout)
+* [Komendy pomocne przy diagnostyce](https://github.com/MetiumIoT/Metium/wiki/Komendy-pomocne-przy-diagnostyce)
 
 **[≡ Instalacja systemu Metium](https://github.com/MetiumIoT/Metium/wiki/Instalacja-systemu-metium)**
 * [Uruchomienie programu IRS Madar z paramtrem](https://github.com/MetiumIoT/Metium/wiki/Uruchomienie-programu-Irsmadar-z-parametrem)
