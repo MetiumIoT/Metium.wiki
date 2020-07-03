@@ -62,3 +62,13 @@ Raspberry Pi posiada podstawowe interfejsy komunikacyjne, które spotkać można
 | GPIO 26 | 37 | 38 | GPIO 20 (PCM_DIN)|
 | Ground | 39 | 40 | GPIO 21 (PCM_OUT) |
 
+### System operacyjny
+
+DietPi to lekki i wydajny system operacyjny dla komputerów jednopłytkowych.
+
+DietPi jest obrazem systemu operacyjnego bazującym na Raspbian Linux. Autorzy usunęli zbędne oprogramowanie z oficjalnej dystrybucji dla komputerów Raspberry Pi tworząc tym samym minimalny obraz systemu o możliwie dużej wydajności.
+DietPi udostępniony na zasadach licencji GPLv2 przeznaczonych jest dla komputerów jednopłytkowych, takich jak Raspberry Pi, Odroid C1, ODroid XU3/4, Orange Pi oraz, jako obraz dla maszyny wirtualnej VMware. System można pobrać w wersji skompresowanej, która po rozpakowaniu zajmuje około 500MB.
+
+DietPi został zoptymalizowany - po uruchomieniu systemu lista aktualnie wykonywanych procesów to jedynie 11 pozycji, a użycie pamięci waha się w granicach 16MB.
+Dystrybucja wspiera sprzętową obsługę obliczeń zmiennoprzecinkowych - ARMhf oraz posiada wsparcie dla WiFi. Autorzy zrezygnowali z implementacji OpenSSH, zamiast której użyto serwera Dropbear SSH. Optymalizacji uległ system zapisu logów - zainstalowany DietPi-RamLog przechowuje wszystkie logi w pamięci RAM i czyści je w cyklu dziennym za pomocą reguł cron. Rozwiązanie to zmniejsza ilość zapisów na karcie SD, zwiększa wydajność i wyklucza konieczność uruchamiania rsyslog).
+DietPi został wyposażony w preinstalowane narzędzia ułatwiające zarządzanie i konfigurację systemu oraz instalację oprogramowania uzupełniającego. Za pomocą DietPi-Config użytkownik może w łatwy i szybki sposób zmienić parametry sprzętowe (Overclocking) czy ustawienia wyświetlacza, dźwięku, sieci, bezpieczeństwa oraz opcji AutoBoot. Instalacja oprogramowania przy użyciu DietPi-Software umożliwia rozbudowanie systemu o dodatkowe aplikacje, które zostały zoptymalizowane zgodnie ze specyfikacją wykorzystywanego sprzętu.
