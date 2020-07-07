@@ -34,7 +34,7 @@ W programie możliwa jest konfiguracja danych w postaci dwóch banków **value1*
 * **Work limit** - ustalenie wartości wskazującej na wykonywaną pracę
 * **Optimum high** - optymalnie maksymalna wartość zakresu pomiarowego,
 * **Maximum** - wartość maksymalna zakresu pomiarowego.
-* **Histeresis** - wartość przesunięcia dla przekroczenia maximum dla tendencji rosnącej (początek alarmu) i malejącek (wskazanie końca alarmu)
+* **Histeresis** - wartość przesunięcia dla przekroczenia maximum dla tendencji rosnącej (początek alarmu) i malejącej (wskazanie końca alarmu)
 
 #### Blok pól związanych zarejestrowaną pracą oczujnikowanego urządzenia
 * **Factor** - parametr przeliczający określone wartości do porządanego rzędu wielkości.
