@@ -1,5 +1,7 @@
 Model	Raspberry Pi 3 model B	
 
+![](https://www.theengineeringprojects.com/wp-content/uploads/2018/07/introduction-to-raspberry-pi-3-b-plus-1.jpg)
+
 ### Specyfikacja techniczna	
 | Element | Model |
 |-----|-----|
@@ -15,16 +17,16 @@ Model	Raspberry Pi 3 model B
 
 ### Komunikacja
 
-|Interfejsy| |
-|-----|-----|
-|Interfejs USB |	4x USB 2.0 - gniazdo typ A|
-|Interfejs sieciowy	|port Ethernet 10/100 Mbps|
-|Interfejs WiFi	| 802.11 b/g/n 150 Mbps|	
-|Bluetooth |Low Energy, BLE 4.1|	
-| Kamera | gniazdo CSI	|
-|Wyświetlacz dotykowy	|gniazdo DSI |	
-|Wideo	| HDMI HD 1080px / 30 fps |	
-|Komunikacja	| UART, SPI, I2C, GPIO |
+|Interfejsy| | zastosowanie |
+|-----|-----|-----|
+|Interfejs USB |	4x USB 2.0 - gniazdo typ A| podłączenie klawiatury
+|Interfejs sieciowy	|port Ethernet 10/100 Mbps| podłączenie do sieci lokalnie
+|Interfejs WiFi	| 802.11 b/g/n 150 Mbps| podłączenie do sieci produkcyjnie w miejscach, gdzie złącze eth jest niedostępne|	
+|Bluetooth |Low Energy, BLE 4.1| brak |	
+| Kamera | gniazdo CSI	| brak|
+|Wyświetlacz dotykowy	|gniazdo DSI | brak |	
+|Wideo	| HDMI HD 1080px / 30 fps | brak |	
+|Komunikacja	| UART, SPI, I2C, GPIO | podłączenie nakładki HAT obsługującej głowiece geofonowe|
 
 Raspberry Pi posiada podstawowe interfejsy komunikacyjne, które spotkać można w komputerach biurowych klasy PC. Oprócz  wymienionych złącz audio i wideo użytkownik ma do dyspozycji: 
 
