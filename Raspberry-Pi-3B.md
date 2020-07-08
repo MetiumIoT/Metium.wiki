@@ -64,6 +64,21 @@ Raspberry Pi posiada podstawowe interfejsy komunikacyjne, które spotkać można
 | GPIO 26 | 37 | 38 | GPIO 20 (PCM_DIN)|
 | Ground | 39 | 40 | GPIO 21 (PCM_OUT) |
 
+#### Przykład wykorzystania PINów gniazda kołkowego do podłączenia nakładki stm-3ch-3v1
+
+![](https://gitlab.com/metium/wibro/uploads/65b6c6269a02721b2b38a3603356209b/image.png)
+
+* TXD_RES, RXD_RES - interfejs UART do przesyłania danych
+
+* RST, SWDIO, SWCLK - interfejs SWD do programowania mikrokontrolera z poziomu Raspberry Pi
+* [2] złącze ARK na czujnik z interfejsem one-wire (np ds18b20)
+* [3] złącze zasilające ARK 5V
+* [4] złącze zasilające ARK 24V (dla źródła zasilającego IEPE)
+* [LN1] wejście ARK na geofon 1 (Line 1)
+* [LN2] wejście ARK na geofon 2 (Line 2)
+* [LN3] złącze SMA na czujnik piezo
+
+
 ### System operacyjny
 
 DietPi to lekki i wydajny system operacyjny dla komputerów jednopłytkowych.
