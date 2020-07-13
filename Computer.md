@@ -29,8 +29,8 @@ W celu skonfigurowania tabeli względem wyświetlanych wartości należy posłu�
 * II Amplitude
 * Kurtosis
 * IKaz
-* I Frq
-* II Frq
+* I Frq - w kolumnie jednocześnie I Frq/Amp
+* II Frq - w kolumnie jednocześnie II Frq/Amp
 
 ### Przełączanie typu wykresu
 Kliknięcie na nagłówek kolumny **LINE** powoduje przełączenie się na wykres **FFT** -> **AMDF** -> **FFT slice**
