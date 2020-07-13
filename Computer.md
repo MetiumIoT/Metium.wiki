@@ -13,14 +13,16 @@ Przeliczone dane są wyświetlone w tabeli znajdującej się poniżej.
 
 ## Konfiguracja kolumn
 W celu skonfigurowania tabeli względem wyświetlanych wartości należy posłużyć się opcją **Setup**, znajdującą się na dole okna. Możliwe jest wybranie 5 parametrów wyświetlonych jednocześnie:
-* period
-* count
-* line
-* training
+* period - długość ramki (czas)
+* count - długość ramki (ilość pomiarów)
+* line - numer linii (kanału) w czujniku - odpowiada polu w pozycji Storage (Wave): Line
+* training - odpowiada polu w pozycji Storage (Wave): training
 * epoch
 * steps
+* max limit - wyliczona amplituda dla limit (shock short)
+* max envelop - wyliczona amplituda dla limit (shock long)
 * RMS
-* Amplitude
+* Max-min - odpowiada polu w pozycji Storage (Wave): Max-Min
 * I frequency
 * I Amplitude
 * II Frequency
