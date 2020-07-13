@@ -5,7 +5,7 @@
 4. **Freq** - frequency - wartość częstotliwości.
 5. **Chart** - Wykres jednej sekundy rekordu, zakres wykresu jest dynamiczny. 
    - _Kliknięcie na pasku opisu powoduje przełączenie rodzaju wykresu:_ 
-     - **AMDF** -  
+     - **AMDF** - (Average Magnitude Difference Function) Funkcja średniej wielkości różnicy  ([AMDF](https://sound.eti.pg.gda.pl/student/eim/synteza/leszczyna/index_ang.htm))
      - **Line** - bieżący zapis 
      - **FFT** -transformata Fouriera
    - Duża pogrubiona liczba oznacza "przeskalowanie" wykresu, dopasowanie, by amplituda mieściła się w przewidzianym oknie.
