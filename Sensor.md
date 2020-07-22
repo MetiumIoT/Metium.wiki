@@ -58,6 +58,33 @@ Przy każdym polu **mode account** należy dodatkowo wybrać wartość, z które
 
 Po uzupełnieniu pól należy zapisać wprowadzone dane przy użyciu przycisku zatwierdź. Nowe urządzenie pojawi się w programie w ciągu 15 minut.
 
+### Zakładka łączność
+#### Wysyłanie informacji dla konkretnego użytkownika
+* **Operator** - wybór z listy operatorów
+* **Value** - rodzaj wartości, której osiągnięcie spowoduje wysłanie informacji do wskazanego operatora
+  * maximum
+  * optimum max
+  * optimum min
+  * miniumum
+  * break
+  * disconnnect
+* **Medium** - wybór sposobu otrzymywania przez operatora informacji (**email** lub **SMS**)
+* **Delay** - określenie opóźnienia otrzymywania przez operatora informacji (1min do 60 min)
+#### Połączenie czujnika z "chmurą" lub innym RPI
+
+* **Host** - numer HOST urządzenia, z którym łączy się czujnik
+* **Remote ID** - numer ID podany w polu ID z urządzenia, z którym łączy się czujnik
+* **ID** - pole uzupełniane automatycznie - przypisanie numeru ID czujnikowi
+* **Order**
+
+#### Transmitowanie 
+
+* **pośrednik** - ON/OFF - czujnik pracuje jako transmiter/wzmacniacz sygnału dla innego czujnika komunikującego się z jednostką centralną (w tym trybie czujnik pracuje w sposób ciągły co zwiększa zużycie energii)
+* **sterowanie** - ON/OFF - czujnik pracuje jako urządzenie sterujące przetwarzając otrzymane sygnały na polecenie (w tym trybie czujnik pracuje w sposób ciągły co zwiększa zużycie energii)
+
+### Zakładka historia
+
+W tej zakładce są zapisywane chronologiczne treści umieszczane i zapisywane w polu **info** w zakładce **Dane**
 
 
 
