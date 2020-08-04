@@ -17,3 +17,7 @@ możliwe jest zasymulowanie generowania danych ustawiając pipe mock
     *SOS
 
 * _version_ - wybranie wersji powoduje widok programu, w którym są dostępne tylko niezbędne funkcje (**simple**), lub wszystkie dostępne w programie (**professional**)
+
+* _proxy_ połączenia z chmurą w celu gromadzenia danych - [Podłączenie systemu Metium IRS do chmury](http://metium.blogspot.com/2017/06/podaczenie-systemu-irs-do-chmury.html),
+
+* _sms server_ / _SMTP host_ połączenia z serwerem poczty elektronicznej oraz serwisem SMS w celu niezwłocznego  przekazywania powiadomień użytkownikowi -  [Wysyłanie pocztą elektroniczną wiadomości krytycznych](http://metium.blogspot.com/2017/08/wysyanie-poczta-elektroniczna.html).
