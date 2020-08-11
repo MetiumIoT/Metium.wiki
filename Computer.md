@@ -34,6 +34,10 @@ W celu skonfigurowania tabeli względem wyświetlanych wartości należy posłu�
 
 ### Przełączanie typu wykresu
 Kliknięcie na nagłówek kolumny **LINE** powoduje przełączenie się na wykres **FFT** -> **AMDF** -> **FFT slice**
+Wykres przedstawionej pozycji posiada przypisany kolor, który jest przypisany odpowiednio dla kanału.
+Line1 jest oznaczony kolorem granatowym
+Line2 jest oznaczony kolorem żółtym
+Line3 jest oznaczony kolorem różowym.
 
 
 
