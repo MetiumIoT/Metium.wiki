@@ -10,9 +10,11 @@
      - **FFT** -transformata Fouriera
    - Duża pogrubiona liczba oznacza "przeskalowanie" wykresu, dopasowanie, by amplituda mieściła się w przewidzianym oknie.
    - Minimalna i maksymalna amplituda jest wskazywana przez małe liczby - odpowiednio pod i nad wykresem po lewej stronie.
-Wykres przedstawiony pozycji posiada przypisany kolor, który jest przypisany odpowiednio dla kanału.
-Line1 jest oznaczony kolorem granatowym
-Line2 jest oznaczony kolorem żółtym
-Line3 jest oznaczony kolorem różowym.
+
+Wykres przedstawionej pozycji posiada przypisany kolor, który jest przypisany odpowiednio dla kanału.
+
+* Line1 jest oznaczony kolorem granatowym
+* Line2 jest oznaczony kolorem żółtym
+* Line3 jest oznaczony kolorem różowym.
 
 6. **Training** - oznaczanie bieżącej wartości trainingiem o wartości 1.
