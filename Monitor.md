@@ -18,3 +18,6 @@ Wykres przedstawionej pozycji posiada przypisany kolor, który jest przypisany o
 * Line3 jest oznaczony kolorem różowym.
 
 6. **Training** - oznaczanie bieżącej wartości trainingiem o wartości 1.
+
+
+**Freeze** - funkcja umożliwia czasowe zablokowanie obrazu przedstawianego w postaci bieżących wykresów
