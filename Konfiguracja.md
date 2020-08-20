@@ -4,6 +4,8 @@
 
 możliwe jest zasymulowanie generowania danych ustawiając pipe mock
 
+Uruchomienie zasymulowanego sygnału związane jest również z zastosowaniem odpowiedniego rozruchowego parametru w przypadku konieczności wygenerowania danych pochodzących z drgań hej [Uruchomienie programu Irsmadar z parametrem](https://github.com/MetiumIoT/Metium/wiki/Uruchomienie-programu-Irsmadar-z-parametrem)
+
 * _generator_ - ustawienie rodzaju generowanego symulowanego sygnału dla bazy **Storage Wave**
 
     *38Hz sinus
