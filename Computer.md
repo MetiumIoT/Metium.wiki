@@ -2,7 +2,22 @@ Computer - jest to moduł dostępny dla programu uruchomionego z parametrem `-re
 Moduł ten pozwala na wyświetlanie wybranych pozycji i wykonywanie obliczeń na podstawie zebranych danych wibracji w bazie Storage Wave.
 
 # Obsługa
-W oknie Computer należy wskazać dzień, w którym zostały zapisane dane w bazie, a następnie wybrać jeden z dostępnych sposobów obliczenia w polu _database_:
+W oknie Computer należy wskazać dzień, w którym zostały zapisane dane w bazie, a następnie wybrać jeden z dostępnych sposobów obliczenia w polu 
+
+**period**
+
+Określa jakie ramki będą wyświetlane:
+* **1d** - wskazane
+* **1d + training** - wszystkie ramki od oznaczenia "start" do oznaczenia "stop"
+
+Przyjęto jako: 
+- start: trening ??1 - ostatnia cyfra =1
+- stop : trening ??2 - ostatnia cyfra =2
+- wyświetlane są ramki / rekordy od start do stop, z wypełnionym treningiem = trening startowy bez ostatniej cyfry 
+
+**database**
+
+Służy do wyboru sposobu obliczenia / wyświetlenia danych
 * interval - wybiera rekordy co 10 min, tzn. za dzień 24*6 rekordów
 * **training** - wyświetlone zostaną pozycje, które zostały oznaczone, czyli w edycji rekordu zostało uzupełnione pole training
 * **shock** - wyświetlenie danych wygenerowanych ze stuknięć (np. poruszanie się po schodach)
