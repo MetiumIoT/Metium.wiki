@@ -20,4 +20,4 @@ Wykres przedstawionej pozycji posiada przypisany kolor, który jest przypisany o
 6. **Training** - oznaczanie bieżącej wartości trainingiem o wartości 1.
 
 
-**Freeze** - funkcja umożliwia czasowe zablokowanie obrazu przedstawianego w postaci bieżących wykresów
+**Freeze** - funkcja umożliwia czasowe zablokowanie obrazu przedstawianego w postaci bieżących wykresów (aktywowanie funkcji spowoduje wyświetlanie nagłówków tabeli monitor na czerwono)
