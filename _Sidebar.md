@@ -2,6 +2,8 @@
 **[≡ Lista do instalacji](https://github.com/MetiumIoT/Metium/wiki/Lista-potrzebna-przy-instalacji)**
 
 **[≡ Raspberry instalacja](https://github.com/MetiumIoT/Metium/wiki/Instalacja-oprogramowania)**
+
+**[≡ Raspberry instalacja automatyczna (geofon)](https://github.com/MetiumIoT/Metium/wiki/Raspberry-instalacja-automatyczna-(geofon))**
 * [TensorFlow](https://github.com/MetiumIoT/Metium/wiki/TensorFlow)
 * [Programowanie STM32 z Raspberry](https://github.com/MetiumIoT/Metium/wiki/Programowanie-STM32-z-Raspberry)
 * [Automatyczne uruchamianie sakis3g](https://github.com/MetiumIoT/Metium/wiki/Automatyczne-uruchamianie-sakis3g)
