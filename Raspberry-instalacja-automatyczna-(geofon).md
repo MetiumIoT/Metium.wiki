@@ -1,4 +1,4 @@
-1. Należy połączyć się przez **WinSCP ** z **dane.emadar.eu** (dane zapisane w zeszycie).
+1. Należy połączyć się przez **WinSCP** z **dane.emadar.eu** (dane zapisane w zeszycie).
 2. Po zalogowaniu przejść do katalogu **/opt/metsystem**.
 3. Pobrać znajdujące się tam archiwum **premetium.img.7z** i rozpakować na komputerze.
 4. Rozpakowany obraz nagrać na kartę microSD (utworzyć **boota**) przy użyciu programu np. **Win32DiskImager**
