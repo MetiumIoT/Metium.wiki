@@ -14,3 +14,16 @@
 
 Po zapisaniu zmieniona nazwa będzie dostępna po restartcie (komenda: `reboot`)
 
+
+### Ręczne grywanie firmware STM
+
+Przykład:
+
+plik należy przekopiować z dane.emadar.eu `/opt/firmware-dev/` do katalogu: `/root/openocd-code` bedzie tam wówczas plik np.  FW_2020-09-07__13_38_30.elf
+
+uruchomienie: 
+`cd openocd-code`
+`flash-dev.sh FW_2020-09-07__13_38_30.elf`
+
+Po zakończonej instalacji zostanie wyświetlony komunikat: **Programing Finished**
+
