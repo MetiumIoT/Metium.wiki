@@ -19,7 +19,7 @@ Odinstalowanie:
 `Enter passphrase (empty for no passphrase): *leave empty*`
 
 `Enter same passphrase again: *leave empty*`
-
+ 
 **Enable the tunnel on boot**
 
 `sudo nano /etc/rc.local`
