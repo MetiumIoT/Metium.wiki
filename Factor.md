@@ -15,6 +15,6 @@ W jaki sposób przeliczane są dane z uwzględnieniem factora?
 * Jeżeli natomiast zbierane dane są falowe (Wave module) czyli np. dane z geofonu, wówczas faktor uzupełniany jest w każdym rekordzie w polu **factor** natomiast po zmianie modułu na **Discreet module** w rekordach przeliczonych z danych falowych pole **FACTOR** pozostaje puste ponieważ zostały one przeliczone z uwzględnieniem faktora zapisanego w bazie **Wave module** (w innym przypadku dane falowe zostałyby przeliczone w module Discreet module po raz drugi).
 
 ## Jednostka factor:
-`[X/ADC]` gdzie X to np V, czy m/s w zależności od tego co ma być liczone.
+`[X/ADC]` gdzie [X] to np [V], czy [m/s] w zależności od tego co ma być liczone.
 
 wartości wyjściowe wynoszą: ADC*0.01*factor
