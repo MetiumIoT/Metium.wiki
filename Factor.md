@@ -17,4 +17,4 @@ W jaki sposób przeliczane są dane z uwzględnieniem factora?
 ## Jednostka factor:
 `[X/ADC]` gdzie [X] to np [V], czy [m/s] w zależności od tego co ma być liczone.
 
-wartości wyjściowe wynoszą: ADC*0.01*factor
+wartości wyjściowe wynoszą: ADC\*0.01\*factor
