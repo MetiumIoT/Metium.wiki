@@ -1,4 +1,4 @@
-Faktor jest parametrem przez który przeliczane są surowe dane o liniowy współczynnik w celu uzyskania pomiarów w danej jednostce np. [V]
+Faktor jest parametrem przez który przeliczane są surowe dane o liniowy współczynnik w celu uzyskania pomiarów w danej jednostce np. [V].
 
 ## Ustawienie
 Faktor ustawia się w opcji **Discreet module - Storage - sensor - edycja - alarmy** w polu **Factor**. 
@@ -15,6 +15,14 @@ W jaki sposób przeliczane są dane z uwzględnieniem factora?
 * Jeżeli natomiast zbierane dane są falowe (Wave module) czyli np. dane z geofonu, wówczas faktor uzupełniany jest w każdym rekordzie w polu **factor** natomiast po zmianie modułu na **Discreet module** w rekordach przeliczonych z danych falowych pole **FACTOR** pozostaje puste ponieważ zostały one przeliczone z uwzględnieniem faktora zapisanego w bazie **Wave module** (w innym przypadku dane falowe zostałyby przeliczone w module Discreet module po raz drugi).
 
 ## Jednostka factor:
-`[X/ADC]` gdzie [X] to np [V], czy [m/s] w zależności od tego co ma być liczone.
+Amplituda sygnału: Ampl = [X/ADC], gdzie [X] to wartość przeliczeniowa np. [V], czy [m/s].
 
-wartości wyjściowe wynoszą: ADC\*0.01\*factor
+Na wyliczenie wartości [X] wpływ mają:
+- współczynnik przeliczania napięcia na SDADC wynikający z przetwornika STM, wyliczany i zawarty w dołączanym teście
+- współczynnik przeliczania napięcia na prędkość wychylenia - z danych geofonu
+
+UWAGA. Należy pamiętać, że wyliczone w Metium wartości wyjściowe (Min/max, amplituda) wynoszą: 
+
+```math
+Amplit=Amplit_{ADC}*0.01*factor
+```
