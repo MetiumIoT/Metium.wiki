@@ -23,7 +23,7 @@ plik należy przekopiować z dane.emadar.eu `/opt/firmware-dev/` do katalogu: `/
 
 uruchomienie: 
 `cd openocd-code`
-`flash-dev.sh FW_2020-09-07__13_38_30.elf`
+`./flash-dev.sh FW_2020-09-07__13_38_30.elf`
 
 Po zakończonej instalacji zostanie wyświetlony komunikat: **Programing Finished**
 
