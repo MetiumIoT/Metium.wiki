@@ -7,16 +7,13 @@ możliwe jest zasymulowanie generowania danych ustawiając pipe mock
 Uruchomienie zasymulowanego sygnału związane jest również z zastosowaniem odpowiedniego rozruchowego parametru w przypadku konieczności wygenerowania danych pochodzących z drgań hej [Uruchomienie programu Irsmadar z parametrem](https://github.com/MetiumIoT/Metium/wiki/Uruchomienie-programu-Irsmadar-z-parametrem)
 
 * _generator_ - ustawienie rodzaju generowanego symulowanego sygnału dla bazy **Storage Wave**
+W projektowanym systemie przewidziano następujące możliwości generowania sygnału wibroakustycznego metodami matematycznymi:
 
-    *38Hz sinus
-
-    *38Hz + 50Hz
-
-    *38Hz Renctange
-
-    *cyclic wave
-
-    *SOS
+    * 38Hz sinus - generuje sygnał o następujących parametrach: RMS (średnia kwadratowa) - 8,49, min-max (amplituda) - 24, częstotliwość: 128Hz,
+    * 38Hz + 50Hz - generuje sygnał o następujących parametrach: RMS (średnia kwadratowa) - 9,5, min-max (amplituda) - ok. 36, częstotliwość: 128Hz,
+    * 38Hz Rectange - generuje sygnał o następujących parametrach: RMS (średnia kwadratowa) - 12, min-max (amplituda) - 24, częstotliwość: 128Hz,
+    * cyclic wave
+    * SOS -  sygnał składający się z 12 etapów, pierwsze 6 trwa 0.2s, ostatni 1.5s, reszta 0.6s naprzemiennie przełączane są generatory 1 i 2 (analogia do nadawania kodem Morsea SOS)
 
 * _version_ - wybranie wersji powoduje widok programu, w którym są dostępne tylko niezbędne funkcje (**simple**), lub wszystkie dostępne w programie (**professional**)
 
