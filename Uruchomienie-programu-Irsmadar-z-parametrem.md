@@ -9,8 +9,10 @@
 *  `-stm1k`      : recorder (1kHz 16bit* 1024 per frame) stm32 via UART
 *  `-recorder`   : recorder (512Hz 16 bit* 1024 per frame)stm32 via uart (mock on windows)
 *  `-norecorder` : only recorder base
-*  `-mock1line` : mock dla irsmadar uruchomionego w trybie recorder (1kHz 16 bit) 1 linia co 1s
-*  `-mock3line` : mock dla irsmadar uruchomionego w trybie recorder (1kHz 16 bit) 3 linie co 1s
+
+W metium istnieją 2 parametry danych testowych. Na win można uruchomić metium z parametrem:
+* `-mock1l` dostajemy wtedy co 1s ramkę z jednego kanału, obecnie są to 3 sinusoidy, 50Hz, 38Hz i 0.2Hz, na życzenie można zmienić
+* `-mock3l` dostajemy wtedy ramki na wszystkie 3 kanały, sygnał j.w.
 
 ### HELP - pomocnicze komendy programu
 
