@@ -13,7 +13,9 @@ W projektowanym systemie przewidziano następujące możliwości generowania syg
     * 38Hz + 50Hz - generuje sygnał o następujących parametrach: RMS (średnia kwadratowa) - 9,5, min-max (amplituda) - ok. 36, częstotliwość: 128Hz,
     * 38Hz Rectange - generuje sygnał o następujących parametrach: RMS (średnia kwadratowa) - 12, min-max (amplituda) - 24, częstotliwość: 128Hz,
     * cyclic wave
+    * noise
     * SOS -  sygnał składający się z 12 etapów, pierwsze 6 trwa 0.2s, ostatni 1.5s, reszta 0.6s naprzemiennie przełączane są generatory 1 i 2 (analogia do nadawania kodem Morsea SOS)
+    * IOIO
 
 * _version_ - wybranie wersji powoduje widok programu, w którym są dostępne tylko niezbędne funkcje (**simple**), lub wszystkie dostępne w programie (**professional**)
 
