@@ -9,6 +9,7 @@
 *  `-stm1k`      : recorder (1kHz 16bit* 1024 per frame) stm32 via UART
 *  `-recorder`   : recorder (512Hz 16 bit* 1024 per frame)stm32 via uart (mock on windows)
 *  `-norecorder` : only recorder base
+*  `-mockwave`   : uruchamia program generujący sztuczne dane dla modułu wave
 
 ### Matematyczne generowanie danych
 W metium istnieją 2 parametry danych testowych. Na win można uruchomić metium z parametrem:
