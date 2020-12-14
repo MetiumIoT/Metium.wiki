@@ -18,6 +18,10 @@ Są do pobrania w dwóch formatach:
 
 ### wersje **Metium**
 
+#### wersja Android 
+
+[.apk](http://emadar.eu/demo/emadar.eu/demo/irsmadar.apk)
+
 #### wersja developerska
 
 * windows - `win32` - [irsmadar.exe](https://emadar.eu/demo/irsmadar.exe)
