@@ -29,4 +29,6 @@ Na wygenerowanym wykresie możliwe jest przemieszanie się poprzez przesuwanie z
 ### Edycja w bazie z poziomu Chart
 
 Na wygenerowanym wykresie możliwe jest dokonanie edycji pozycji w Storage poprzez przytrzymanie w wybranym punkcie lewego przycisku myszy, co spowoduje otwarcie okna umożliwiającego wprowadzenie zmian tj.: oznaczenie trainingu, predict.
-W przypadku oznaczania trainingiem oznaczenie kodem startu i stopu powoduje wyświetlenie na wykresie pionowej kreski (niebieska start, czerwona stop)
+W przypadku oznaczania trainingiem oznaczenie kodem startu i stopu powoduje wyświetlenie na wykresie pionowej kreski:
+* niebieska start 
+* czerwona stop
