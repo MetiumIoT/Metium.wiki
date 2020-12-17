@@ -18,10 +18,15 @@ Wykres **Value** prezentuje wartości wskazań sensora - zależnie od czujnika m
 
 ### Poruszanie się po wykresie 
 
-Po wygenerowanym wykresie możliwe jest przemieszanie się poprzez przesuwanie za pomocą myszy (lewy przycisk) w lewo lub w prawo. Możliwe jest przybliżenie i oddalenie widoku wykresy za pomocą rolki myszy (scroll). Ponadto na samym wykresie znajdują się przyciski nawigacyjne, które są odpowiedzialne za:
+Na wygenerowanym wykresie możliwe jest przemieszanie się poprzez przesuwanie za pomocą myszy (lewy przycisk) w lewo lub w prawo. Możliwe jest przybliżenie i oddalenie widoku wykresy za pomocą rolki myszy (scroll). Ponadto na samym wykresie znajdują się przyciski nawigacyjne, które są odpowiedzialne za:
 
 * Up - przesunięcie wykresu do góry,
 * Max - pomniejszenie wykresu/powiększenie skali w celu prezentacji wartości maksymalnych,
 * Lock - zablokowanie zmiany skali - pozwala to na pozostawienie tej samej skali podczas poruszania się po wykresie,
 * Min - powiększenie wykresu/pomniejszenie skali w celu prezentacji wartości minimalnych,
 * Down - przesunięcie wykresu na dół.
+
+### Edycja w bazie z poziomu Chart
+
+Na wygenerowanym wykresie możliwe jest dokonanie edycji pozycji w Storage poprzez przytrzymanie w wybranym punkcie lewego przycisku myszy, co spowoduje otwarcie okna umożliwiającego wprowadzenie zmian tj.: oznaczenie trainingu, predict.
+W przypadku oznaczania trainingiem oznaczenie kodem startu i stopu powoduje wyświetlenie na wykresie pionowej kreski (niebieska start, czerwona stop)
