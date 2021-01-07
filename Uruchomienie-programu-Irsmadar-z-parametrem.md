@@ -17,6 +17,10 @@ W metium istnieją 2 parametry danych testowych. Na win można uruchomić metium
 * `-mock3l` dostajemy wtedy ramki na wszystkie 3 kanały, sygnał j.w.
 Rodzaj sygnału jest zależny od ustawień w [Konfiguracji](https://github.com/MetiumIoT/Metium/wiki/Konfiguracja).
 
+### Ważne !
+
+**Po uruchomieniu irsmadar z parametrem należy pamiętać o wybraniu odpowiedniego generatora w konfiguracji, w przeciwnym razie program będzie rejestrował dane o wartości 0.**
+
 ### HELP - pomocnicze komendy programu
 
 /opt/madar/irsmadar -help powoduje wyświetlenie dostępnych komend w programie:
