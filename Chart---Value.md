@@ -20,11 +20,13 @@ Wykres **Value** prezentuje wartości wskazań sensora - zależnie od czujnika m
 
 Na wygenerowanym wykresie możliwe jest przemieszanie się poprzez przesuwanie za pomocą myszy (lewy przycisk) w lewo lub w prawo. Możliwe jest przybliżenie i oddalenie widoku wykresy za pomocą rolki myszy (scroll). Ponadto na samym wykresie znajdują się przyciski nawigacyjne, które są odpowiedzialne za:
 
+* left - przejście do najbliższego oznaczonego trainingu na wykresie w tył w czasie
 * Up - przesunięcie wykresu do góry,
 * Max - pomniejszenie wykresu/powiększenie skali w celu prezentacji wartości maksymalnych,
 * Lock - zablokowanie zmiany skali - pozwala to na pozostawienie tej samej skali podczas poruszania się po wykresie,
 * Min - powiększenie wykresu/pomniejszenie skali w celu prezentacji wartości minimalnych,
-* Down - przesunięcie wykresu na dół.
+* Down - przesunięcie wykresu na dół,
+* right - przejście do najbliższego oznaczonego trainingu na wykresie na przód w czasie.
 
 ### Edycja w bazie z poziomu Chart
 
