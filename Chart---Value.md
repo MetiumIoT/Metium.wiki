@@ -1,4 +1,4 @@
-Metium daje możliwość wygenerowania wykresu zebranych w czasie wartości - służy do tego wykres **Value**. Wykres Value prezentuje nie tylko odczyty wartości sensora w danym czasie ale także wartości przeliczone takie jak np. średnia. 
+Metium daje możliwość wygenerowania wykresu zebranych w czasie wartości - służy do tego wykres **Value**. Wykres Value prezentuje nie tylko odczyty wartości sensora w danym czasie, ale także wartości przeliczone takie jak np. średnia. 
 
 Zależnie od wybranego **swap menu** opcję można wywołać:
 - Wave: **Storage - chart - value** 
