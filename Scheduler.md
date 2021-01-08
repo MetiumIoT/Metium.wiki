@@ -1,5 +1,5 @@
 wave madule-storage-scheduler
 
-Opcja **scheduler** umożliwia,poprzez działanie **akcja-dopisz**, sporządzenie i zapisanie parametrów do generowania plików CSV.
+Opcja **scheduler** umożliwia,poprzez działanie **akcja-dopisz**, stworzenie całej listy rekordów o różnych parametrach do generowania plików CSV.
 
-Scheduler ułatwia generowanie plików CSV, ponieważ jest możliwość stworzenia całej listy rekordów o różnych parametrach
+Scheduler ułatwia generowanie plików CSV, ponieważ z zapisanych wcześniej rekordów wybieramy nas interesujący i za pomocą **wykonaj** generujemy plik csv
