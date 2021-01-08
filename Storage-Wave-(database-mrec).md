@@ -52,7 +52,7 @@ Przy używaniu opcji **dopisywanie** oraz **duplikowanie**, należy pamiętać, 
 * csv report
 
 ### Operacje
-* download zip
+* [download zip](https://github.com/MetiumIoT/Metium/wiki/Storage-Wave-(database-mrec)#download-zip)
 * repair data
 * repair measure
 
