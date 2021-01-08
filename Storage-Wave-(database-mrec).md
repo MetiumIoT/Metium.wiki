@@ -37,6 +37,8 @@ Narzędzie **Akcja** pozwala na zarządzanie danymi w bazie danych. Zarządzanie
 * **szukanie F7** - otwiera okno z polem wyszukiwania
 * **kasowanie** - usuwa trwale zaznaczony rekord w bazie
 
+Przy używaniu opcji **dopisywanie** oraz **duplikowanie**, należy pamiętać, iż zapisane rekordy w bazie są widoczne na końcu listy w **Storage**. Aby dopisane rekordy były wyświetlone w bazie chronologicznie, należy wykonać **sortowanie** poprzez wybranie klawisza **F6**.
+
 ### Chart
 * value
 * triple
@@ -79,7 +81,7 @@ Narzędzie **Akcja** pozwala na zarządzanie danymi w bazie danych. Zarządzanie
 
 
 
-Przy używaniu opcji **dopisywanie** oraz **duplikowanie**, należy pamiętać, iż zapisane rekordy w bazie są widoczne na końcu listy w **Storage**. Aby dopisane rekordy były wyświetlone w bazie chronologicznie, należy wykonać **sortowanie** poprzez wybranie klawisza **F6**.
+
 
 ### Plik
 mrecRRRRMMDD.dat na przykład mrec20200619.dat
