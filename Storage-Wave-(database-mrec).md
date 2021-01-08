@@ -67,10 +67,10 @@ Przy używaniu opcji **dopisywanie** oraz **duplikowanie**, należy pamiętać, 
 * flask store data
 * flask retrieve results
 * start Keras model
-* send slide FFT to predikt
-* send slide raw to predikt
-* send all FFT do predikt
-* sed all raw to predikt
+* send slide FFT to predict
+* send slide raw to predict
+* send all FFT do predict
+* sed all raw to predict
 
 ### Scheduler
 
