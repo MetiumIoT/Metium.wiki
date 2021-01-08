@@ -54,14 +54,14 @@ Narzędzie **Akcja** pozwala na zarządzanie danymi w bazie danych. Zarządzanie
 * **repair data
 * **repair measure
 
-###Import
+### Import
 * **csv update
 * **label update
 * **audio import
 * **shift update
 * **mock pipe edit
 
-###Neutrale
+### Neutrale
 * **flask store data
 * **flask retrieve results
 * **start Keras model
@@ -70,7 +70,7 @@ Narzędzie **Akcja** pozwala na zarządzanie danymi w bazie danych. Zarządzanie
 * **send all FFT do predikt
 * **sed all raw to predikt
 
-###Scheduler
+### Scheduler
 
 
 
