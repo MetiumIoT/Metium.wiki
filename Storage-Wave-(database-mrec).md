@@ -38,39 +38,44 @@ Narzędzie **Akcja** pozwala na zarządzanie danymi w bazie danych. Zarządzanie
 * **kasowanie** - usuwa trwale zaznaczony rekord w bazie
 
 ### Chart
-*  value
-* ** triple
-* ** spectrum
-* ** spectrum slice
-* ** species
-* ** frequences
+* value
+* triple
+* spectrum
+* spectrum slice
+* species
+* frequences
 
 ### Raporty 
-* **kartoteka
-* **csv report
+* kartoteka
+* csv report
 
 ### Operacje
-* **download zip
-* **repair data
-* **repair measure
+* download zip
+* repair data
+* repair measure
 
 ### Import
-* **csv update
-* **label update
-* **audio import
-* **shift update
-* **mock pipe edit
+* csv update
+* label update
+* audio import
+* shift update
+* mock pipe edit
 
 ### Neutrale
-* **flask store data
-* **flask retrieve results
-* **start Keras model
-* **send slide FFT to predikt
-* **send slide raw to predikt
-* **send all FFT do predikt
-* **sed all raw to predikt
+* flask store data
+* flask retrieve results
+* start Keras model
+* send slide FFT to predikt
+* send slide raw to predikt
+* send all FFT do predikt
+* sed all raw to predikt
 
 ### Scheduler
+
+
+
+
+
 
 
 
