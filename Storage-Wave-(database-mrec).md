@@ -39,40 +39,8 @@ Narzędzie **Akcja** pozwala na zarządzanie danymi w bazie danych. Zarządzanie
 
 Przy używaniu opcji **dopisywanie** oraz **duplikowanie**, należy pamiętać, iż zapisane rekordy w bazie są widoczne na końcu listy w **Storage**. Aby dopisane rekordy były wyświetlone w bazie chronologicznie, należy wykonać **sortowanie** poprzez wybranie klawisza **F6**.
 
-### Chart
-* value
-* triple
-* spectrum
-* spectrum slice
-* species
-* frequences
 
-### Raporty 
-* kartoteka
-* csv report
 
-### Operacje
-* [download zip](https://github.com/MetiumIoT/Metium/wiki/Storage-Wave-(database-mrec)#download-zip)
-* repair data
-* repair measure
-
-### Import
-* csv update
-* label update
-* audio import
-* shift update
-* mock pipe edit
-
-### Neutrale
-* flask store data
-* flask retrieve results
-* start Keras model
-* send slide FFT to predict
-* send slide raw to predict
-* send all FFT do predict
-* sed all raw to predict
-
-### Scheduler
 
 
 
