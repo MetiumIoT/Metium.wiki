@@ -38,7 +38,7 @@ Narzędzie **Akcja** pozwala na zarządzanie danymi w bazie danych. Zarządzanie
 * **kasowanie** - usuwa trwale zaznaczony rekord w bazie
 
 ### Chart
-* ** value
+*  value
 * ** triple
 * ** spectrum
 * ** spectrum slice
