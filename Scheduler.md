@@ -1,4 +1,4 @@
-wave madule-storage-scheduler
+wave module-storage-scheduler
 
 Opcja **scheduler** umożliwia,poprzez działanie **akcja-dopisz**, stworzenie całej listy rekordów o różnych parametrach do generowania plików CSV.
 
