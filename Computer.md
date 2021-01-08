@@ -8,7 +8,12 @@ W oknie Computer należy wskazać dzień, w którym zostały zapisane dane w baz
 
 Określa jakie ramki będą wyświetlane:
 * **1d** - wskazane
-* **1d + training** - wszystkie ramki od oznaczenia "start" do oznaczenia "stop"
+* **1d + training** - wszystkie ramki od oznaczenia "start" do oznaczenia "stop" z 1 dnia
+* **3d + training** - wszystkie ramki od oznaczenia "start" do oznaczenia "stop" z 3 dni
+* **1d% non quiet** - wszystkie zarejestrowane zdarzenia, które nie są ciszą z 1 dnia
+* **3d% non quiet** - wszystkie zarejestrowane zdarzenia, które nie są ciszą z 3 dni
+* **10d**
+* **30d*
 
 Przyjęto jako: 
 - start: trening ??1 - ostatnia cyfra =1
@@ -21,6 +26,7 @@ Służy do wyboru sposobu obliczenia / wyświetlenia danych
 * interval - wybiera rekordy co 10 min, tzn. za dzień 24*6 rekordów
 * **training** - wyświetlone zostaną pozycje, które zostały oznaczone, czyli w edycji rekordu zostało uzupełnione pole training
 * **shock** - wyświetlenie danych wygenerowanych ze stuknięć (np. poruszanie się po schodach)
+* **beginneers** - wyświetla początek zarejestrowanego zdarzenia 
 * morse
 * stack 
 * stabilise
