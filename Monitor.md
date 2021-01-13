@@ -1,4 +1,4 @@
-[Wave](https://github.com/MetiumIoT/Metium/wiki/Wave-module)
+[Wave <<](https://github.com/MetiumIoT/Metium/wiki/Wave-module)
 
 **Monitor** jest to opcja dostępna w module Wave, która odpowiada za wyświetlanie aktualnie rejestrowanych danych. Zapisy prezentowane są w tabeli składającej się z następujących kolumn:
 1. **Time**- data i godzina wystąpienia pomiaru. Cyfra (**1, 2** lub **3**) poprzedzająca datę i godzinę wskazuje linię pomiaru.
