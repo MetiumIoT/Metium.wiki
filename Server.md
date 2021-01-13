@@ -1,4 +1,4 @@
-[Home](https://github.com/MetiumIoT/Metium/wiki) ‹‹
+[Discreet <<](https://github.com/MetiumIoT/Metium/wiki/Discreet-module/)
 
 Zakładka Serwer zawiera listę urządzeń, które są połączone z serwerem. Dane przechowywane w tabeli dotyczą parametrów związanych ze stanem połączenia. 
 
