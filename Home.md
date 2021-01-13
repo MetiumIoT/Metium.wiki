@@ -1,5 +1,8 @@
 # Metium
 Jest to system sensorów oraz oprogramowanie umożliwające komunikację z nimi
+## Moduły główne
+- [Discreet](https://github.com/MetiumIoT/Metium/wiki/Discreet-module/)
+- [Wave](https://github.com/MetiumIoT/Metium/wiki/Wave-module)
 ## Program
 Program IRS składa się z wielu części. Znaczna część z nich jest ogólnie opisana poniżej
 1. [Connection](https://github.com/MetiumIoT/Metium/wiki/Connection) to moduł programu, który wyświetla listę czujników. 
