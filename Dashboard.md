@@ -1,4 +1,4 @@
-[Home](https://github.com/MetiumIoT/Metium/wiki) ‹‹
+[Discreet <<](https://github.com/MetiumIoT/Metium/wiki/Discreet-module/)
 
 Moduł Dashboard pozwala na monitorowanie bieżących odczytów urządzeń pomiarowych. Przekazane dane są prezentowane w postaci wartości liczbowych oraz, po kliknięciu w opcję Graph, jako diagramy. Dzięki takiemu rozwiązaniu użytkownik ma możliwość dostrzec czy dany pomiar mieści się w określonym przedziale.
 
