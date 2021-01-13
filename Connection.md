@@ -1,4 +1,4 @@
-[Home](https://github.com/MetiumIoT/Metium/wiki) ‹‹
+[Discreet <<](https://github.com/MetiumIoT/Metium/wiki/Discreet-module/)
 
 Connection jest modułem, gdzie wyświetlana jest lista czujników. Zawiera informacje tj.:
 1. **Status w postaci symbolu** - zielony - aktywny / czerwony - nieaktywny 
