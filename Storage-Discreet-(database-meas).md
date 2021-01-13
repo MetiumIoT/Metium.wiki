@@ -1,4 +1,4 @@
-[Home](https://github.com/MetiumIoT/Metium/wiki) ‹‹
+[Discreet <<](https://github.com/MetiumIoT/Metium/wiki/Discreet-module/)
 
 Storage Discrete jest modułem, który zawiera wszystkie zapisy danych przesyłanych przez urządzenia, zarówno dla sygnałów rejestrowanych w trybie rejestracji sygnału ciągłego (Wave), jak i wskazań dyskretnych (Discreet). 
 
