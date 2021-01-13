@@ -1,4 +1,4 @@
-[Home](https://github.com/MetiumIoT/Metium/wiki) ‹‹
+[Discreet <<](https://github.com/MetiumIoT/Metium/wiki/Discreet-module/)
 
 Moduł **Sensor** to lista urządzeń, którymi można zarządzać. W tym miejscu można dodawać nowe urządzenia, edytować i usuwać wcześniej dodane. Możliwe jest przejście do modułu Storage poprzez opcję [pomiary](https://github.com/MetiumIoT/Metium/wiki/Storage-(database)).
 
