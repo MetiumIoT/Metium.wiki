@@ -6,5 +6,7 @@ Zobacz: [Użytkowanie Metium z geofonami](https://github.com/MetiumIoT/Metium/wi
 Wave module ma swoje odzwierciedlenie w bazie Discreet module gdzie znajdują się przetworzone (przeliczone) dane falowe.
 
 ### Moduły podrzędne
-- []()
-- []()
+- [Monitor](https://github.com/MetiumIoT/Metium/wiki/Monitor)
+- [Storage](https://github.com/MetiumIoT/Metium/wiki/Storage-Wave-(database-mrec))
+- [Computer](https://github.com/MetiumIoT/Metium/wiki/Computer)
+- [Chart](https://github.com/MetiumIoT/Metium/wiki/Chart-Wave)
