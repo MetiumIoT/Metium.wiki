@@ -1,3 +1,5 @@
+[Wave <<](https://github.com/MetiumIoT/Metium/wiki/Wave-module)
+
 Computer - jest to moduł dostępny dla programu uruchomionego z parametrem `-recorder` lub -norecorder (dla geofonu)
 Moduł ten pozwala na wyświetlanie wybranych pozycji i wykonywanie obliczeń na podstawie zebranych danych wibracji w bazie Storage Wave.
 
