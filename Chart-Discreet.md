@@ -1,4 +1,4 @@
-[Home](https://github.com/MetiumIoT/Metium/wiki) ‹‹
+[Discreet <<](https://github.com/MetiumIoT/Metium/wiki/Discreet-module/)
 
 W tym module istnieje możliwość wygenerowania wykresów wartości mierzonych lub zasilania wybranego urządzenia.
 W Chart istnieje możliwość wygenerowania wykresów:
