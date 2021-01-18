@@ -30,14 +30,34 @@ Pozwala na wygenerowanie dokumentu zapisanego w formacie csv zawierającego info
      * FFT 512
      * raw slice 128
      * FFT slice 64
-     * FFT quard 256
-     * image 8*256
+     * map 64
+     * ADMF 64
+     * map + ADMF 128
   * **Category**
+     * Origin
+     * slice
+     * Shift
+     * shhift full
+     * double
   * **Internal step**
+     * step 16 rows 16 (256ms)
+     * step 32 rows 16 (512ms)
+     * step 64 rows 16 (1024ms)
+     * step 16 rows 32 (512ms)
+     * step 32 rows 32 (1000ms)
+     * step 64 rows 32 (2000ms)
+     * step 16 rows 64 (1000ms)
+     * step 32 rows 64 (2000ms)
+     * step 64 rows 64 (4000ms)
   * **Computing**
-  * **Augm**
-     * raw
+     * Amplitude
+     * Energy
+     * Mel
+  * **Augmentation**
+     * none
      * offset*2
+     * offset*4
+     * 9 shift
   * **Line**
   * **Selection**
   * **Limit**
