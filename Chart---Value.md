@@ -34,3 +34,10 @@ Na wygenerowanym wykresie możliwe jest dokonanie **edycji** pozycji w **Storage
 W przypadku oznaczania trainingiem oznaczenie kodem startu i stopu powoduje wyświetlenie na wykresie pionowej kreski:
 * zielona start 
 * czerwona stop
+
+### Oznaczanie treningów
+Treningi prócz jednoznacznego określenia wartości danej sekundy (wpisanie wartości trening do rekordu) można oznaczać grupowo (`??1` - `??2` jako start stop zakresu) oraz dokładną pozycję krótkiego wydarzenia w dźwięku (wartość `phase` - czyli dokładna milisekunda oznaczająca start wydarzenia w danym rekordzie). Można oznaczyć do 2 wydarzeń w jednym rekordzie.
+
+Wartość `phase` najłatwiej ustalić z poziomu oznaczania treningów na wykresie [chart-values](https://github.com/MetiumIoT/Metium/wiki/Chart---Value).
+
+Trzecim miejscem do oznaczenie treningów jest **compyuter** w którym jak zaznaczymy rekordy np. **1d% noquite** i wybierzymy opcję `training` - baza treningów powinna się zaktualizować o te wartości
