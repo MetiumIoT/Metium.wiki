@@ -40,4 +40,4 @@ Treningi prócz jednoznacznego określenia wartości danej sekundy (wpisanie war
 
 Wartość `phase` najłatwiej ustalić z poziomu oznaczania treningów na wykresie [chart-values](https://github.com/MetiumIoT/Metium/wiki/Chart---Value).
 
-Trzecim miejscem do oznaczenia treningów jest **Computer**, w którym jak zaznaczymy rekordy np. **1d% non quite** i wybierzemy opcję `training` - baza treningów powinna się zaktualizować o te wartości
+Miejscem, w którym można aktualizować oznaczenia treningów jest **Computer**, w którym jak zaznaczymy rekordy np. **1d% non quite** i wybierzemy opcję `training` - baza treningów powinna się zaktualizować o te wartości
