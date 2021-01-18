@@ -32,9 +32,15 @@ Pozwala na wygenerowanie dokumentu zapisanego w formacie csv zawierającego info
      * FFT slice 64
      * FFT quard 256
      * image 8*256
+  * **Category**
+  * **Internal step**
+  * **Computing**
   * **Augm**
      * raw
      * offset*2
+  * **Line**
+  * **Selection**
+  * **Limit**
 
 
 
