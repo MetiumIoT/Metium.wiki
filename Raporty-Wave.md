@@ -59,7 +59,13 @@ Pozwala na wygenerowanie dokumentu zapisanego w formacie csv zawierającego info
      * offset*4
      * 9 shift
   * **Line**
+     * line 1
+     * line 2
+     * line 3
   * **Selection**
+     * all
+     * from training
+     * non quiet
   * **Limit**
 
 
