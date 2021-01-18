@@ -47,7 +47,7 @@ Przy używaniu opcji **dopisywanie** oraz **duplikowanie**, należy pamiętać, 
 
 
 
-
+### [Scheduler](https://github.com/MetiumIoT/Metium/wiki/Scheduler)
 
 
 
