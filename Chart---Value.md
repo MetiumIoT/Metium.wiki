@@ -30,7 +30,7 @@ Na wygenerowanym wykresie możliwe jest przemieszanie się poprzez przesuwanie z
 
 ### Edycja w bazie z poziomu Chart
 
-Na wygenerowanym wykresie możliwe jest dokonanie **edycji** pozycji w **Storage** poprzez przytrzymanie w wybranym punkcie lewego przycisku myszy, co spowoduje otwarcie okna umożliwiającego wprowadzenie zmian tj.: oznaczenie **trainingu**, **predict**.
+Na wygenerowanym wykresie możliwe jest dokonanie **edycji** pozycji w **Storage** poprzez przytrzymanie w wybranym punkcie lewego przycisku myszy, co spowoduje otwarcie okna [Chart Mark](https://github.com/MetiumIoT/Metium/wiki/Chart-mark) umożliwiającego wprowadzenie zmian tj.: oznaczenie **trainingu**, **predict**.
 W przypadku oznaczania trainingiem oznaczenie kodem startu i stopu powoduje wyświetlenie na wykresie pionowej kreski:
 * zielona start 
 * czerwona stop
@@ -40,4 +40,4 @@ Treningi prócz jednoznacznego określenia wartości danej sekundy (wpisanie war
 
 Wartość `phase` najłatwiej ustalić z poziomu oznaczania treningów na wykresie [chart-values](https://github.com/MetiumIoT/Metium/wiki/Chart---Value).
 
-Miejscem, w którym można aktualizować oznaczenia treningów jest **Computer**, w którym jak zaznaczymy rekordy np. **1d% non quite** i wybierzemy opcję `training` - baza treningów powinna się zaktualizować o te wartości
+Miejscem, w którym można aktualizować oznaczenia treningów jest **Computer**, w którym jak zaznaczymy rekordy np. **1d% non quite** i wybierzemy opcję `training` - baza treningów powinna się zaktualizować o te wartości.
