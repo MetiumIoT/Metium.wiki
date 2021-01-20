@@ -1,0 +1,1 @@
+Chart mark to okno
