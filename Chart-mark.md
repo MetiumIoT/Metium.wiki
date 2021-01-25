@@ -1,4 +1,4 @@
-Chart mark to okno umożliwiające na edycję danych rekordów w Storage (Wave) z pozycji wygenerowanego wykresu Chart Value. Aby wywołać je należy kliknąć i przytrzymać lewy przycisk myszy na wykresie w punkcie, który ma zostać edytowany. W oknie znajdują się następujące pola:
+Chart mark to okno umożliwiające edycję danych rekordów w Storage (Wave) z pozycji wygenerowanego wykresu Chart Value. Aby wywołać je należy kliknąć i przytrzymać lewy przycisk myszy na wykresie w punkcie, który ma zostać edytowany. W oknie znajdują się następujące pola:
 
 * **Record** - zapisany w postaci np. 20-01-2021 09:04:53.691 określa dokładny punkt czasowy miejsca na wykresie, w którym nastąpiło kliknięcie
 * **MAC** - MAC adres linii geofonowej
