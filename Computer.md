@@ -37,6 +37,7 @@ Przeliczone dane są wyświetlone w tabeli znajdującej się poniżej.
 ## Konfiguracja kolumn
 W celu skonfigurowania tabeli względem wyświetlanych wartości należy posłużyć się opcją **Setup**, znajdującą się na dole okna. Możliwe jest wybranie 5 parametrów wyświetlonych jednocześnie:
 * period - długość ramki (czas)
+* sounds
 * count - długość ramki (ilość pomiarów)
 * line - numer linii (kanału) w czujniku - odpowiada polu w pozycji Storage (Wave): Line
 * training - odpowiada polu w pozycji Storage (Wave): training
@@ -54,6 +55,8 @@ W celu skonfigurowania tabeli względem wyświetlanych wartości należy posłu�
 * IKaz
 * I Frq - w kolumnie jednocześnie I Frq/Amp
 * II Frq - w kolumnie jednocześnie II Frq/Amp
+* sound1
+* sound2
 
 ### Przełączanie typu wykresu
 Kliknięcie na nagłówek kolumny **LINE** powoduje przełączenie się na wykres **FFT** -> **AMDF** -> **FFT slice**
@@ -76,6 +79,7 @@ Zapisy w bazie, które mają podlegać dalszej analizie na przykład na potrzeby
 UWAGA. Jakie dane zostały oznaczone widoczne będzie również w opcji **Storage - raporty - kartoteka** z zaznaczonym _[V] filtr trained_.
 
 Tak oznaczone zapisy będą również widoczne w opcji Computer, po wybraniu w polu _database_ pozycji **[training]**. 
+Istnieje możliwość aktualizacji wszystkich trainingów do jednej wartości poprzez kliknięcie przycisku **training** w dolnej części okna
 
 ## Shock - zapisy z przekroczoną amplitudą
 Wybierając w opcji Computer w polu _database_ pozycji **[shock]** oraz wpisując wartość w polu _limit_ różną od 0 uzyskamy zapisy z sygnałów, dla których wartość amplitudy została przekroczona.
