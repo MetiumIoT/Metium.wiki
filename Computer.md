@@ -83,7 +83,14 @@ UWAGA. Jeśli dane zostały oznaczone widoczne będzie również w opcji **Stora
 
 Tak oznaczone zapisy będą również widoczne w opcji Computer, po wybraniu w polu _database_ pozycji **[training]**. 
 Istnieje możliwość aktualizacji wszystkich trainingów do jednej wartości poprzez kliknięcie przycisku **fill** w dolnej części okna.
-Wyświetlone zostanie okno z polami **training** i **predict**, które można uzupełnić odpowiednimi wartościami, kliknięcie start spowoduje zaktualizowanie wyświetlonych rekordów. Jeżeli zmiany te mają zostać zapamiętane w bazie, wówczas po zaktualizowaniu należy posłużyć się opcją **store**, która spowoduje zapisanie zmian w rekordach **Storage**
+
+Wyświetlone zostanie okno z polami 
+* **training**,
+* **predict**, 
+
+można uzupełnić odpowiednimi wartościami, kliknięcie start spowoduje zaktualizowanie wyświetlonych rekordów. 
+
+Jeżeli zmiany te mają zostać zapamiętane w bazie, wówczas po zaktualizowaniu należy posłużyć się opcją **store**, która spowoduje zapisanie zmian w rekordach **Storage**.
 
 Aby wyczyścić zapisane wartości **training** i **predict** w opcji **fill** należy w pola wpisać wartość **-1**.
 
