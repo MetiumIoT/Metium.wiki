@@ -27,7 +27,7 @@ Przyjęto jako:
 Służy do wyboru sposobu obliczenia / wyświetlenia danych
 * interval - wybiera rekordy co 10 min, tzn. za dzień 24*6 rekordów
 * **training** - wyświetlone zostaną pozycje, które zostały oznaczone, czyli w edycji rekordu zostało uzupełnione pole training
-* preditct
+* predict
 * beginners
 * every
 * **shock** - wyświetlenie danych wygenerowanych ze stuknięć (np. poruszanie się po schodach)
