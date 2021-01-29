@@ -27,11 +27,14 @@ Przyjęto jako:
 Służy do wyboru sposobu obliczenia / wyświetlenia danych
 * interval - wybiera rekordy co 10 min, tzn. za dzień 24*6 rekordów
 * **training** - wyświetlone zostaną pozycje, które zostały oznaczone, czyli w edycji rekordu zostało uzupełnione pole training
+* preditct
+* beginners
+* every
 * **shock** - wyświetlenie danych wygenerowanych ze stuknięć (np. poruszanie się po schodach)
 * **beginneers** - wyświetla początek zarejestrowanego zdarzenia 
-* morse
-* stack 
-* stabilise
+* silence
+* slice64
+*training shift 512
 Przeliczone dane są wyświetlone w tabeli znajdującej się poniżej. 
 
 ## Konfiguracja kolumn
