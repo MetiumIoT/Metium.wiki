@@ -30,6 +30,7 @@ Zadaniem tego narzędzia jest wprowadzenie zmian/naprawa danych.
 Repair data należy użyć w przypadku:
 * wprowadzenia zmian w jednym rekordzie w **edycji** np. uzupełnienie pól gatunek i sensor
 * w **edycji** sensora, gdzie wprowadzone zostały zmiany np. w **account** w zakładce **alarmy**
+* przy zmianie daty w nazwie pliku mrec ( w celu przeniesienia danych w innym dni niż zostały nagrane/zapisane).
 
 
 ### Akcja
