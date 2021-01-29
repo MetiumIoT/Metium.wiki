@@ -85,6 +85,8 @@ Tak oznaczone zapisy będą również widoczne w opcji Computer, po wybraniu w p
 Istnieje możliwość aktualizacji wszystkich trainingów do jednej wartości poprzez kliknięcie przycisku **fill** w dolnej części okna.
 Wyświetlone zostanie okno z polami **training** i **predict**, które można uzupełnić odpowiednimi wartościami, kliknięcie start spowoduje zaktualizowanie wyświetlonych rekordów. Jeżeli zmiany te mają zostać zapamiętane w bazie, wówczas po zaktualizowaniu należy posłużyć się opcją **store**, która spowoduje zapisanie zmian w rekordach **Storage**
 
+Aby wyczyścić zapisane wartości **training** i **predict** w opcji **fill** należy w pola wpisać wartość **-1**.
+
 ## Shock - zapisy z przekroczoną amplitudą
 Wybierając w opcji Computer w polu _database_ pozycji **[shock]** oraz wpisując wartość w polu _limit_ różną od 0 uzyskamy zapisy z sygnałów, dla których wartość amplitudy została przekroczona.
 
