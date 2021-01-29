@@ -34,7 +34,7 @@ Służy do wyboru sposobu obliczenia / wyświetlenia danych
 * **beginneers** - wyświetla początek zarejestrowanego zdarzenia 
 * silence
 * slice64
-*training shift 512
+* training shift 512
 Przeliczone dane są wyświetlone w tabeli znajdującej się poniżej. 
 
 ## Konfiguracja kolumn
