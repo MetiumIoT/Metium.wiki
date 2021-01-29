@@ -79,7 +79,7 @@ Zapisy w bazie, które mają podlegać dalszej analizie na przykład na potrzeby
 * ręcznie - poprzez wpisanie wartości w bazie Storage dla wybranej pozycji,
 * poprzez kliknięcie znaku V na pomiarze w opcji Monitor.
 
-UWAGA. Jeśli dane zostały oznaczone widoczne będzie również w opcji **Storage - raporty - kartoteka** z zaznaczonym _[V] filtr trained_.
+UWAGA. Jeśli dane zostały oznaczone widoczne będą również w opcji **Storage - raporty - kartoteka** z zaznaczonym _[V] filtr training_.
 
 Tak oznaczone zapisy będą również widoczne w opcji Computer, po wybraniu w polu _database_ pozycji **[training]**. 
 Istnieje możliwość aktualizacji wszystkich trainingów do jednej wartości poprzez kliknięcie przycisku **fill** w dolnej części okna.
