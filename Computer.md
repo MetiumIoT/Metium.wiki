@@ -15,7 +15,7 @@ Określa jakie ramki będą wyświetlane:
 * **1d% non quiet** - wszystkie zarejestrowane zdarzenia, które nie są ciszą z 1 dnia
 * **3d% non quiet** - wszystkie zarejestrowane zdarzenia, które nie są ciszą z 3 dni
 * **10d**
-* **30d*
+* **30d**
 
 Przyjęto jako: 
 - start: trening ??1 - ostatnia cyfra =1
