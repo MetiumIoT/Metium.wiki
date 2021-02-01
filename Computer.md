@@ -34,8 +34,7 @@ Służy do wyboru sposobu obliczenia / wyświetlenia danych
 * **beginneers** - wyświetla początek zarejestrowanego zdarzenia 
 * silence
 * slice64
-* training shift 512
-Przeliczone dane są wyświetlone w tabeli znajdującej się poniżej. 
+* phase shift 512
 
 ## Konfiguracja kolumn
 W celu skonfigurowania tabeli względem wyświetlanych wartości należy posłużyć się opcją **Setup**, znajdującą się na dole okna. Możliwe jest wybranie 5 parametrów wyświetlonych jednocześnie:
