@@ -46,7 +46,7 @@ Z zapisanych w bazie danych możliwe jest wygenerowanie z nich raportu, ale rów
      * step64 / step128 / step256 - _obrazy wibroakustyczne_, parametr oznacza rozmiar okna do tworzenia obrazów wibroakustycznych:
 >             - step64  - okres obliczeniowy 63ms (64 punkty)
 >             - step128 - okres obliczeniowy 125ms (128 punktów)
->             - steo256 - okres obliczeniowy 250ms (1256 punkty)
+>             - steo256 - okres obliczeniowy 250ms (256 punkty)
 * **format**
      * raw 1024 - zapisywane są faktyczne liczby z odczytów, odpowiednio w kolumnach C_1 ... C_1024 
      * FFT 512 / raw slice 128 / FFT slice 64
