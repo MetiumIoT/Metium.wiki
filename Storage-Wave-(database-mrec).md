@@ -32,10 +32,10 @@ Istnieje możliwość oznaczania sygnału na wykresie poprzez wywołanie okienka
 
 ## Operacje
 
-### Download zip
+#### Download zip
 Opcja **operacje - download zip** umożliwia na wygenerowanie i pobranie archiwum zapisanego w formacie **.zip** . Po rozpakowaniu pliku do katalogu istnieje możliwość uruchomienia programu w wersji desktopowej na tych danych w celu analizy zebranych przez urządzenie informacji. **Download zip generowane jest z jednego dnia, aktualnie wyświetlanego w Storage.**
 
-### Repair data
+#### Repair data
 Narzędzie repair data dostępne pod opcją **operacje**.
 Zadaniem tego narzędzia jest wprowadzenie zmian/naprawa danych.
 Repair data należy użyć w przypadku:
@@ -43,7 +43,7 @@ Repair data należy użyć w przypadku:
 * w **edycji** sensora, gdzie wprowadzone zostały zmiany np. w **account** w zakładce **alarmy**
 * przy zmianie daty w nazwie pliku mrec ( w celu przeniesienia danych w innym dniu niż zostały nagrane/zapisane).
 
-### Repair measure
+#### Repair measure
 Narzędzie repair measure dostępne pod opcją **operacje**.
 Zadaniem tego narzędzia jest wprowadzenie zmian/naprawa danych.
 Repair data należy użyć w przypadku:
@@ -58,25 +58,9 @@ Narzędzie **Akcja** pozwala na zarządzanie danymi w bazie danych. Zarządzanie
 
 Przy używaniu opcji **dopisywanie** oraz **duplikowanie**, należy pamiętać, iż zapisane rekordy w bazie są widoczne na końcu listy w **Storage**. Aby dopisane rekordy były wyświetlone w bazie chronologicznie, należy wykonać **sortowanie** poprzez wybranie klawisza **F6**.
 
+## Inne funkcje
+- [Generator mockpipe](https://github.com/MetiumIoT/Metium/wiki/Generator-mock-pipe) - możliwość generowania danych matematycznie.
+- [Scheduler](https://github.com/MetiumIoT/Metium/wiki/Scheduler) - kreator plików csv.
 
-### [Generator mockpipe](https://github.com/MetiumIoT/Metium/wiki/Generator-mock-pipe). 
-
-
-
-
-### [Scheduler](https://github.com/MetiumIoT/Metium/wiki/Scheduler)
-
-
-
-
-
-
-z tej części programu należy wybrać **wykres -> dane**. 
-
-W opcji setup możliwe jest skonfigurowanie urządzenia.
-
-
-
-## Problemy
-
+#### Zmiana zapisów w bazie
 W storage pod edycją pozycji powinny być wypełnione pola **sensor** oraz **gatunek** wartościami. W przypadku braku taki zapis należy uzupełnić w pierwszej pozycji dnia i posłużyć się opcją w **Storage operacje-repair data** , gdzie zostaną uzupełnione wartościami pola **sensor** i **gatunek** . Następne dane zapisywane po naprawie danych będą zawierały te wartości według schematu wcześniejszych danych.
