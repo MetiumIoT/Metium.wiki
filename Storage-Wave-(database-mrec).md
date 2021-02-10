@@ -50,6 +50,10 @@ Przy używaniu opcji **dopisywanie** oraz **duplikowanie**, należy pamiętać, 
 
 ### [Scheduler](https://github.com/MetiumIoT/Metium/wiki/Scheduler)
 
+### [CSV Raport](https://github.com/MetiumIoT/Metium/wiki/Raporty-Wave#csv-report)
+
+### [Kartoteka](https://github.com/MetiumIoT/Metium/wiki/Raporty-Wave#kartoteka)
+
 
 
 
