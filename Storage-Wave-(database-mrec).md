@@ -6,6 +6,7 @@ Storage jest modułem, który zawiera wszystkie zapisy danych przesyłanych prze
 
 ### Dane historyczne
 Po wybraniu opcji pojawiają się dane z dzisiaj. Podanie innej daty powoduje wczytanie danych z tego dnia dnia.
+Fizycznie dane zapisywane są w pliku mrecRRRRMMDD.dat (na przykład mrec20200619.dat).
 
 ### Wyświetlanie wyselekcjonowanych zapisów
 W module Storage istnieje możliwość wyświetlenia tylko wyselekcjonowanych zapisów poprzez wybranie w filtrze (filtr znajduje się w dolnej części okna poniżej listy zapisów w bazie ) opcji:
@@ -16,9 +17,16 @@ W module Storage istnieje możliwość wyświetlenia tylko wyselekcjonowanych za
 1. **fir50** - dane nie zawierające przydźwięku wynikającego z zasilania AC (50Hz)
 1. **control** - dane serwisowe (knock, status, hello) informujące o stanie urządzenia.
 
-Generowanie wykresu z tej części programu należy wybrać **wykres -> dane**. 
+## Chart - generowanie wykresu 
+[Spectrum](https://github.com/MetiumIoT/Metium/wiki/Chart-Spectrum-Wave)
+[Frequences](https://github.com/MetiumIoT/Metium/wiki/Chart---frequences)
+[Value](https://github.com/MetiumIoT/Metium/wiki/Chart-Value)
 
-W opcji setup możliwe jest skonfigurowanie urządzenia.
+Istnieje możliwość oznaczania sygnału na wykresie poprzez wywołanie okienka [Chart Mark](https://github.com/MetiumIoT/Metium/wiki/Chart-mark).
+## Raporty
+- [CSV Raport](https://github.com/MetiumIoT/Metium/wiki/Raporty-Wave#csv-report) - możliwość generowania raportu w formacie csv, zawierającego dane: surowe, bądź obrazy wibroakustyczne. 
+- [Kartoteka](https://github.com/MetiumIoT/Metium/wiki/Raporty-Wave#kartoteka) - możliwość generowania raportu w formacie csv, zawierającego informacje FFT, MAX-min, training.
+- JSON record - metryka wybranego rekordu.
 
 
 ## Operacje
@@ -39,6 +47,7 @@ Narzędzie repair measure dostępne pod opcją **operacje**.
 Zadaniem tego narzędzia jest wprowadzenie zmian/naprawa danych.
 Repair data należy użyć w przypadku:
 * braku bazy [Storage Discreet](https://github.com/MetiumIoT/Metium/wiki/Storage-Discreet-(database-meas))
+
 ## Akcja - narzędzia operacji na bazie
 Narzędzie **Akcja** pozwala na zarządzanie danymi w bazie danych. Zarządzanie odbywa się przy wykorzystaniu opcji:
 * **dopisywanie F2** - umożliwia utworzenie na nowo rekordu w bazie
@@ -56,17 +65,16 @@ Przy używaniu opcji **dopisywanie** oraz **duplikowanie**, należy pamiętać, 
 
 ### [Scheduler](https://github.com/MetiumIoT/Metium/wiki/Scheduler)
 
-### [CSV Raport](https://github.com/MetiumIoT/Metium/wiki/Raporty-Wave#csv-report)
-
-### [Kartoteka](https://github.com/MetiumIoT/Metium/wiki/Raporty-Wave#kartoteka)
 
 
 
 
 
+z tej części programu należy wybrać **wykres -> dane**. 
 
-### Plik
-mrecRRRRMMDD.dat na przykład mrec20200619.dat
+W opcji setup możliwe jest skonfigurowanie urządzenia.
+
+
 
 ## Problemy
 
