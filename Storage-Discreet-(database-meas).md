@@ -2,6 +2,8 @@
 
 Storage Discrete jest modułem, który zawiera wszystkie zapisy danych przesyłanych przez urządzenia, zarówno dla sygnałów rejestrowanych w trybie rejestracji sygnału ciągłego (Wave), jak i wskazań dyskretnych (Discreet). 
 
+W storage pod edycją pozycji powinny być wypełnione pola sensor oraz gatunek wartościami. W przypadku braku taki zapis należy uzupełnić w pierwszej pozycji dnia i posłużyć się opcją w Storage wave - operacje - repair data, gdzie zostaną uzupełnione wartościami pola sensor i gatunek. Następne dane zapisywane po naprawie danych będą zawierały te wartości według schematu wcześniejszych danych.
+
 ### Pola z danymi zapisywane w bazie
 
 * **Number** - numer identyfikujący konkretny pomiar zapisany w bazie
