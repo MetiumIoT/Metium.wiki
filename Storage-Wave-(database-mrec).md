@@ -18,11 +18,12 @@ W module Storage istnieje możliwość wyświetlenia tylko wyselekcjonowanych za
 1. **control** - dane serwisowe (knock, status, hello) informujące o stanie urządzenia.
 
 ## Chart - generowanie wykresu 
-[Spectrum](https://github.com/MetiumIoT/Metium/wiki/Chart-Spectrum-Wave)
-[Frequences](https://github.com/MetiumIoT/Metium/wiki/Chart---frequences)
-[Value](https://github.com/MetiumIoT/Metium/wiki/Chart-Value)
+* [Spectrum](https://github.com/MetiumIoT/Metium/wiki/Chart-Spectrum-Wave)
+* [Frequences](https://github.com/MetiumIoT/Metium/wiki/Chart---frequences)
+* [Value](https://github.com/MetiumIoT/Metium/wiki/Chart-Value)
 
 Istnieje możliwość oznaczania sygnału na wykresie poprzez wywołanie okienka [Chart Mark](https://github.com/MetiumIoT/Metium/wiki/Chart-mark).
+
 ## Raporty
 - [CSV Raport](https://github.com/MetiumIoT/Metium/wiki/Raporty-Wave#csv-report) - możliwość generowania raportu w formacie csv, zawierającego dane: surowe, bądź obrazy wibroakustyczne. 
 - [Kartoteka](https://github.com/MetiumIoT/Metium/wiki/Raporty-Wave#kartoteka) - możliwość generowania raportu w formacie csv, zawierającego informacje FFT, MAX-min, training.
