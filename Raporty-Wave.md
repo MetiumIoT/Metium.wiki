@@ -50,9 +50,9 @@ Pozwala na wygenerowanie dokumentu zapisanego w formacie csv zawierającego info
      * step 32 rows 64 (2000ms)
      * step 64 rows 64 (4000ms)
   * **Computing**
-     * Amplitude
-     * Energy
-     * Mel
+     * Amplitude - (dla opcji FFT) skala jest znormalizowana do amplitud częstotliwości
+     * Energy - (dla opcji FFT) skala jest znormalizowana do energii częstotliwości
+     * Mel - (dla opcji FFT)określającej subiektywny odbiór poziomu dźwięku przez ucho ludzkie względem obiektywnej skali
   * **Augmentation**
      * none
      * offset*2
