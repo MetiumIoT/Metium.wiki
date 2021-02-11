@@ -52,7 +52,9 @@ Pola **mode account 1**, **mode account 2**, **mode account 3** pozwalają na wy
 * **rise avr** - time of rise na średniej kroczącej,
 * **moving avr short** - [średnia krocząca](https://pl.wikipedia.org/wiki/%C5%9Arednia_ruchoma) krótka,
 * **collect hour** -
-* **time rest** - czas jaki upłynął od ostatniej zakończonej pracy monitorowanego urządzenia (Czas ten liczony jest od ostatniego rekordu oznaczonego jako [V]working).
+* **time rest** - czas jaki upłynął od ostatniej zakończonej pracy monitorowanego urządzenia (Czas ten liczony jest od ostatniego rekordu oznaczonego jako [V]working),
+* **current energy quant**
+* **current power**
 
 Przy każdym polu **mode account** należy dodatkowo wybrać wartość, z której będzie liczona wartość wirtualna - należy wybrać jedną wartość z dostępnych **V1**, **V2**, **V3**, **V4**. 
 
