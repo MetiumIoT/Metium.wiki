@@ -3,6 +3,24 @@
 
 wave module-storage-scheduler
 
-Opcja **scheduler** umożliwia,poprzez działanie **akcja-dopisz**, stworzenie całej listy rekordów o różnych parametrach do generowania plików CSV.
+Opcja **scheduler** umożliwia stworzenie listy generatorów o zdefiniowanych parametrach. Scheduler ułatwia generowanie plików CSV, ponieważ z zapisanych wcześniej rekordów wybieramy nas interesujący i za pomocą **wykonaj** generujemy plik csv.
 
-Scheduler ułatwia generowanie plików CSV, ponieważ z zapisanych wcześniej rekordów wybieramy nas interesujący i za pomocą **wykonaj** generujemy plik csv
+## Definicja
+Dodanie nowego raportu następuje poprzez działanie **akcja-dopisz**.
+
+### Ustalenie rodzaju i parametrów stałych
+* nazwa - nazwa raportu
+* polecenie - rodzaj raportu 
+     - wave report csv - odpowiada raportowi storage - raproty - csv report
+* [parametry] - okienko do definiowania parametrów raportu
+
+### Ustalanie sposobu dostarczenia 
+- [v] jako załącznik - będzie generowany raport w postaci osobnego pliku na zwie wpisanej w pole nazwa pliku.
+- [v] download - plik będzie pobierany po wykonaniu raportu
+
+### Parametry zmienne
+- okres 
+    - stały - podany w parametrach lub "na żądnie"
+- formuła - częstotliwość wysyłki
+    - jednorazowo - wykonywany na żądanie, za pomocą funkcji **wykonaj** 
+
