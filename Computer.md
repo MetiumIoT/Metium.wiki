@@ -27,12 +27,12 @@ Przyjęto jako:
 Służy do wyboru sposobu obliczenia / wyświetlenia danych
 * interval - wybiera rekordy co 10 min, tzn. za dzień 24*6 rekordów
 * **training** - wyświetlone zostaną pozycje, które zostały oznaczone, czyli w edycji rekordu zostało uzupełnione pole training
-* predict
+* predict - wyświetlone zostaną pozycje, które zostały oznaczone, czyli w edycji rekordu zostało uzupełnione pole predict
 * beginners
-* every
+* every - wyświetlone zostaną wszystkie rekordy z bazy z danego okresu
 * **shock** - wyświetlenie danych wygenerowanych ze stuknięć (np. poruszanie się po schodach)
 * **beginneers** - wyświetla początek zarejestrowanego zdarzenia 
-* silence
+* slice
 * slice64
 * phase shift 512
 
