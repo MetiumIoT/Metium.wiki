@@ -11,11 +11,11 @@ Dodanie nowego raportu następuje poprzez działanie **akcja-dopisz**.
 ### Ustalenie rodzaju i parametrów stałych
 * **nazwa** - nazwa raportu
 * **polecenie** - rodzaj raportu 
-     - `[wave report csv]` - odpowiada raportowi storage - raproty - csv report
+     - `[wave report csv]` - odpowiada raportowi storage - raporty - csv report
 * **[parametry]** - okienko do definiowania parametrów stałych raportu
 
 ### Ustalanie sposobu dostarczenia 
-- **[v] jako załącznik** - będzie generowany raport w postaci osobnego pliku na zwie wpisanej w pole nazwa pliku.
+- **[v] jako załącznik** - będzie generowany raport w postaci osobnego pliku nazwie wpisanej w pole nazwa pliku.
 - **[v] download** - plik będzie pobierany po wykonaniu raportu
 
 ### Parametry zmienne
