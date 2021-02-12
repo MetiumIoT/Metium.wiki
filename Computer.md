@@ -34,7 +34,7 @@ Służy do wyboru sposobu obliczenia / wyświetlenia danych
 * **beginneers** - wyświetla początek zarejestrowanego zdarzenia 
 * slice
 * slice64
-* phase shift 512
+* phase shift 512- wyświetlone są rekordy, w których oznaczone są faza lub dźwięk , czyli w edycji rekordu zostało uzupełnione pole sound oraz phase
 
 ## Konfiguracja kolumn
 W celu skonfigurowania tabeli względem wyświetlanych wartości należy posłużyć się opcją **Setup**, znajdującą się na dole okna. Możliwe jest wybranie 5 parametrów wyświetlonych jednocześnie:
