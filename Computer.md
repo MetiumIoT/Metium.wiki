@@ -77,7 +77,8 @@ Wykres przedstawionej pozycji posiada przypisany kolor, który jest przypisany o
 ## Training - tylko oznaczone dane
 Zapisy w bazie, które mają podlegać dalszej analizie na przykład na potrzeby Machine Learning powinny być oznaczone, poprzez wpisanie wartości różnej od 0 w polu _training_. Można wykonać to:
 * ręcznie - poprzez wpisanie wartości w bazie Storage dla wybranej pozycji,
-* poprzez kliknięcie znaku V na pomiarze w opcji Monitor.
+* poprzez kliknięcie znaku V na pomiarze w opcji Monitor,
+* poprzez zaznaczenie na wykresie w oknie chart mark pola trening.
 
 UWAGA. Jeśli dane zostały oznaczone widoczne będą również w opcji **Storage - raporty - kartoteka** z zaznaczonym _[V] filtr training_.
 
