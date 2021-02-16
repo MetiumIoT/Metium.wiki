@@ -40,10 +40,10 @@ Dla rejestracji na więcej niż 1 linia możliwe jest ograniczenie:
 #### Rodzaje generowanych danych
 Z zapisanych w bazie danych możliwe jest wygenerowanie z nich raportu, ale również obrazów wibroakustycznych na potrzeby ML. 
 * **filtr**:
-     * all - wszystkie dane
-     * training - dane, dla których wartość w polu trainig jest różna od 0
-     * shock / morse / interval - dane interpretowane w programie odpowiednio jako 'sygnały', w powiązaniu z polem **Limit**
-     * step64 / step128 / step256 - _obrazy wibroakustyczne_, parametr oznacza rozmiar okna do tworzenia obrazów wibroakustycznych:
+     * `[all]` - wszystkie dane
+     * `[training]` - dane, dla których wartość w polu trainig jest różna od 0
+     * `[shock / morse / interval]` - dane interpretowane w programie odpowiednio jako 'sygnały', w powiązaniu z polem **Limit**
+     * `[step64 / step128 / step256]` - _obrazy wibroakustyczne_, parametr oznacza rozmiar okna do tworzenia obrazów wibroakustycznych:
 >             - step64  - okres obliczeniowy 63ms (64 punkty)
 >             - step128 - okres obliczeniowy 125ms (128 punktów)
 >             - steo256 - okres obliczeniowy 250ms (256 punkty)
