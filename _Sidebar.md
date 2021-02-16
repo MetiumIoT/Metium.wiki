@@ -60,14 +60,12 @@
 * [Rekord w Storage](https://github.com/MetiumIoT/Metium/wiki/Rekord-w-Storage)
 * [Raporty Wave](https://github.com/MetiumIoT/Metium/wiki/Raporty-Wave)
 * [Scheduler](https://github.com/MetiumIoT/Metium/wiki/Scheduler)
-
+* [Chart Wave](https://github.com/MetiumIoT/Metium/wiki/Chart-Wave)**
+    * [Chart Mark](https://github.com/MetiumIoT/Metium/wiki/Chart-mark)
+    * [Spectrum](https://github.com/MetiumIoT/Metium/wiki/Chart-Spectrum-Wave)
+    * [Frequences](https://github.com/MetiumIoT/Metium/wiki/Chart---frequences)
+    * [Value](https://github.com/MetiumIoT/Metium/wiki/Chart---Value)
 **[≡ Computer](Computer)**
-
-**[≡ Chart Wave](https://github.com/MetiumIoT/Metium/wiki/Chart-Wave)**
-* [Chart Mark](https://github.com/MetiumIoT/Metium/wiki/Chart-mark)
-* [Spectrum](https://github.com/MetiumIoT/Metium/wiki/Chart-Spectrum-Wave)
-* [Frequences](https://github.com/MetiumIoT/Metium/wiki/Chart---frequences)
-* [Value](https://github.com/MetiumIoT/Metium/wiki/Chart---Value)
 
 ## Instrukcje konfiguracyjne
 * [Jak ustawić powiadomienia mailem?](Powiadomienia-mail)
