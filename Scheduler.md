@@ -15,7 +15,7 @@ Dodanie nowego raportu następuje poprzez działanie **akcja-dopisz**.
 * **[parametry]** - okienko do definiowania parametrów stałych raportu
 
 ### Ustalanie sposobu dostarczenia 
-- **[v] jako załącznik** - będzie generowany raport w postaci osobnego pliku nazwie wpisanej w pole nazwa pliku.
+- **[v] jako załącznik** - będzie generowany raport w postaci osobnego pliku nazwie wpisanej w pole **nazwa pliku**.
 - **[v] download** - plik będzie pobierany po wykonaniu raportu
 
 ### Parametry zmienne
