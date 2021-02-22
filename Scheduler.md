@@ -15,12 +15,14 @@ Dodanie nowego raportu następuje poprzez działanie **akcja-dopisz**.
 * **[parametry]** - okienko do definiowania parametrów stałych raportu
 
 ### Ustalanie sposobu dostarczenia 
-- **[v] jako załącznik** - będzie generowany raport w postaci osobnego pliku nazwie wpisanej w pole **nazwa pliku**.
+- **[v] jako załącznik** - będzie generowany raport w postaci osobnego pliku nazwie wpisanej w pole **nazwa pliku**
 - **[v] download** - plik będzie pobierany po wykonaniu raportu
-
+- **nazwa pliku** - nazwa, pod którą zostanie zapisany plik, na przykład mrecM-CNC.csv
+    -  jeśli w nazwie pliku zostanie dodany %d, to przy okresie: stały lub yesterday do nazwy zostanie dodana data. Przykłąd: mrecM%d.csv
 ### Parametry zmienne
 - **okres** 
-    - `[stały]` - podany w parametrach lub "na żądnie"
+    - `[stały]` - podany w parametrach lub "na żądnie" (działa %d w nazwie pliku)
+    - `[yesterday]` - data wczorajsza w stosunku do daty systemowej (działa %d w nazwie pliku)
 - **formuła** - częstotliwość wysyłki
     - `[jednorazowo]` - wykonywany na żądanie, za pomocą funkcji **wykonaj** 
 
