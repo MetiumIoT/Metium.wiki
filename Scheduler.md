@@ -24,7 +24,14 @@ Dodanie nowego raportu następuje poprzez działanie **akcja-dopisz**.
 ### Parametry zmienne
 - **okres** 
     - `[stały]` - podany w parametrach lub "na żądnie" (działa %d w nazwie pliku)
+    - `[dynamiczny]`
+    - `[today]` - data dzisiejsza w stosunku do daty systemowej
     - `[yesterday]` - data wczorajsza w stosunku do daty systemowej (działa %d w nazwie pliku)
 - **formuła** - częstotliwość wysyłki
+    - `[co minutę]`
+    - `[co 10min]`
+    - `[co godzinę]`
+    - `[codziennie]`
+    - `[co 7 dni]`
     - `[jednorazowo]` - wykonywany na żądanie, za pomocą funkcji **wykonaj** 
 
