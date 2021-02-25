@@ -17,7 +17,7 @@ W module Storage istnieje możliwość wyświetlenia tylko wyselekcjonowanych za
 1. **fir50** - dane nie zawierające przydźwięku wynikającego z zasilania AC (50Hz)
 1. **control** - dane serwisowe (knock, status, hello) informujące o stanie urządzenia.
 
-## Chart - generowanie wykresu 
+## [Chart](https://github.com/MetiumIoT/Metium/wiki/Chart-Wave) - generowanie wykresu 
 * [Spectrum](https://github.com/MetiumIoT/Metium/wiki/Chart-Spectrum-Wave)
 * [Frequences](https://github.com/MetiumIoT/Metium/wiki/Chart---frequences)
 * [Value](https://github.com/MetiumIoT/Metium/wiki/Chart-Value)
