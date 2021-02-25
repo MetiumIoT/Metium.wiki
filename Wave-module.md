@@ -9,5 +9,5 @@ Wave module ma swoje odzwierciedlenie w bazie Discreet module gdzie znajdują si
 - [Monitor](https://github.com/MetiumIoT/Metium/wiki/Monitor)
 - [Storage](https://github.com/MetiumIoT/Metium/wiki/Storage-Wave-(database-mrec))
 - [Computer](https://github.com/MetiumIoT/Metium/wiki/Computer)
-- [Chart](https://github.com/MetiumIoT/Metium/wiki/Chart-Wave)
+
 
