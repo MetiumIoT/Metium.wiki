@@ -70,7 +70,7 @@ Wykres przedstawionej pozycji posiada przypisany kolor, który jest przypisany o
 * Line3 jest oznaczony kolorem różowym.
 
 #### UWAGA!
- Opcja computer ma maksymalny limit wyświetlanych rekordów w ilości 2240. 
+ Opcja computer ma maksymalny limit wyświetlanych rekordów w ilości 6240. 
 
 # Uzyskiwanie wybranych danych
 
