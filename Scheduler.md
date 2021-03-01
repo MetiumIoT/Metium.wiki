@@ -36,4 +36,5 @@ Dodanie nowego raportu następuje poprzez działanie **akcja-dopisz**.
     - `[jednorazowo]` - wykonywany na żądanie, za pomocą funkcji **wykonaj** 
 
 #WAŻNE
-Scheduler jest zapisywany w pliku mschedul.dat, można ten plik przenosić pomiędzy instancjami i wykorzystywać już zapisane parametry przy innych danych
+
+Scheduler jest zapisywany w pliku mschedul.dat, można ten plik przenosić pomiędzy instancjami i wykorzystywać już zapisane parametry przy innych danych.
