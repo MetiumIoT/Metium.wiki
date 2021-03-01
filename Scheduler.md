@@ -35,5 +35,5 @@ Dodanie nowego raportu następuje poprzez działanie **akcja-dopisz**.
     - `[co 7 dni]`
     - `[jednorazowo]` - wykonywany na żądanie, za pomocą funkcji **wykonaj** 
 
-#UWAGA!
+#WAGAŻNE
 Scheduler jest zapisywany w pliku mschedul.dat, można ten plik przenosić pomiędzy instancjami i wykorzystywać już zapisane parametry przy innych danych
