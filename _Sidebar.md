@@ -78,6 +78,7 @@
 * [Profil](https://github.com/MetiumIoT/Metium/wiki/Profil)
 * [Używanie z geofonami](https://github.com/MetiumIoT/Metium/wiki/U%C5%BCytkowanie-dla-rejestracji-sygna%C5%82u-ci%C4%85g%C5%82ego-(geofony))
 * [Komunikacja Metium z płytą główną Carrier przez RS485](https://github.com/MetiumIoT/Metium/wiki/Komunikacja-Metium-z-p%C5%82yt%C4%85-g%C5%82%C3%B3wn%C4%85-Carrier-przez-RS485)
+* [Monitoring stanu serwerów](https://github.com/MetiumIoT/Metium/wiki/Monitoring-stanu-serwer%C3%B3w)
 
 ## Prezentacja danych
 
