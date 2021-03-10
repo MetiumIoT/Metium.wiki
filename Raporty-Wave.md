@@ -60,7 +60,7 @@ Z zapisanych w bazie danych możliwe jest wygenerowanie z nich raportu, ale rów
      * shift dynamic
      * double - na podstawie faz / dźwięku (pól: phase 1 ... 4)
      * dictionary - na podstawie faz / dźwięku (pól: phase 1 ... 4)
-     * binary mask
+     * binary mask -każdy bit oznacza pozycjonowanie 
 * **Internal step** - rozmiar okna wewnętrznego
 >      step 16 rows 16 (256ms)  - okno 1024 (64x16)
 >      step 32 rows 16 (512ms)  - okno 1024 (64x16)
