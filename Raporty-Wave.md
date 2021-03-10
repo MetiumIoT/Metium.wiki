@@ -83,7 +83,7 @@ Z zapisanych w bazie danych możliwe jest wygenerowanie z nich raportu, ale rów
 
 ### UWAGI
 
-Plik należy generować tylko za badany okres,tzn. w taki sposób, aby plik po wygenerowaniu nie był większy niż 30MB dla Metium na Raspberry oraz 300MB dla Metium w wersji Windows. Zalecanym edytorem do podglądu/edycji zawartości jest `Notepad++`.
+Plik należy generować tylko za badany okres,tzn. w taki sposób, aby plik po wygenerowaniu nie był większy niż 30MB dla Metium na Raspberry oraz 3,7GB dla Metium w wersji Windows. Zalecanym edytorem do podglądu/edycji zawartości jest `Notepad++`.
 
 ### Przykład
 
