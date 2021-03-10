@@ -3,12 +3,12 @@ opcja w [Storage Wave](https://github.com/MetiumIoT/Metium/wiki/Storage-Wave-(da
 Opcja daje możliwość wygenerowania wydruku zestawienia danych oraz wygenerowania dokumentu csv, który może zostać wyeksportowany na zewnątrz programu Metium 
 
 ## Kartoteka
-pozwala na wyświetlenie zestawienia z przeliczeniem wartości na: amplitude, RMS, energię FFT, wartość pierwszej i drugiej częstotliwości, training,phase i kurtozę. Wcześniej należy zdefiniować za jaki okres i czujnik ma zostać wygenerowane zestawienie.
+pozwala na wyświetlenie zestawienia z przeliczeniem wartości na: amplitude, RMS, energię FFT, wartość pierwszej i drugiej częstotliwości, training, phase i kurtozę. Wcześniej należy zdefiniować za jaki okres i czujnik ma zostać wygenerowane zestawienie.
 
  * **format** określenie formy rezultatu, dostępne 
-    1. **[pusty]** - generowane jest standardowe zestawienie wyświetlane w programie z możliwością zapisu w formacie PDF
-    1. **csv** - generowane jest zestawienie w formacie csv (umożliwia wykonanie eksportu na zewnątrz z programu)
-    1. **audio** - generowane jest  format dla `audacity`, czyli jedna kolumna z wartościami
+     * **[pusty]** - generowane jest standardowe zestawienie wyświetlane w programie z możliwością zapisu w formacie PDF
+     * **csv** - generowane jest zestawienie w formacie csv (umożliwia wykonanie eksportu na zewnątrz z programu)
+     * **audio** - generowane jest  format dla `audacity`, czyli jedna kolumna z wartościami
  * **[v] filtr trained** - zaznaczenie powoduje, że na zestawieniu pojawią się tylko pozycje, dla których wartość w polu `training` jest <> 0,
  * **line**, czyli wskazanie, której linii pomiarowej ma dotyczyć zestawienie (do wyboru jest line1, line2 i line3)
  * **limit** określenie wartości poniżej której rekordy są pomijane, limity dotyczą wartości w polach `max-min` i `RMS`
@@ -57,7 +57,7 @@ Z zapisanych w bazie danych możliwe jest wygenerowanie z nich raportu, ale rów
      * Origin - na podstawie kategorii
      * slice
      * Shift
-     * shhift full
+     * shift full
      * double - na podstawie faz / dźwięku (pól: phase 1 ... 4)
      * dictionary - na podstawie faz / dźwięku (pól: phase 1 ... 4)
 * **Internal step** - rozmiar okna wewnętrznego
