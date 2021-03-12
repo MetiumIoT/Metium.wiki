@@ -49,6 +49,14 @@ Zadaniem tego narzędzia jest wprowadzenie zmian/naprawa danych.
 Repair data należy użyć w przypadku:
 * braku bazy [Storage Discreet](https://github.com/MetiumIoT/Metium/wiki/Storage-Discreet-(database-meas))
 
+## Import
+Opcja pozwala na zaimportowanie plików m.in.:
+* CSV update
+* Label update
+* Audio import
+* Shift update
+* Sound update
+
 ## Akcja - narzędzia operacji na bazie
 Narzędzie **Akcja** pozwala na zarządzanie danymi w bazie danych. Zarządzanie odbywa się przy wykorzystaniu opcji:
 * **dopisywanie F2** - umożliwia utworzenie na nowo rekordu w bazie
