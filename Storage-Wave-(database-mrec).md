@@ -53,9 +53,9 @@ Repair data należy użyć w przypadku:
 Opcja pozwala na zaimportowanie plików m.in.:
 * CSV update
 * Label update
-* Audio import
+* Audio import - wczytuje pliki z danymi
 * Shift update
-* Sound update
+* Sound update - wczytuje pliki z phase
 
 ## Akcja - narzędzia operacji na bazie
 Narzędzie **Akcja** pozwala na zarządzanie danymi w bazie danych. Zarządzanie odbywa się przy wykorzystaniu opcji:
