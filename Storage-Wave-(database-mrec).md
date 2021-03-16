@@ -53,9 +53,26 @@ Repair data należy użyć w przypadku:
 Opcja pozwala na zaimportowanie plików m.in.:
 * CSV update
 * Label update
-* Audio import - wczytuje pliki z danymi
+* Audio import - wczytuje pliki z danymi, format: w osobnej linii wartość sygnału
 * Shift update
-* Sound update - wczytuje pliki z phase
+* Sound update - wczytuje pliki z phase, format: w osobnej linii wartość sound 
+
+### Format audio
+Zakłada się, że w każdej linii znajduje się wartość sygnału, podzielona przez 10000:
+```
+0.106900
+0.109400
+0.105500
+0.147400
+-0.127400
+-0.140500
+```
+Do programu Metium dane wczytywane są w odpowiednie ramki (1024 sygnałów do jednej ramki), a wartości mnożone przez 10000. W podanym przykładzie wczytane zostaną wartości: 
+```
+1319327042: 1069 1094 1055 1474 -1274 -1405 ....
+1319327043: ....
+```
+ 
 
 ## Akcja - narzędzia operacji na bazie
 Narzędzie **Akcja** pozwala na zarządzanie danymi w bazie danych. Zarządzanie odbywa się przy wykorzystaniu opcji:
