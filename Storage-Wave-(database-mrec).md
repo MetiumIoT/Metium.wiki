@@ -72,7 +72,10 @@ Do programu Metium dane wczytywane są w odpowiednie ramki (1024 sygnałów do j
 1319327042: 1069 1094 1055 1474 -1274 -1405 ....
 1319327043: ....
 ```
- 
+UWAGA
+Rodzaj importu zależy od pierwszej linii (pomijana przy wczytywaniu)
+- jeśli 0 -  liczby w zakresie 0..1
+- jeśłi 1 - liczby z zakresu +/- 0..65535 
 
 ## Akcja - narzędzia operacji na bazie
 Narzędzie **Akcja** pozwala na zarządzanie danymi w bazie danych. Zarządzanie odbywa się przy wykorzystaniu opcji:
