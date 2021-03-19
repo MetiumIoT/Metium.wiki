@@ -90,5 +90,5 @@ Przy używaniu opcji **dopisywanie** oraz **duplikowanie**, należy pamiętać, 
 - [Generator mockpipe](https://github.com/MetiumIoT/Metium/wiki/Generator-mock-pipe) - możliwość generowania danych matematycznie.
 - [Scheduler](https://github.com/MetiumIoT/Metium/wiki/Scheduler) - kreator plików csv.
 
-#### Zmiana zapisów w bazie
+#### Zmiana zapisów w bazie 
 W storage pod edycją pozycji powinny być wypełnione pola **sensor** oraz **gatunek** wartościami. W przypadku braku taki zapis należy uzupełnić w pierwszej pozycji dnia i posłużyć się opcją w **Storage operacje-repair data** , gdzie zostaną uzupełnione wartościami pola **sensor** i **gatunek** . Następne dane zapisywane po naprawie danych będą zawierały te wartości według schematu wcześniejszych danych.
