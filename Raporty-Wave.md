@@ -15,7 +15,7 @@ pozwala na wyświetlenie zestawienia z przeliczeniem wartości na: amplitude, RM
  * *[ ] checkboxy - określenie kolumn, które będą drukowane
 
 ## Csv report
-Pozwala na wygenerowanie dokumentu zapisanego w formacie csv zawierającego dane bądź obrazy wibroakustyczne oraz informacje takie jak: stempel czasowy, wartość trainingm, wartości faz dla poszczególnych dźwięków, datę oraz okres. 
+Pozwala na wygenerowanie dokumentu zapisanego w formacie csv zawierającego dane bądź obrazy wibroakustyczne oraz informacje takie jak: stempel czasowy, wartość trainingu, wartości faz dla poszczególnych dźwięków, datę oraz okres. 
 
 #### Zakres raportu
 Ważne jest określenie niezbędnego okresu z dokładnością do minut, w celu ograniczenia ilości zapisów do analizy i wielkości pliku. Raport tworzony jest z określonego dnia:
