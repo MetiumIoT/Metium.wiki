@@ -3,7 +3,7 @@ opcja w [Storage Wave](https://github.com/MetiumIoT/Metium/wiki/Storage-Wave-(da
 Opcja daje możliwość wygenerowania wydruku zestawienia danych oraz wygenerowania dokumentu csv, który może zostać wyeksportowany na zewnątrz programu Metium 
 
 ## Kartoteka
-pozwala na wyświetlenie zestawienia z przeliczeniem wartości na: amplitude, RMS, energię FFT, wartość pierwszej i drugiej częstotliwości, training, phase i kurtozę. Wcześniej należy zdefiniować za jaki okres i czujnik ma zostać wygenerowane zestawienie.
+pozwala na wyświetlenie zestawienia z przeliczeniem wartości na: amplitude, RMS, energię FFT, wartość pierwszej i drugiej częstotliwości, training, phase i kurtozę. Wcześniej należy zdefiniować za jaki okres i czujnik ma wygenerować zestawienie.
 
  * **format** określenie formy rezultatu, dostępne 
      * **[pusty]** - generowane jest standardowe zestawienie wyświetlane w programie z możliwością zapisu w formacie PDF
