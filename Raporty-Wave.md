@@ -9,7 +9,9 @@ pozwala na wyświetlenie zestawienia z przeliczeniem wartości na: amplitude, RM
      * **[pusty]** - generowane jest standardowe zestawienie wyświetlane w programie z możliwością zapisu w formacie PDF
      * **csv** - generowane jest zestawienie w formacie csv (umożliwia wykonanie eksportu na zewnątrz z programu)
      * **audio** - generowane jest  format dla `audacity`, czyli jedna kolumna z wartościami
- * **[v] filtr trained** - zaznaczenie powoduje, że na zestawieniu pojawią się tylko pozycje, dla których wartość w polu `training` jest <> 0,
+
+ [comment]: <> ( **[v] filtr trained** - zaznaczenie powoduje, że na zestawieniu pojawią się tylko pozycje, dla których wartość w polu `training` jest <> 0,)
+
  * **line**, czyli wskazanie, której linii pomiarowej ma dotyczyć zestawienie (do wyboru jest line1, line2 i line3)
  * **limit** określenie wartości poniżej której rekordy są pomijane, limity dotyczą wartości w polach `max-min` i `RMS`
  * *[ ] checkboxy - określenie kolumn, które będą drukowane
