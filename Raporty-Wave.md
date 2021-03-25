@@ -3,16 +3,25 @@ opcja w [Storage Wave](https://github.com/MetiumIoT/Metium/wiki/Storage-Wave-(da
 Opcja daje możliwość wygenerowania wydruku zestawienia danych oraz wygenerowania dokumentu csv, który może zostać wyeksportowany na zewnątrz programu Metium 
 
 ## Kartoteka
-pozwala na wyświetlenie zestawienia z przeliczeniem wartości na: amplitude, RMS, energię FFT, wartość pierwszej i drugiej częstotliwości, training, phase i kurtozę. Wcześniej należy zdefiniować za jaki okres i czujnik ma wygenerować zestawienie.
+pozwala na wyświetlenie zestawienia z przeliczeniem wartości na: amplitude, RMS, energię FFT, wartość pierwszej i drugiej częstotliwości, training, phase i kurtozę. 
 
- * **format** określenie formy rezultatu, dostępne 
+Wcześniej należy zdefiniować za jaki okres czujnik ma wygenerować zestawienie. 
+
+Następnym krokiem jest zdefiniowanie :
+
+ * **format** określenie formy rezultatu, dostępne opcje:
      * **[pusty]** - generowane jest standardowe zestawienie wyświetlane w programie z możliwością zapisu w formacie PDF
      * **csv** - generowane jest zestawienie w formacie csv (umożliwia wykonanie eksportu na zewnątrz z programu)
-     * **audio** - generowane jest  format dla `audacity`, czyli jedna kolumna z wartościami
+     * **audio** - generowany jest  format dla `audacity`, czyli jedna kolumna z wartościami
 
  [comment]: <> ( **[v] filtr trained** - zaznaczenie powoduje, że na zestawieniu pojawią się tylko pozycje, dla których wartość w polu `training` jest <> 0,)
 
  * **line**, czyli wskazanie, której linii pomiarowej ma dotyczyć zestawienie (do wyboru jest line1, line2 i line3)
+ * **selection** : 
+    * **all**
+    * **from training**
+    * **non quiet**
+    * **all training**
  * **limit** określenie wartości poniżej której rekordy są pomijane, limity dotyczą wartości w polach `max-min` i `RMS`
  * * [ ] checkboxy - określenie kolumn, które będą drukowane
 
