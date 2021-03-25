@@ -14,7 +14,7 @@ pozwala na wyświetlenie zestawienia z przeliczeniem wartości na: amplitude, RM
 
  * **line**, czyli wskazanie, której linii pomiarowej ma dotyczyć zestawienie (do wyboru jest line1, line2 i line3)
  * **limit** określenie wartości poniżej której rekordy są pomijane, limity dotyczą wartości w polach `max-min` i `RMS`
- * *[ ] checkboxy - określenie kolumn, które będą drukowane
+ * * [ ] checkboxy - określenie kolumn, które będą drukowane
 
 ## Csv report
 Pozwala na wygenerowanie dokumentu zapisanego w formacie csv zawierającego dane bądź obrazy wibroakustyczne oraz informacje takie jak: stempel czasowy, wartość trainingu, wartości faz dla poszczególnych dźwięków, datę oraz okres. 
