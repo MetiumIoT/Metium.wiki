@@ -4,7 +4,7 @@ Storage jest modułem, który zawiera wszystkie zapisy danych przesyłanych prze
 
 ## Przeglądanie danych 
 
-### Dane historyczne
+### Dane
 Po wybraniu opcji pojawiają się dane z dzisiaj. Podanie innej daty powoduje wczytanie danych z tego dnia dnia.
 Fizycznie dane zapisywane są w pliku mrecRRRRMMDD.dat (na przykład mrec20200619.dat).
 
