@@ -8,7 +8,7 @@ Możliwe jest także:
 * uzupełnienie we wszystkich rekordach wykorzystując opcję **repair data**
 
 ## Oczekiwane działanie
-Factor przelicza "na stałe" parametry sygnału tz. min-max, amplitude, rms itp. Surowe dane zostają przeliczone dopiero na wykresie. Wykres **values** oraz **frequency** pokazuje dane z uwzględnieniem parametru **factor**.
+Factor przelicza "na stałe" parametry sygnału tzn. min-max, amplitude, rms itp. Surowe dane zostają przeliczone dopiero na wykresie. Wykres **values** oraz **frequency** pokazuje dane z uwzględnieniem parametru **factor**.
 
 W jaki sposób przeliczane są dane z uwzględnieniem factora?
 * Jeżeli zbierane są wskazania dyskretne (Discreet module) czyli np. temperatura, CO2 itp to wówczas faktor uzupełniany jest w każdym rekordzie w polu **FACTOR** i odpowiednie wartości w danym rekordzie są przeliczone.
