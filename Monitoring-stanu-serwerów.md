@@ -10,3 +10,9 @@ W systemie **Metium** możliwe jest ustawienie moniotoringu serwerów. W tym cel
 
 
 W przypadku braku pliku program pyta o `index.html`, a domyślny port to `443` i irsmadar należy uruchomić z opcją `-ssl` .
+
+### Lighthouse
+
+W Metium możliwe jest, aby program monitorowany sam zgłaszał się do wybranego programu tzw. latarnia morska. W tym celu należy przejść do opcji **Administracja-konfiguracja** w sekcji **lighthouse** należy uzupełnić pola:
+* **URL** - adresem do Metium, do którego ma zostać wysyłana informacja na temat działania "czujnika"
+* **MAC** - adresem MAC ustalonym samodzielnie przez użytkownika, adres ten będzie widoczny w module serwer w Metium, do którego bedzie wysyłana informacja o działaniu
