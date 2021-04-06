@@ -1,5 +1,5 @@
 # Metium
-Jest to system sensorów oraz oprogramowanie umożliwające komunikację z nimi
+To internetowy system rejestracji sygnałów umożliwający komunikację z czujnikami.
 ## Moduły główne
 - [Discreet](https://github.com/MetiumIoT/Metium/wiki/Discreet-module/)
 - [Wave](https://github.com/MetiumIoT/Metium/wiki/Wave-module)
