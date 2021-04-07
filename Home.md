@@ -7,11 +7,11 @@ To internetowy system rejestracji sygnałów umożliwający komunikację z czujn
 Program IRS składa się z wielu części. Znaczna część z nich jest ogólnie opisana poniżej
 1. [Connection](https://github.com/MetiumIoT/Metium/wiki/Connection) to moduł programu, który wyświetla listę czujników. 
 1. [Sensor](https://github.com/MetiumIoT/Metium/wiki/Sensor) - lista urządzeń - w tym miejscu można prowadzić edycję urządzeń (zmiana nazwy, określenie położenia, zakresu pomiarów itp.), 
-1. Storage - baza danych - podgląd danych, generowanie wykresy:
+1. Storage - baza danych - podgląd danych, generowanie wykresów:
     - [Storage Wave](https://github.com/MetiumIoT/Metium/wiki/Storage-Wave-(database-mrec))
     - [Storage Discreet](https://github.com/MetiumIoT/Metium/wiki/Storage-Discreet-(database-meas))
 1. [Chart](https://github.com/MetiumIoT/Metium/wiki/Chart) - odczyty z urządzeń - użytkownik ma możliwość podglądu bieżącego odczytu przedstawione w formie liczbowej lub graficznej,
-1. [Dashboard](https://github.com/MetiumIoT/Metium/wiki/Dashboard) - możliwa jest tu wygenerowanie wykresu
+1. [Dashboard](https://github.com/MetiumIoT/Metium/wiki/Dashboard) - możliwe jest tu wygenerowanie wykresu
 1. [Server](https://github.com/MetiumIoT/Metium/wiki/Server) - informacje techniczne związane z połączeniem urządzeń z serwerem,
 1. [Monitor](https://github.com/MetiumIoT/Metium/wiki/Monitor) to moduł programu, który wyświetla obecne pomiary geofonu.
 1. [Computer](https://github.com/MetiumIoT/Metium/wiki/Computer) to moduł programu, odpowiedzialny za obliczenia danych pomiarowych geofonu.
