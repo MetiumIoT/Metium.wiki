@@ -16,3 +16,11 @@ W opcji **Sensor** - dla danego czujnika ustawić:
 * _Opiekun_ - wybrać operatora z adresem email
 
 Ustawić wartości graniczne - zakładka [parametry] - sekcja `value`
+
+## Mechanizm powiadamiania
+
+1. Alarmy zapisywane są w **alarm.log**
+2. system sprawdza alarmy co **1 minutę**, co **30 min** sprawdza ustawienia alarmów.
+3. Jeżeli jest nieobecny (**disconnect**) to sprawdza co 6h (jak się pojawi to informuje od razu)
+4. Jeżeli jest krótka przerwa to sprawdza co **15 min**.
+3. Jeżeli alarm się nie zmienil to to wysyła co **5min**.
