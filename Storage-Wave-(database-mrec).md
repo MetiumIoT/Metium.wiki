@@ -51,11 +51,22 @@ Repair data należy użyć w przypadku:
 
 ## Import
 Opcja pozwala na zaimportowanie plików m.in.:
-* CSV update
-* Label update
-* Audio import - wczytuje pliki z danymi, format: w osobnej linii wartość sygnału
-* Shift update
-* Sound update - wczytuje pliki z phase, format: w osobnej linii wartość sound 
+* **CSV import**
+* **Predict update** - uzupełnienie danych w bazie, pola predict i kategoria - na podstawie danych w pliku.
+
+Przykładowy plik
+
+```
+time,training,description,predict
+1618700414000,20,00:00:14.000,3
+1618700415000,20,00:00:15.000,3
+1618700416000,20,00:00:16.000,2
+```
+* **Label update**
+* **Audio import** - wczytuje pliki z danymi, format: w osobnej linii wartość sygnału (format audio)
+* **Audio update sound** - uzupełnienie danych w bazie, pola sound, format: w osobnej linii wartość sygnału (format audio)
+* **Shift count update** - wczytuje pliki z phase, format: w osobnej linii wartość sound 
+
 
 ### Format audio
 Zakłada się, że w każdej linii znajduje się wartość sygnału, podzielona przez 10000:
