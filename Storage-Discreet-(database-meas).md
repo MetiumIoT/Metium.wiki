@@ -1,10 +1,22 @@
 [Discreet <<](https://github.com/MetiumIoT/Metium/wiki/Discreet-module/)
 
-Storage Discrete jest modułem, który zawiera wszystkie zapisy danych przesyłanych przez urządzenia, zarówno dla sygnałów rejestrowanych w trybie rejestracji sygnału ciągłego (Wave), jak i wskazań dyskretnych (Discreet). 
+**Storage Discrete** jest modułem, który zawiera wszystkie zapisy danych przesyłanych przez urządzenia, zarówno dla sygnałów rejestrowanych w trybie rejestracji sygnału ciągłego (Wave), jak i wskazań dyskretnych (Discreet). 
 
 W storage pod edycją pozycji powinny być wypełnione pola sensor oraz gatunek wartościami. W przypadku braku taki zapis należy uzupełnić w pierwszej pozycji dnia i posłużyć się opcją w Storage wave - operacje - repair data, gdzie zostaną uzupełnione wartościami pola sensor i gatunek. Następne dane zapisywane po naprawie danych będą zawierały te wartości według schematu wcześniejszych danych.
 
-### Pola z danymi zapisywane w bazie
+## Przeglądanie danych
+### Wyświetlanie wyselekcjonowanych zapisów
+
+1. **Dane z dnia.** 
+Po wybraniu opcji pojawiają się dane z dzisiaj. Podanie innej daty powoduje wczytanie danych z tego dnia dnia. Fizycznie dane zapisywane są w pliku measRRRRMMDD.dat (na przykład meas20200619.dat).
+
+2. **Tylko dane sterujące**. 
+Poprzez wybranie w filtrze (filtr znajduje się w dolnej części okna poniżej listy zapisów w bazie ) opcji [sterowanie] - wyświetlane są zapisy "sterujące" typu _hello_, _error_
+
+3. **Tylko wybrany sensor.** 
+Wybranie nad listą sensora ogranicza wyświetlanie zapisów tylko dla tego sensora.
+
+## Pola z danymi zapisywane w bazie
 
 * **Number** - numer identyfikujący konkretny pomiar zapisany w bazie
 * **date** - pole zwierające datę oraz dokładny czas zapisu pomiaru
@@ -35,6 +47,8 @@ Numery urządzeń nadających / odbierających - numery są zapisane w **spot** 
 
 * [Factor](https://github.com/MetiumIoT/Metium/wiki/Factor)-jest parametrem przez który przeliczane są surowe dane o liniowy współczynnik w celu uzyskania pomiarów w danej jednostce
 * **account** (1-3) - pole z wartością wyliczonego account według konfiguracji ustawionej w sensorze
+
+## Funkcje
 
 ### Download zip
 
