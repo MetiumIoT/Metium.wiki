@@ -5,7 +5,16 @@ W module **Discreet - Storage** w górnym menu znajduje się lista opcji **opera
 * **JSON data**
 * **CSV data**
 * **CSV data reshape**
-* **CSV data update**
+* **CSV update** - modyfikacja danych w bazie na podstawie pliku, na przekład wartości account. 
+
+Plik tekstowy, przykładowa postać:
+```
+time,training,description,account1
+1618700414000,20,00:00:14.000,3
+1618700415000,20,00:00:15.000,3
+1618700416000,20,00:00:16.000,2
+```
+
 * **JSON Slice**
 * **CSV Slice**
 * **CSV image**
