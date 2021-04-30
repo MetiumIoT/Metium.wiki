@@ -48,12 +48,9 @@ Numery urządzeń nadających / odbierających - numery są zapisane w **spot** 
 * [Factor](https://github.com/MetiumIoT/Metium/wiki/Factor)-jest parametrem przez który przeliczane są surowe dane o liniowy współczynnik w celu uzyskania pomiarów w danej jednostce
 * **account** (1-3) - pole z wartością wyliczonego account według konfiguracji ustawionej w sensorze
 
-## Funkcje
-
+## Operacje 
 ### Download zip
-
 Opcja **operacje - download zip** umożliwia na wygenerowanie i pobranie archiwum zapisanego w formacie **.zip** . Po rozpakowaniu pliku do katalogu istnieje możliwość uruchomienia programu w wersji desktopowej na tych danych w celu analizy zebranych przez urządzenie informacji. **Download zip generowane jest z jednego dnia, aktualnie wyświetlanego w Storage.**
-
 
 ### Repair data
 Narzędzie repair dostępne pod opcją **operacje**.
@@ -62,7 +59,7 @@ Repair data należy użyć w przypadku:
 * wprowadzenia zmian w jednym rekordzie w **edycji** np. uzupełnienie pól gatunek i sensor
 * w **edycji** sensora, gdzie wprowadzone zostały zmiany np. w **account** w zakładce **alarmy**
 
-### Wykonanie repair measure
+**Wykonanie repair measure**
 
 **Repair measure** jest to opcja dostępna w **Wave module**. Jej zastosowaniem jest wygenerowanie nowych danych dla **Storage Discreet** dla nowo dopisanych kanałów jako odrębne czujniki, które wcześniej generowały dane nie będąc zdefiniowanmi w opcji Sensor. Po dopisaniu kanałów jako czujniki należy usunąć plik **meas** odpowiadającego za określony dzień, a następnie z modułu **Discreet** należy przejść do **Storage Wave- operacje**, a następnie wybrać opcje w kolejności:
 
@@ -71,7 +68,15 @@ Repair data należy użyć w przypadku:
 
 Po przejściu ponownie do **Storage** w **Discreet** rekordy w bazie danych będą przypisane odpowiednio do kanałów (czujników), co jest widoczne po uzupełnieniu się etykiet.
 
-### Akcja
+### Inne operacje
+Funkcje importu i eksportu danych - dostępne w opcji [Storage (descreet) - Operacje](https://github.com/MetiumIoT/Metium/wiki/Operacje-Discreet).
+
+## Raporty
+Funkcje generowania raportów i zestawień [Storage (descreet) - Raporty](https://github.com/MetiumIoT/Metium/wiki/Raporty-Discreet).
+
+Możliwe jest również tworzenie wykresów w opcji [Chart](https://github.com/MetiumIoT/Metium/wiki/Chart-Discreet)
+
+## Akcja
 Narzędzie Akcja pozwala na zarządzanie danymi w bazie danych. Zarządzanie odbywa się przy wykorzystaniu opcji:
 * **dopisywanie F2** - umożliwia utworzenie na nowo rekordu w bazie
 * **duplikowanie Ctrl F2** - umożliwia na skopiowanie/+edycję zaznaczonego rekordu
