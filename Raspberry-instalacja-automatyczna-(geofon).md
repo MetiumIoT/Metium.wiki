@@ -12,7 +12,7 @@
 * `sudo nano /etc/hostname` i zmieniamy **zmiento** na naszą nową nazwę.
 * `sudo nano /etc/hosts` - wiersz **127.0.1.1 zmiento** zmieniamy na **127.0.1.1 Nasza_Nowa_Nazwa**
 
-Po zapisaniu zmieniona nazwa będzie dostępna po restartcie (komenda: `reboot`)
+Po zapisaniu zmieniona nazwa będzie dostępna po restartcie (komenda: `reboot`) 
 
 
 ### Ręczne grywanie firmware STM
