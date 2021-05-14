@@ -1,15 +1,16 @@
 ### Uruchomienie programu Irsmadar z parametrem
-*  `-help`       : wyświetla dostępne parametry 
-*  `-recorder`   : uruchamia irsmadar w trybie dla geofonu z przetwornikiem AC/CA 
-*  `-norecorder` : uruchamia irsmadar w trybie dla geofonu z wyłączonym pipe mock
-*  `-stmuart`    : uruchamia irsmadar w trybie dla geofonu z przetwornikiem STM 
-*  `-ads127`     : uruchamia irsmadar w trybie dla geofonu z przetwornikiem ADS127L01EVM 
-*  `-stm3ch`     : recorder (512Hz 16bit *1024 *3 channels) stm via UART step > 10s
-*  `-stm2k`      : recorder (2kHz 16bit* 1024 per frame) stm32 via UART 
-*  `-stm1k`      : recorder (1kHz 16bit* 1024 per frame) stm32 via UART
-*  `-recorder`   : recorder (512Hz 16 bit* 1024 per frame)stm32 via uart (mock on windows)
-*  `-norecorder` : only recorder base
-*  `-mockwave`   : uruchamia program generujący sztuczne dane dla modułu wave
+*  `-help`           : wyświetla dostępne parametry 
+*  `-recorder`       : uruchamia irsmadar w trybie dla geofonu z przetwornikiem AC/CA 
+*  `-norecorder`     : uruchamia irsmadar w trybie dla geofonu z wyłączonym pipe mock
+*  `-stmuart`        : uruchamia irsmadar w trybie dla geofonu z przetwornikiem STM 
+*  `-ads127`         : uruchamia irsmadar w trybie dla geofonu z przetwornikiem ADS127L01EVM 
+*  `-stm3ch`         : recorder (512Hz 16bit *1024 *3 channels) stm via UART step > 10s
+*  `-stm2k`          : recorder (2kHz 16bit* 1024 per frame) stm32 via UART 
+*  `-stm1k`          : recorder (1kHz 16bit* 1024 per frame) stm32 via UART
+*  `-recorder`       : recorder (512Hz 16 bit* 1024 per frame)stm32 via uart (mock on windows)
+*  `-norecorder`     : only recorder base
+*  `-mockwave`       : uruchamia program generujący sztuczne dane dla modułu wave
+*  `-mock1scheduler` : uruchamia program generujący sztucznie dużą ilość danych z datą dnia poprzedniego
 
 ### Matematyczne generowanie danych
 W metium istnieją 2 parametry danych testowych. Na win można uruchomić metium z parametrem:
