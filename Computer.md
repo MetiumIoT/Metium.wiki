@@ -30,7 +30,7 @@ Służy do wyboru sposobu obliczenia / wyświetlenia danych
 * predict - wyświetlone zostaną pozycje, które zostały oznaczone, czyli w edycji rekordu zostało uzupełnione pole predict
 * beginners
 * every - wyświetlone zostaną wszystkie rekordy z bazy z danego okresu
-* **shock** - wyświetlenie danych wygenerowanych ze stuknięć (np. poruszanie się po schodach)
+* **shock** - wyświetlenie danych wygenerowanych ze stuknięć (np. poruszanie się po schodach)  limit oznacza minimalną wartość (wybiera wszystkie większe) w zależności od Max-min
 * **beginneers** - wyświetla początek zarejestrowanego zdarzenia 
 * slice
 * slice64
