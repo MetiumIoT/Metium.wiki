@@ -166,4 +166,4 @@ Instalacja na RPi
 apt-get install openvpn
 
 Przyporządkowanie nazwy hosta do IP odbywa się po stronie serwera w pliku `/etc/hosts`. Dopisujemy wiersz:
-`10.8.0.1    moja_nazwa`
+`10.8.0.1    moja_nazwa` 
