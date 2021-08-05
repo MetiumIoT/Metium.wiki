@@ -23,4 +23,6 @@ W projektowanym systemie przewidziano następujące możliwości generowania syg
 
 * _sms server_ / _SMTP host_ połączenia z serwerem poczty elektronicznej oraz serwisem SMS w celu niezwłocznego  przekazywania powiadomień użytkownikowi -  [Wysyłanie pocztą elektroniczną wiadomości krytycznych](http://metium.blogspot.com/2017/08/wysyanie-poczta-elektroniczna.html). 
 
+* _tensorflow host_ - adres URL serwera ML dla uruchomienia funkcji [Neurale](https://github.com/MetiumIoT/Metium/wiki/Storage-Wave-(database-mrec)#neurale)-Flask
+
 Ponadto możliwe jest powiadamianie **SMS** wykorzystując pocztę email poprzez wpisanie na **edycji operatora** w polu **email** adres np. **+48601446500@text.plusgsm.pl**
