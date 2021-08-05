@@ -88,6 +88,12 @@ Rodzaj importu zależy od pierwszej linii (pomijana przy wczytywaniu)
 - jeśli 0 -  liczby w zakresie 0..1
 - jeśłi 1 - liczby z zakresu +/- 0..65535 
 
+### Neurale
+
+Narzędzie wykorzystywane do przetwarzania danych w ML (Machine Learning). Aby nastąpiło połączenie z serwerem obliczeniowym należy w [Kofiguracji](https://github.com/MetiumIoT/Metium/wiki/Konfiguracja) metium uzupełnić pole **Tensorflow host** adresem URL serwera.
+* **Flask start** - rozpoczęcie procedury obliczeniowej
+* **Flask evaluate data** - powoduje zwrócenie wyniku z serwera
+
 ## Akcja - narzędzia operacji na bazie
 Narzędzie **Akcja** pozwala na zarządzanie danymi w bazie danych. Zarządzanie odbywa się przy wykorzystaniu opcji:
 * **dopisywanie F2** - umożliwia utworzenie na nowo rekordu w bazie
@@ -100,6 +106,7 @@ Przy używaniu opcji **dopisywanie** oraz **duplikowanie**, należy pamiętać, 
 ## Inne funkcje
 - [Generator mockpipe](https://github.com/MetiumIoT/Metium/wiki/Generator-mock-pipe) - możliwość generowania danych matematycznie.
 - [Scheduler](https://github.com/MetiumIoT/Metium/wiki/Scheduler) - kreator plików csv.
+- 
 
 #### Zmiana zapisów w bazie 
 W storage pod edycją pozycji powinny być wypełnione pola **sensor** oraz **gatunek** wartościami. W przypadku braku taki zapis należy uzupełnić w pierwszej pozycji dnia i posłużyć się opcją w **Storage operacje-repair data** , gdzie zostaną uzupełnione wartościami pola **sensor** i **gatunek** . Następne dane zapisywane po naprawie danych będą zawierały te wartości według schematu wcześniejszych danych.
