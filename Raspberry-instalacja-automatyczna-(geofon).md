@@ -15,7 +15,7 @@
 Po zapisaniu zmieniona nazwa będzie dostępna po restartcie (komenda: `reboot`) 
 
 
-### Ręczne grywanie firmware STM
+### Ręczne wgrywanie firmware STM
 
 Przykład:
 
