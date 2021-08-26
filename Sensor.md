@@ -24,6 +24,7 @@ Aby dodać nowe urządzenia należy poprzez wybranie opcji **dopisz** w dolnej c
 UWAGI
 1) powiązane z numerem wprowadzonym na host - w opcji **kofiguracja** pole: _host_
 2) rozwiązania lighthouse i watchdog - [Monitoring stanu serwerów](https://github.com/MetiumIoT/Metium/wiki/Monitoring-stanu-serwer%C3%B3w)
+3) Gatunek: neurale - pozwala na rejestrację zapisów predykji z ML
 
 ### Zakładka alarmy
 #### Blok pól związanych z ustawieniem parametrów monitorowanej pracy oczujnikowanego urządzenia
