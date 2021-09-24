@@ -15,7 +15,7 @@ W nawiasie kwadratowym podawany jest numer urządzenia podłączanego w sieci.
 * **RSSI** - zawiera informacje na temat zasięgu odbieranego przez serwer - siła sygnału, podawana w dBm.
 * **Last time** - godzina ostatniego pomiaru.
 * **Call** - ilość wysłanych wiadomości (ramek) od ostatniego uruchomienia czujnika.
-* **MAC** - zawiera adres MAC urządzenia,
+* **MAC** - zawiera adres MAC urządzenia, w przypadków sensorów STM, które są rejestrowane w bazie discreet w adresie MAC zapisane po informacji o typie czujnika znajduje się informacja o host num zapisanej w [Konfiguracji](https://github.com/MetiumIoT/Metium/wiki/Konfiguracja) Metium.
 * **VCC** - dane na temat napięcia baterii w urządzeniu.
 * **Frame** - zawiera adres bramki, przez którą łączy się urządzenie.
 * **Device** - zawiera nazwę modelu urządzenia pomiarowego - ustawiane w opcji **spot** w polu _gatunek_.
