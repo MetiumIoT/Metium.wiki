@@ -1,4 +1,6 @@
 [Home](https://github.com/MetiumIoT/Metium/wiki) 
+* host name - nazwa jednostki centralnej w Metium widoczna w prawym górnym rogu programu
+* host num - numer hosta, który niezbędny jest przy połączeniu chmurowym lub przy uruchamianiu czujników STM zawiera się informacja w MAC adresie
 
 * _radio_ - numer kanału do wyboru, na przykład: **RFM69W channel: 1**
 
