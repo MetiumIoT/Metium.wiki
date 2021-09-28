@@ -26,6 +26,7 @@ Są do pobrania w dwóch formatach:
 
 * windows - `win32` - [irsmadar.exe](https://emadar.eu/demo/irsmadar.exe)
 * linux - `a64` - [metium64](https://emadar.eu/demo/metium64)
+* dietpi - `a64` - [metium64a](emadar.eu/demo/metium64a)
 * linux Rpi - `arm32` [irsmadar](https://emadar.eu/demo/irsmadar)
 
 #### wersja produkcyjna
