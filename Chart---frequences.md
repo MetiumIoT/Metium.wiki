@@ -28,7 +28,12 @@ Pod *hamburgerem* dostępne są następujące opcje:
    - 1 record (1024) - wyświetla dane z 1 ramki,
    - 2 record (2048) - wyświetla dane z 2 ramek,
    - 4 record (4096) - wyświetla dane z 4 ramek,
-   - 8 record (8192) - wyświetla dane z 8 ramek.
+   - 8 record (8192) - wyświetla dane z 8 ramek,
+   - 16 record (16392) - wyświetla dane z 16 ramek,
+   - slice 64 step 64,
+   - slice 256 step 64,
+   - slice 1024 step 1024,
+   - avarage 1min.
 
 
 Wykres frequences pozwala porównać na jednym wykresie więcej niż jedną ramkę (rekord). W tym celu należy zaznaczyć wybrany rekord następnie wygenerować wykres (**chart - frequences**). Następnie zamykamy ekran wykresu i zaznaczamy drugi wybrany rekord i znów wygenerować wykres (**chart - frequences**). Kolejne rekordy dodaje się do wykresu analogicznie. Maksymalna ilośc rekordów jaka może być wyświetlana to 8. UWAGA! Nie należy zaznaczać pierwszego rekordu do wykresu.
