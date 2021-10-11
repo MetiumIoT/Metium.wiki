@@ -65,6 +65,7 @@
     * [Spectrum](https://github.com/MetiumIoT/Metium/wiki/Chart-Spectrum-Wave)
     * [Frequences](https://github.com/MetiumIoT/Metium/wiki/Chart---frequences)
     * [Value](https://github.com/MetiumIoT/Metium/wiki/Chart---Value)
+    * [Image](https://github.com/MetiumIoT/Metium/wiki/Chart-Image)
 
 **[≡ Computer](Computer)**
 
