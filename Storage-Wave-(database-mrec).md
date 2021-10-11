@@ -110,3 +110,9 @@ Przy używaniu opcji **dopisywanie** oraz **duplikowanie**, należy pamiętać, 
 
 #### Zmiana zapisów w bazie 
 W storage pod edycją pozycji powinny być wypełnione pola **sensor** oraz **gatunek** wartościami. W przypadku braku taki zapis należy uzupełnić w pierwszej pozycji dnia i posłużyć się opcją w **Storage operacje-repair data** , gdzie zostaną uzupełnione wartościami pola **sensor** i **gatunek** . Następne dane zapisywane po naprawie danych będą zawierały te wartości według schematu wcześniejszych danych.
+
+#### Przemieszczanie po stronach w Storage
+
+W module Storage istnieje możliwość przejścia do konkretnej strony w przypadku, gdy ilość stron w bazie występuje w liczbie powyżej **6000** w dolnej części okna (w miejscu wyświetlania kolejnych stron storage) wyświetlane jest pole do ręcznego wpisania numeru strony w bazie, do której użytkownik chce przejść. Dodatkowo znajduje się przycisk **+** i **-** który powoduje o przełączenie strony o **1, 100 i 10000** do przodu (dla + ) lub do tyłu (dla - ).
+
+Istnieje również funkcjonalność przemieszczania się po stronach bazy za pomocą skrótu klawiszowego **SHIFT+ PAGE UP** (strona do przodu) oraz **SHIFT+PAGE DOWN** (strona do tyłu)
