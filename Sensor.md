@@ -91,5 +91,10 @@ Po uzupełnieniu pól należy zapisać wprowadzone dane przy użyciu przycisku z
 W tej zakładce są zapisywane chronologiczne treści umieszczane i zapisywane w polu **info** w zakładce **Dane**
 
 
+### Wczytywanie zdjęcia 
+
+Możliwe jest dodanie zdjęcia do wybranej pozycji z czujnikiem. Aby dodać zdjęcie należy zaznaczyć pozycję konkretnego sensora, wybrać opcję wczytaj zdjęcie , a następnie wybrać z dysku plik w formacie .jpg i kliknąć upload. Załadowane zdjęcie jest widoczne pod edycją sensora. Funkcjonalność ta pozwala na szybsze określenie lokalizacji czujnika wzorując się na zawartości widocznej na zdjęciu.
+
+
 
 
