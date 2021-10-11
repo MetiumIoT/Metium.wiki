@@ -17,6 +17,7 @@ Pod *hamburgerem* dostępne są następujące opcje:
 * window - możliwość wyboru wariantu [okna czasowego](https://pl.wikipedia.org/wiki/Okno_czasowe) :
    - rectangle - okno prostokątne - *domyślne*,
    - hamming - okno czasowe Hamminga (rozmycie widma na końcach),
+   - hann - okno czasowe Hanninga
    - blackman - okno czasowe Blackmana,
 * chart - sposób prezentacji wykresu: 
    - FFT - szybka transformacja Fouriera,
