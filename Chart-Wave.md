@@ -8,4 +8,4 @@ Generowanie wykresu odbywa się w **Storage (Wave)** w opcji **Chart**. Dostępn
 * **spectrum stacked**
 * **species** 
 * [**frequences**](https://github.com/MetiumIoT/Metium/wiki/Chart---frequences)
-* **image**
+* [**Image**](https://github.com/MetiumIoT/Metium/wiki/Chart-Image)
