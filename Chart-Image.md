@@ -1,0 +1,1 @@
+Image - służy do przedstawienia danych rekordu w formie graficznej dla celów Machine Learning
