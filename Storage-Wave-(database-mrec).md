@@ -14,8 +14,12 @@ W module Storage istnieje możliwość wyświetlenia tylko wyselekcjonowanych za
 1. **line2**- dane tylko z drugiej linii geofonu
 1. **line3** - dane tylko z trzeciej linii geofonu
 1. **training** - dane oznaczone jako training
+1. **phase** - dane oznaczone jako phase
+1. **predict** - dane oznaczone jako predykcja
 1. **fir50** - dane nie zawierające przydźwięku wynikającego z zasilania AC (50Hz)
-1. **control** - dane serwisowe (knock, status, hello) informujące o stanie urządzenia.
+1. **control** - dane serwisowe (knock, status, hello) informujące o stanie urządzenia
+1. **raster 1 min** - dane wyświetlane z częstością co 1 minutę
+1. **hits** - .
 
 ## [Chart](https://github.com/MetiumIoT/Metium/wiki/Chart-Wave) - generowanie wykresu 
 * [Spectrum](https://github.com/MetiumIoT/Metium/wiki/Chart-Spectrum-Wave)
