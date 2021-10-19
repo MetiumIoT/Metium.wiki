@@ -2,7 +2,8 @@
 
 Moduł **Sensor** to lista urządzeń, którymi można zarządzać. W tym miejscu można dodawać nowe urządzenia, edytować i usuwać wcześniej dodane. Możliwe jest przejście do modułu Storage poprzez opcję [pomiary](https://github.com/MetiumIoT/Metium/wiki/Storage-(database)).
 
-Aby dodać nowe urządzenia należy poprzez wybranie opcji **dopisz** w dolnej części okna, co spowoduje wyświetlenie okna punkt. Kolejnym etapem dodawania urządzenia jest wypełnienie pól:
+Aby dodać nowe urządzenia należy poprzez wybranie opcji **dopisz** w dolnej części okna, co spowoduje wyświetlenie okna punkt. Kolejnym etapem dodawania urządzenia jest wypełnienie pól: 
+
 ### Zakładka dane
 * **Nazwa** - nazwa nadana urządzeniu,
 * **Stanowisko** - (opcjonalnie) nazwa stanowiska, na którym będą prowadzone pomiary przez urządzenie,
