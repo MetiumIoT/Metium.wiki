@@ -171,4 +171,5 @@ Przyporządkowanie nazwy hosta do IP odbywa się po stronie serwera w pliku `/et
 
 ### Komendy serwisowe ###
 
-* `/opt/vc/bin/vcgencmd measure_temp`- sprawdzenie temperatury procesora
+* `/opt/vc/bin/vcgencmd measure_temp`- sprawdzenie temperatury procesora dietpi 32bit
+* `vcgencmd measure_temp` - sprawdzenie temperatury procesora dietpi 64bit
