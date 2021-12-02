@@ -21,6 +21,8 @@ Dodanie nowego raportu następuje poprzez działanie **akcja-dopisz**.
 - **nazwa pliku** - nazwa, pod którą zostanie zapisany plik, na przykład mrecM-CNC.csv
     -  jeśli w nazwie pliku zostanie dodany %d, to przy okresie: stały lub yesterday do nazwy zostanie dodana data. Przykład: mrecM%d.csv
 - **[v] kopiuj** - zaznaczenie powoduje skopiowanie pliku raportu o nazwie wpisanej w pole **nazwa pliku** oraz w miejsce wpisane w polu **ścieżka**
+- **[v] send SCP** - plik zostanie przesłany na serwer protokołem SCP
+- **[v] send HTTP** - plik zostanie przesłany na ustawiony w konfiguracji serwer tensorflow
 - **ścieżka** - wskazanie ścieżki do skopiowania pobieranego pliku raportu, przykład: C:\madar\pliki\
 ### Parametry zmienne
 - **okres** 
@@ -36,6 +38,11 @@ Dodanie nowego raportu następuje poprzez działanie **akcja-dopisz**.
     - `[co 7 dni]`
     - `[jednorazowo]` - wykonywany na żądanie, za pomocą funkcji **wykonaj** 
 
-#WAŻNE
+### Operacje - http file list
+
+Opcja umożliwia podgląd katalogu na serwerze, gdzie są zapisywane pliki przesyłane przez odpowiednie ustawienie funkcji Scheduler ( [v] send SCP oraz [v] send HTTP )
+
+
+# WAŻNE
 
 Scheduler jest zapisywany w pliku mschedul.dat, można ten plik przenosić pomiędzy instancjami i wykorzystywać już zapisane parametry przy innych danych.
