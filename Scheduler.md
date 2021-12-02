@@ -40,7 +40,7 @@ Dodanie nowego raportu następuje poprzez działanie **akcja-dopisz**.
 
 ### Operacje - http file list
 
-Opcja umożliwia podgląd katalogu na serwerze, gdzie są zapisywane pliki przesyłane przez odpowiednie ustawienie funkcji Scheduler ( [v] send SCP oraz [v] send HTTP )
+Opcja umożliwia podgląd katalogu na serwerze, gdzie są zapisywane pliki przesyłane przez odpowiednie ustawienie funkcji Scheduler ( [v] send SCP oraz [v] send HTTP ).
 
 
 # WAŻNE
