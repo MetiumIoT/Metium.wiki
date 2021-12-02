@@ -22,7 +22,7 @@ Dodanie nowego raportu następuje poprzez działanie **akcja-dopisz**.
     -  jeśli w nazwie pliku zostanie dodany %d, to przy okresie: stały lub yesterday do nazwy zostanie dodana data. Przykład: mrecM%d.csv
 - **[v] kopiuj** - zaznaczenie powoduje skopiowanie pliku raportu o nazwie wpisanej w pole **nazwa pliku** oraz w miejsce wpisane w polu **ścieżka**
 - **[v] send SCP** - plik zostanie przesłany na serwer protokołem SCP
-- **[v] send HTTP** - plik zostanie przesłany na ustawiony w konfiguracji serwer tensorflow
+- **[v] send HTTP** - plik zostanie przesłany na ustawiony w [Konfiguracji](https://github.com/MetiumIoT/Metium/wiki/Konfiguracja) serwer tensorflow
 - **ścieżka** - wskazanie ścieżki do skopiowania pobieranego pliku raportu, przykład: C:\madar\pliki\
 ### Parametry zmienne
 - **okres** 
