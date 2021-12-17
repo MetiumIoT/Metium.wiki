@@ -1,7 +1,7 @@
 W systemie **Metium** możliwe jest ustawienie moniotoringu serwerów. W tym celu należy wykonać następujące czynności:
 
 1. Uruchomić program w standardowym trybie bez dodatkowych parametrów, czyli **irsmadar.exe**
-2. W opcji **Administracja-Konfiguracja-radio** wybrać wariant **watchdog HTTP**
+2. W opcji **Administracja-Konfiguracja-radio** wybrać wariant **watchdog HTTP** (w przypadku braku dopisanego sensora z gatunkiem watchdog nie należy uruchamiać radia watchdog HTTP, ponieważ może do spowodować awarię systemu)
 3. W Sensor należy dopisać czujnik z uzupełnieniem pól:
    * **nazwa** - nadać nazwę dla czujnika
    * **miejsce** - wpisać adres serwera, który będzie monitorowany w schemacie **https://X/favicon.ico**, gdzie X to adres serwera np.**https://madar.com.pl/favicon.ico**
