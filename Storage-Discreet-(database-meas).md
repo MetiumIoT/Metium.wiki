@@ -16,6 +16,9 @@ Poprzez wybranie w filtrze (filtr znajduje się w dolnej części okna poniżej 
 3. **Tylko wybrany sensor.** 
 Wybranie nad listą sensora ogranicza wyświetlanie zapisów tylko dla tego sensora.
 
+Ponadto na liście storage pozycje oznaczone kolorem **brązowym** oznaczają, że został osiągnięty worklimit i odnotowano pracę, natomiast pozycje oznaczone kolorem **czerwonym** oznaczają, że w tym czasie został przekroczony ustalony limit min/max.
+
+
 ## Pola z danymi zapisywane w bazie
 
 * **Number** - numer identyfikujący konkretny pomiar zapisany w bazie
