@@ -16,3 +16,10 @@ W przypadku braku pliku program pyta o `index.html`, a domyślny port to `443` i
 W Metium możliwe jest, aby program monitorowany sam zgłaszał się do wybranego programu tzw. latarnia morska. W tym celu należy przejść do opcji **Administracja-konfiguracja** w sekcji **lighthouse** należy uzupełnić pola:
 * **URL** - adresem do Metium, do którego ma zostać wysyłana informacja na temat działania "czujnika"
 * **MAC** - adresem MAC ustalonym samodzielnie przez użytkownika, adres ten będzie widoczny w module serwer w Metium, do którego bedzie wysyłana informacja o działaniu
+
+
+### Sprawdzanie zużycia energii
+
+W celu weryfikacji poboru energii przez serwer należy zalogować  na serwer i wykonać komendę: `upsc digituspro@nazwa_serwera`
+
+Wyświetlone zostaną infomacji - informacja na temat zużycia będzie zawarta w linii o treści **ups.load: 18**
