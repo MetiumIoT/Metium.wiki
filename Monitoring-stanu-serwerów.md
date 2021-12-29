@@ -22,4 +22,4 @@ W Metium możliwe jest, aby program monitorowany sam zgłaszał się do wybraneg
 
 W celu weryfikacji poboru energii przez serwer należy zalogować  na serwer i wykonać komendę: `upsc digituspro@nazwa_serwera`
 
-Wyświetlone zostaną infomacji - informacja na temat zużycia będzie zawarta w linii o treści **ups.load: 18**
+Wyświetlone zostaną infomacji - informacja na temat zużycia będzie zawarta w linii o treści **ups.load: 18** - to jest obciążenie upsa w % , czyli 2700x0.18 dla W(atów), lub 3000x0.18 dla VA
