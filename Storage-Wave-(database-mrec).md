@@ -94,7 +94,7 @@ Rodzaj importu zależy od pierwszej linii (pomijana przy wczytywaniu)
 
 ### Neurale
 
-Narzędzie wykorzystywane do przetwarzania danych w ML (Machine Learning). Aby nastąpiło połączenie z serwerem obliczeniowym należy w [Kofiguracji](https://github.com/MetiumIoT/Metium/wiki/Konfiguracja) metium uzupełnić pole **Tensorflow host** adresem URL serwera.
+Narzędzie wykorzystywane do przetwarzania danych w ML (Machine Learning). Aby nastąpiło połączenie z serwerem obliczeniowym należy w [Konfiguracji](https://github.com/MetiumIoT/Metium/wiki/Konfiguracja) metium uzupełnić pole **Tensorflow host** adresem URL serwera.
 * **Flask start** - rozpoczęcie procedury obliczeniowej
 * **Flask evaluate data** - powoduje zwrócenie wyniku z serwera
 
